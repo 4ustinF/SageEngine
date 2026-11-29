@@ -318,11 +318,12 @@ bool RBPhysicsWorld::Raycast(const PhysicsRay& ray, PhysicsRayHit& rayHit)
 			if (newHit.distance < rayHit.distance)
 			{
 				rayHit = newHit;
+				rayHit.physicsObject = staticObject.get();
 			}
 		}
 	}
 
-	return rayHit.hit; // TODO: Return the closest hit information instead of just a bool. Maybe out with the hit info.
+	return rayHit.hit;
 }
 
 bool RBPhysicsWorld::RaycastAgainstCollider(const PhysicsRay& ray, const Collider* collider, PhysicsRayHit& rayHit) // TODO: Can we just remove this casting into Raycast()

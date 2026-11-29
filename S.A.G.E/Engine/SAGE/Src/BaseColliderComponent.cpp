@@ -146,6 +146,11 @@ void BaseColliderComponent::SetIsTrigger(bool isTrigger)
 	}
 }
 
+BaseColliderComponent* BaseColliderComponent::FromPhysicsObject(const RBPhysicsObject* object)
+{
+	return object ? static_cast<BaseColliderComponent*>(object->GetUserData()) : nullptr;
+}
+
 void BaseColliderComponent::UpdatePhysicsObjectPropertys()
 {
 	if (mRigidBodyComponent != nullptr)
@@ -165,11 +170,6 @@ void BaseColliderComponent::UpdatePhysicsObjectPropertys()
 
 	mPhysicsObject->SetIsTrigger(mIsTrigger);
 	mPhysicsObject->UpdateInverseMass();
-}
-
-BaseColliderComponent* BaseColliderComponent::FromPhysicsObject(const RBPhysicsObject* object)
-{
-	return object ? static_cast<BaseColliderComponent*>(object->GetUserData()) : nullptr;
 }
 
 void BaseColliderComponent::NotifyParentOnTriggerEnter(RBPhysicsObject* other)

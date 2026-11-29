@@ -26,6 +26,8 @@ public:
 	void OnQueueUpdate(float deltaTime) override;
 	void DebugUI() override;
 
+	const SAGE::Graphics::Camera& GetCamera() const;
+
 	bool GetFPSMode() const { return mIsInFPSMode; }
 	void SetFPSMode(bool fpsMode) { mIsInFPSMode = fpsMode; }
 

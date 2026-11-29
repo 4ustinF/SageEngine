@@ -30,12 +30,13 @@ namespace SAGE
 		void SetIsTrigger(bool isTrigger);
 		void SetCenter(const Math::Vector3& center) { mCenter = center; }
 
+		// Helpers
+		static BaseColliderComponent* FromPhysicsObject(const RBPhysics::RBPhysicsObject* object);
+
 	protected:
 		void UpdatePhysicsObjectPropertys();
 		virtual std::unique_ptr<RBPhysics::Collider> CreateCollider() = 0;
 		virtual void ResizeToMesh() {};
-
-		BaseColliderComponent* FromPhysicsObject(const RBPhysics::RBPhysicsObject* object);
 
 		void NotifyParentOnTriggerEnter(RBPhysics::RBPhysicsObject* other);
 		void NotifyParentOnTriggerStay(RBPhysics::RBPhysicsObject* other);

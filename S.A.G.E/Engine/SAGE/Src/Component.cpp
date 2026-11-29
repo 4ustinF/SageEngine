@@ -99,7 +99,7 @@ void Component::SaveNumberToTemplate(rapidjson::Value& compObj, rapidjson::Memor
 	}
 
 	rj::Value numValue(rj::kNumberType);
-	numValue.SetInt(value);
+	numValue.SetInt(static_cast<int>(value));
 	compObj.AddMember(rj::Value(title.c_str(), allocator), numValue, allocator);
 }
 

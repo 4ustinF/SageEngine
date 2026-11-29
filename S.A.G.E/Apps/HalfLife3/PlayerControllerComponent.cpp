@@ -126,6 +126,11 @@ void PlayerControllerComponent::DebugUI()
 	}
 }
 
+const Camera& PlayerControllerComponent::GetCamera() const
+{
+	return mCameraService->GetCamera();
+}
+
 void PlayerControllerComponent::IsGroundedCheck()
 {
 	if (const RBPhysicsObject* physicsObject = mCapsuleColliderComponent->GetPhysicsObject())

@@ -3,11 +3,15 @@
 
 #include "SAGE/Inc/GameWorld.h"
 #include "SAGE/Inc/GameObject.h"
+//#include "SAGE/Inc/CameraService.h"
+//#include "SAGE/Inc/RBPhysicsService.h"
 #include "SAGE/Inc/TransformComponent.h"
+//#include "PlayerControllerComponent.h"
 
 using namespace SAGE;
 using namespace SAGE::Math;
 using namespace SAGE::Graphics;
+using namespace SAGE::RBPhysics;
 namespace rj = rapidjson;
 
 MEMORY_POOL_DEFINE(DoorITVComponent, 50);
@@ -18,6 +22,12 @@ void DoorITVComponent::Initialize()
 
 	mSoundEffectManager = SoundEffectManager::Get();
 	mOnLockedDoorInteractedSoundID = mSoundEffectManager->Load("buttons/button2.wav");
+
+	GameObject& ownerObj = GetOwner();
+	mTransformComp = ownerObj.GetComponent<TransformComponent>();
+
+	mDoorGameObj = ownerObj.FindChildByName("Door");
+	mDoorTransformComp = mDoorGameObj->GetComponent<TransformComponent>();
 }
 
 void DoorITVComponent::Terminate()
@@ -25,6 +35,7 @@ void DoorITVComponent::Terminate()
 	mOnLockedDoorInteractedSoundID = 0;
 
 	mDoorTransformComp = nullptr;
+	mTransformComp = nullptr;
 	mDoorGameObj = nullptr;
 	mSoundEffectManager = nullptr;
 
@@ -59,6 +70,8 @@ void DoorITVComponent::DebugUI()
 	{
 		ImGui::Checkbox("Door Locked##DoorITVComponent", &mIsDoorLocked);
 		ImGui::DragFloat("Pitch##DoorITVComponent", &mPitch, 0.1f, -1.0f, 1.0f);
+
+		//ImGui::DragFloat("Min Dot Threshold##DoorITVComponent", &mMinDotThreshold, 0.1f, 0.0f, 3.0f);
 	}
 }
 
@@ -69,44 +82,39 @@ void DoorITVComponent::OnInteract()
 		return;
 	}
 
+	//// Check if we are not facing the door.
+	//if (const PlayerControllerComponent* playerController = collider->GetOwner().GetComponent<PlayerControllerComponent>())
+	//{
+	//	//const Camera& camera = playerController->GetCamera();
+
+	//	//Vector3 doorPos = mTransformComp->GetPosition();
+	//	//doorPos.y = 0.0f;
+
+	//	//Vector3 camPos = camera.GetPosition();
+	//	//camPos.y = 0.0f;
+
+	//	//const Vector3 toDoor = Normalize(doorPos - camPos);
+	//	//const float dot = Dot(Normalize(camera.GetDirectionWithoutPitch()), toDoor);
+
+	//	//if (dot < mMinDotThreshold)
+	//	//{
+	//	//	return;
+	//	//}
+	//}
+
 	if (mIsDoorLocked)
 	{
-		const float pitch = Lerp(-mPitch, mPitch, Random::UniformFloat());
-		mSoundEffectManager->PlayOneShot(mOnLockedDoorInteractedSoundID, 1.0f, pitch);
+		mSoundEffectManager->PlayOneShotWithPitchOffset(mOnLockedDoorInteractedSoundID, 1.0f, mPitch);
 		return;
 	}
 
-	if (TransformComponent* doorTransformComp = GetDoorTransformComp())
+	mIsOpening = !mIsOpening;
+	mElpasedTime = 0.0f;
+	mIsAnimating = true;
+	if (!mIsOpening)
 	{
-		mIsOpening = !mIsOpening;
-		mElpasedTime = 0.0f;
-		mIsAnimating = true;
-
-		if (!mIsOpening)
-		{
-			mDoorGameObj->SetActive(true);
-		}
-
-		EnqueueUpdate();
-	}
-}
-
-TransformComponent* DoorITVComponent::GetDoorTransformComp()
-{
-	if (mDoorTransformComp != nullptr)
-	{
-		return mDoorTransformComp;
+		mDoorGameObj->SetActive(true);
 	}
 
-	if (mDoorGameObj != nullptr)
-	{
-		mDoorTransformComp = mDoorGameObj->GetComponent<TransformComponent>();
-	}
-
-	if (mDoorGameObj = GetOwner().FindChildByName("Door"))
-	{
-		mDoorTransformComp = mDoorGameObj->GetComponent<TransformComponent>();
-	}
-
-	return mDoorTransformComp;
+	EnqueueUpdate();
 }

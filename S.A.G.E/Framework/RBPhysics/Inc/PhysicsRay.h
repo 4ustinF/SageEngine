@@ -4,6 +4,8 @@
 
 namespace SAGE::RBPhysics
 {
+	class RBPhysicsObject;
+
 	struct PhysicsRay
 	{
 		PhysicsRay() = default;
@@ -32,6 +34,6 @@ namespace SAGE::RBPhysics
 		float distance = std::numeric_limits<float>::max();
 		Math::Vector3 impactPoint;
 		Math::Vector3 normal;
-		// GameObject?
+		RBPhysicsObject* physicsObject;
 	};
 }

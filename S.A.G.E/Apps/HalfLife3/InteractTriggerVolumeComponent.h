@@ -11,7 +11,7 @@ public:
 	void OnTriggerStay(SAGE::BaseColliderComponent* collider) override;
 
 protected:
-	virtual void OnInteract() {};
+	virtual void OnInteract(SAGE::BaseColliderComponent* collider) {};
 
 	SAGE::Input::InputSystem* mInputSystem = nullptr;
 	bool mIsOneShot = false;

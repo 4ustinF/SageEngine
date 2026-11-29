@@ -3,10 +3,10 @@
 
 #include "SAGE/Inc/GameWorld.h"
 #include "SAGE/Inc/GameObject.h"
-//#include "SAGE/Inc/CameraService.h"
-//#include "SAGE/Inc/RBPhysicsService.h"
+#include "SAGE/Inc/CameraService.h"
+#include "SAGE/Inc/SelectionBoxComponent.h"
 #include "SAGE/Inc/TransformComponent.h"
-//#include "PlayerControllerComponent.h"
+#include "PlayerControllerComponent.h"
 
 using namespace SAGE;
 using namespace SAGE::Math;
@@ -24,6 +24,7 @@ void DoorITVComponent::Initialize()
 	mOnLockedDoorInteractedSoundID = mSoundEffectManager->Load("buttons/button2.wav");
 
 	GameObject& ownerObj = GetOwner();
+	mSelectionBoxComponent = ownerObj.GetComponent<SelectionBoxComponent>();
 	mTransformComp = ownerObj.GetComponent<TransformComponent>();
 
 	mDoorGameObj = ownerObj.FindChildByName("Door");
@@ -34,6 +35,7 @@ void DoorITVComponent::Terminate()
 {
 	mOnLockedDoorInteractedSoundID = 0;
 
+	mSelectionBoxComponent = nullptr;
 	mDoorTransformComp = nullptr;
 	mTransformComp = nullptr;
 	mDoorGameObj = nullptr;
@@ -70,37 +72,25 @@ void DoorITVComponent::DebugUI()
 	{
 		ImGui::Checkbox("Door Locked##DoorITVComponent", &mIsDoorLocked);
 		ImGui::DragFloat("Pitch##DoorITVComponent", &mPitch, 0.1f, -1.0f, 1.0f);
-
-		//ImGui::DragFloat("Min Dot Threshold##DoorITVComponent", &mMinDotThreshold, 0.1f, 0.0f, 3.0f);
 	}
 }
 
-void DoorITVComponent::OnInteract()
+void DoorITVComponent::OnInteract(BaseColliderComponent* collider)
 {
 	if (mIsAnimating)
 	{
 		return;
 	}
 
-	//// Check if we are not facing the door.
-	//if (const PlayerControllerComponent* playerController = collider->GetOwner().GetComponent<PlayerControllerComponent>())
-	//{
-	//	//const Camera& camera = playerController->GetCamera();
-
-	//	//Vector3 doorPos = mTransformComp->GetPosition();
-	//	//doorPos.y = 0.0f;
-
-	//	//Vector3 camPos = camera.GetPosition();
-	//	//camPos.y = 0.0f;
-
-	//	//const Vector3 toDoor = Normalize(doorPos - camPos);
-	//	//const float dot = Dot(Normalize(camera.GetDirectionWithoutPitch()), toDoor);
-
-	//	//if (dot < mMinDotThreshold)
-	//	//{
-	//	//	return;
-	//	//}
-	//}
+	if (const PlayerControllerComponent* playerController = collider->GetOwner().GetComponent<PlayerControllerComponent>())
+	{
+		const Camera& camera = playerController->GetCamera();
+		const Ray ray(camera.GetPosition(), camera.GetDirection());
+		if (!Intersect(ray, mSelectionBoxComponent->GetGlobalBoundingBox()))
+		{
+			return;
+		}
+	}
 
 	if (mIsDoorLocked)
 	{

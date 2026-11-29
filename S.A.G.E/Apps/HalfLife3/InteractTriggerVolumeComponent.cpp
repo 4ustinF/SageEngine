@@ -35,6 +35,6 @@ void InteractTriggerVolumeComponent::OnTriggerStay(BaseColliderComponent* collid
 
 	if (mInputSystem->IsKeyPressed(KeyCode::E)) // TODO: Set this value via imgui?
 	{
-		OnInteract();
+		OnInteract(collider);
 	}
 }

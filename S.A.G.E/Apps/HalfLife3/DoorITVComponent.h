@@ -16,10 +16,11 @@ public:
 	void DebugUI() override;
 	
 protected:
-	void OnInteract() override;
+	void OnInteract(SAGE::BaseColliderComponent* collider) override;
 
 private:
 	SAGE::Graphics::SoundEffectManager* mSoundEffectManager = nullptr;
+	SAGE::SelectionBoxComponent* mSelectionBoxComponent = nullptr;
 	SAGE::GameObject* mDoorGameObj = nullptr;
 	SAGE::TransformComponent* mTransformComp = nullptr;
 	SAGE::TransformComponent* mDoorTransformComp = nullptr;
@@ -30,8 +31,6 @@ private:
 	float mElpasedTime = 0.0f;
 	float mAnimationTime = 0.5f;
 	float mDoorEndPos = -1.22f;
-
-	//float mMinDotThreshold = 0.88f;
 
 	SAGE::Graphics::SoundId mOnLockedDoorInteractedSoundID = 0;
 	float mPitch = 0.01f;

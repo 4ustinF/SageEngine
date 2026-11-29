@@ -372,8 +372,7 @@ bool SAGE::Math::Intersect(const Ray& ray, const OBB& obb)
 		{{ 1.0f,  0.0f,  0.0f}, obb.extend.x}
 	};
 
-	uint32_t numIntersection = 0;
-	for (auto& plane : planes)
+	for (const Plane& plane : planes)
 	{
 		const float d = Dot(org, plane.normal);
 		if (d > plane.distance)
@@ -386,13 +385,13 @@ bool SAGE::Math::Intersect(const Ray& ray, const OBB& obb)
 					abs(pt.y) <= obb.extend.y + 0.01f &&
 					abs(pt.z) <= obb.extend.z + 0.01f)
 				{
-					++numIntersection;
+					return true;
 				}
 			}
 		}
 	}
 
-	return numIntersection != 0;
+	return false;
 }
 
 bool SAGE::Math::Intersect(const Ray& ray, const OBB& obb, Vector3& point, Vector3& normal)
@@ -418,8 +417,7 @@ bool SAGE::Math::Intersect(const Ray& ray, const OBB& obb, Vector3& point, Vecto
 		{{ 1.0f,  0.0f,  0.0f}, obb.extend.x}
 	};
 
-	uint32_t numIntersection = 0;
-	for (auto& plane : planes)
+	for (const Plane& plane : planes)
 	{
 		const float d = Dot(org, plane.normal);
 		if (d > plane.distance)
@@ -432,21 +430,15 @@ bool SAGE::Math::Intersect(const Ray& ray, const OBB& obb, Vector3& point, Vecto
 					abs(pt.y) <= obb.extend.y + 0.01f &&
 					abs(pt.z) <= obb.extend.z + 0.01f)
 				{
-					point = pt;
-					normal = plane.normal;
-					++numIntersection;
+					point = TransformCoord(pt, matWorld);
+					normal = TransformNormal(plane.normal, matWorld);
+					return true;
 				}
 			}
 		}
 	}
 
-	if (numIntersection == 0) {
-		return false;
-	}
-
-	point = TransformCoord(point, matWorld);
-	normal = TransformNormal(normal, matWorld);
-	return true;
+	return false;
 }
 
 bool SAGE::Math::Intersect(const Vector3& point, const AABB& aabb)
@@ -489,7 +481,7 @@ bool SAGE::Math::Intersect(const Vector3& point, const Plane& plane, float& pene
 	return true;
 }
 
-bool SAGE::Math::Intersect(const Sphere & sphere, const Plane & plane, float& penetration)
+bool SAGE::Math::Intersect(const Sphere& sphere, const Plane & plane, float& penetration)
 {
 	const float centerDistance = Dot(sphere.center, plane.normal);
 	const float distToPlane = centerDistance - plane.distance - sphere.radius;

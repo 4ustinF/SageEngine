@@ -2,10 +2,6 @@
 
 #include "TypeIds.h"
 
-class SAGE::RBPhysicsService;
-class SAGE::CameraService;
-class SAGE::AnimatorComponent;
-class SAGE::TransformComponent;
 class BulletHolesPoolComponent;
 class PlayerControllerComponent;
 

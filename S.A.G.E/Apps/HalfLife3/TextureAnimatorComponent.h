@@ -2,8 +2,6 @@
 
 #include "TypeIds.h"
 
-class SAGE::MeshRendererComponent;
-
 class TextureAnimatorComponent final : public SAGE::Component
 {
 public:

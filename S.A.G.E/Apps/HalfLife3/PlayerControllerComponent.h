@@ -2,10 +2,6 @@
 
 #include "TypeIds.h"
 
-class SAGE::Graphics::Camera;
-class SAGE::Input::InputSystem;
-class SAGE::CameraService;
-class SAGE::CapsuleColliderComponent;
 class FlashlightComponent;
 class PlayerWeaponComponent;
 

@@ -2,10 +2,6 @@
 
 #include "TypeIds.h"
 
-class SAGE::CameraService;
-class SAGE::SpotlightComponent;
-class SAGE::TransformComponent;
-
 class FlashlightComponent final : public SAGE::Component
 {
 public:

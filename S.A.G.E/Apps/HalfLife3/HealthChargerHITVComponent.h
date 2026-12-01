@@ -26,7 +26,6 @@ protected:
 
 	SAGE::CameraService* mCameraService = nullptr;
 	SAGE::SelectionBoxComponent* mSelectionBoxComponent = nullptr;
-	SAGE::MeshRendererComponent* GetFrontMedkitMeshRenderer();
 	SAGE::MeshRendererComponent* mFrontMedkitMeshRenderer = nullptr;
 	SAGE::Graphics::SoundEffectManager* mSoundEffectManager = nullptr;
 

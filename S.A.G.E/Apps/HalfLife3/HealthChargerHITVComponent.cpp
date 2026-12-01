@@ -23,10 +23,13 @@ void HealthChargerHITVComponent::DebugUI()
 void HealthChargerHITVComponent::Initialize()
 {
 	HoldInteractTriggerVolumeComponent::Initialize();
-	ResetCharger();
 
 	GameObject& owner = GetOwner();
 	mSelectionBoxComponent = owner.GetComponent<SelectionBoxComponent>();
+	if (GameObject* frontMedkit = owner.FindChildByName("Medkit Front"))
+	{
+		mFrontMedkitMeshRenderer = frontMedkit->GetComponent<MeshRendererComponent>();
+	}
 
 	GameWorld& world = owner.GetWorld();
 	mCameraService = world.GetService<CameraService>();
@@ -39,6 +42,8 @@ void HealthChargerHITVComponent::Initialize()
 	mMedShot4SoundID = mSoundEffectManager->Load("items/medshot4.wav");
 	mMedCharge4SoundID = mSoundEffectManager->Load("items/medcharge4.wav");
 	mMedShotNo1SoundID = mSoundEffectManager->Load("items/medshotno1.wav");
+
+	ResetCharger();
 }
 
 void HealthChargerHITVComponent::Terminate()
@@ -106,34 +111,14 @@ void HealthChargerHITVComponent::OnEmptiedCharger()
 {
 	SetCanTrigger(false);
 	mSoundEffectManager->Play(mMedShotNo1SoundID, false, mAudioVolume);
-
-	if (MeshRendererComponent* frontMedkitMeshRenderer = GetFrontMedkitMeshRenderer())
-	{
-		frontMedkitMeshRenderer->GetRenderObject().diffuseMapId = mEmptyTextureID;
-	}
+	mFrontMedkitMeshRenderer->GetRenderObject().diffuseMapId = mEmptyTextureID;
 }
 
 void HealthChargerHITVComponent::ResetCharger()
 {
-	if (MeshRendererComponent* frontMedkitMeshRenderer = GetFrontMedkitMeshRenderer())
-	{
-		frontMedkitMeshRenderer->GetRenderObject().diffuseMapId = mActiveTextureID;
-	}
+	mFrontMedkitMeshRenderer->GetRenderObject().diffuseMapId = mActiveTextureID;
 
 	mDrainAccumulator = 0.0f;
 	mChargeAmount = mMaxChargeAmount;
 	SetCanTrigger(true);
-}
-
-MeshRendererComponent* HealthChargerHITVComponent::GetFrontMedkitMeshRenderer()
-{
-	if (mFrontMedkitMeshRenderer == nullptr)
-	{
-		if (GameObject* frontMedkit = GetOwner().FindChildByName("Medkit Front"))
-		{
-			mFrontMedkitMeshRenderer = frontMedkit->GetComponent<MeshRendererComponent>();
-		}
-	}
-
-	return mFrontMedkitMeshRenderer;
 }

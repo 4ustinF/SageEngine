@@ -6,7 +6,6 @@
 #include "SAGE/Inc/CameraService.h"
 #include "SAGE/Inc/SelectionBoxComponent.h"
 #include "SAGE/Inc/TransformComponent.h"
-#include "PlayerControllerComponent.h"
 
 using namespace SAGE;
 using namespace SAGE::Math;
@@ -29,6 +28,9 @@ void DoorITVComponent::Initialize()
 
 	mDoorGameObj = ownerObj.FindChildByName("Door");
 	mDoorTransformComp = mDoorGameObj->GetComponent<TransformComponent>();
+
+	GameWorld& world = ownerObj.GetWorld();
+	mCameraService = world.GetService<CameraService>();
 }
 
 void DoorITVComponent::Terminate()
@@ -40,6 +42,7 @@ void DoorITVComponent::Terminate()
 	mTransformComp = nullptr;
 	mDoorGameObj = nullptr;
 	mSoundEffectManager = nullptr;
+	mCameraService = nullptr;
 
 	InteractTriggerVolumeComponent::Terminate();
 }
@@ -82,14 +85,11 @@ void DoorITVComponent::OnInteract(BaseColliderComponent* collider)
 		return;
 	}
 
-	if (const PlayerControllerComponent* playerController = collider->GetOwner().GetComponent<PlayerControllerComponent>())
+	const Camera& camera = mCameraService->GetCamera();
+	const Ray ray(camera.GetPosition(), camera.GetDirection());
+	if (!Intersect(ray, mSelectionBoxComponent->GetGlobalBoundingBox()))
 	{
-		const Camera& camera = playerController->GetCamera();
-		const Ray ray(camera.GetPosition(), camera.GetDirection());
-		if (!Intersect(ray, mSelectionBoxComponent->GetGlobalBoundingBox()))
-		{
-			return;
-		}
+		return;
 	}
 
 	if (mIsDoorLocked)

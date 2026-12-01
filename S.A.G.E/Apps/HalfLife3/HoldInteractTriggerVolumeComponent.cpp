@@ -18,18 +18,33 @@ void HoldInteractTriggerVolumeComponent::Terminate()
 
 void HoldInteractTriggerVolumeComponent::OnQueueUpdate(float deltaTime)
 {
-	if (mInputSystem->IsKeyDown(KeyCode::E)) // TODO: Set this value via imgui?
+	if (mIsInteracting)
 	{
-		if (!mIsInteracting)
+		if (mInputSystem->IsKeyDown(KeyCode::E))
 		{
-			StartInteracting();
+			if (IsValidInteraction())
+			{
+				OnInteract(deltaTime);
+			}
+			else
+			{
+				StopInteracting();
+			}
 		}
-
-		OnInteract(deltaTime);
+		else if (mInputSystem->IsKeyReleased(KeyCode::E))
+		{
+			StopInteracting();
+		}
 	}
-	else if (mIsInteracting)
+	else
 	{
-		StopInteracting();
+		if (mInputSystem->IsKeyDown(KeyCode::E)) 
+		{
+			if (IsValidInteraction())
+			{
+				StartInteracting();
+			}
+		}
 	}
 
 	if (mCanTrigger)
@@ -46,7 +61,6 @@ void HoldInteractTriggerVolumeComponent::OnTriggerEnter(BaseColliderComponent* c
 	}
 
 	mIsOverlapping = true;
-
 	if (mCanTrigger)
 	{
 		EnqueueUpdate();
@@ -55,18 +69,13 @@ void HoldInteractTriggerVolumeComponent::OnTriggerEnter(BaseColliderComponent* c
 
 void HoldInteractTriggerVolumeComponent::OnTriggerExit(BaseColliderComponent* collider)
 {
-	if (collider->GetOwner().GetName() != "Player")
+	if (collider->GetOwner().GetTag() != TagId::Player)
 	{
 		return;
 	}
 
 	mIsOverlapping = false;
-	ClearQueueUpdate();
-
-	if (mIsInteracting)
-	{
-		StopInteracting();
-	}
+	StopInteracting();
 }
 
 void HoldInteractTriggerVolumeComponent::SetCanTrigger(bool canTrigger)
@@ -87,7 +96,6 @@ void HoldInteractTriggerVolumeComponent::SetCanTrigger(bool canTrigger)
 	}
 	else if (mIsInteracting)
 	{
-		ClearQueueUpdate();
 		StopInteracting();
 	}
 }
@@ -101,5 +109,6 @@ void HoldInteractTriggerVolumeComponent::StartInteracting()
 void HoldInteractTriggerVolumeComponent::StopInteracting()
 {
 	mIsInteracting = false;
+	ClearQueueUpdate();
 	OnInteractEnd();
 }

@@ -1,9 +1,11 @@
 #include "SAGE/Inc/Precompiled.h"
 #include "HealthChargerHITVComponent.h"
 
+#include "SAGE/Inc/CameraService.h"
 #include "SAGE/Inc/MeshRendererComponent.h"
 
 using namespace SAGE;
+using namespace SAGE::Math;
 using namespace SAGE::Graphics;
 namespace rj = rapidjson;
 
@@ -22,6 +24,12 @@ void HealthChargerHITVComponent::Initialize()
 {
 	HoldInteractTriggerVolumeComponent::Initialize();
 	ResetCharger();
+
+	GameObject& owner = GetOwner();
+	mSelectionBoxComponent = owner.GetComponent<SelectionBoxComponent>();
+
+	GameWorld& world = owner.GetWorld();
+	mCameraService = world.GetService<CameraService>();
 
 	TextureManager* tm = TextureManager::Get();
 	mActiveTextureID = tm->LoadTexture("../Models/HalfLife/Misc/Materials/HealthCharger/_0MEDKIT.png");
@@ -42,6 +50,8 @@ void HealthChargerHITVComponent::Terminate()
 	mMedShotNo1SoundID = 0;
 	mSoundEffectManager = nullptr;
 	mFrontMedkitMeshRenderer = nullptr;
+	mSelectionBoxComponent = nullptr;
+	mCameraService = nullptr;
 	HoldInteractTriggerVolumeComponent::Terminate();
 }
 
@@ -83,6 +93,13 @@ void HealthChargerHITVComponent::OnInteract(float deltaTime)
 void HealthChargerHITVComponent::OnInteractEnd()
 {
 	mSoundEffectManager->Stop(mMedCharge4SoundID);
+}
+
+bool HealthChargerHITVComponent::IsValidInteraction()
+{
+	const Camera& camera = mCameraService->GetCamera();
+	const Ray ray(camera.GetPosition(), camera.GetDirection());
+	return Intersect(ray, mSelectionBoxComponent->GetGlobalBoundingBox());
 }
 
 void HealthChargerHITVComponent::OnEmptiedCharger()

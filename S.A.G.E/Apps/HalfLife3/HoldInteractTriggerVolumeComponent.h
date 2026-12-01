@@ -20,6 +20,7 @@ protected:
 	virtual void OnInteractStart() {};
 	virtual void OnInteract(float deltaTime) {};
 	virtual void OnInteractEnd() {};
+	virtual bool IsValidInteraction() { return true; };
 
 	SAGE::Input::InputSystem* mInputSystem = nullptr;
 	bool mIsInteracting = false;

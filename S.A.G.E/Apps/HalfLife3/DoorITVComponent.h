@@ -19,6 +19,7 @@ protected:
 	void OnInteract(SAGE::BaseColliderComponent* collider) override;
 
 private:
+	SAGE::CameraService* mCameraService = nullptr;
 	SAGE::Graphics::SoundEffectManager* mSoundEffectManager = nullptr;
 	SAGE::SelectionBoxComponent* mSelectionBoxComponent = nullptr;
 	SAGE::GameObject* mDoorGameObj = nullptr;

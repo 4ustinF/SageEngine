@@ -19,9 +19,13 @@ protected:
 	void OnInteractStart() override;
 	void OnInteract(float deltaTime) override;
 	void OnInteractEnd() override;
+	bool IsValidInteraction() override;
+
 	void OnEmptiedCharger();
 	void ResetCharger();
 
+	SAGE::CameraService* mCameraService = nullptr;
+	SAGE::SelectionBoxComponent* mSelectionBoxComponent = nullptr;
 	SAGE::MeshRendererComponent* GetFrontMedkitMeshRenderer();
 	SAGE::MeshRendererComponent* mFrontMedkitMeshRenderer = nullptr;
 	SAGE::Graphics::SoundEffectManager* mSoundEffectManager = nullptr;

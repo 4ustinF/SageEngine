@@ -92,6 +92,11 @@ void GameState::Initialize()
 	Animator& barneyGOAnimator = barneyGOAnimatorComp->GetAnimator();
 	barneyGOAnimator.PlayAnimation(static_cast<int>(barneyGOModelComp->GetModel().animationSet.size()) - 9, true);
 
+	// Sandbags
+	mGameWorld.CreateGameObject("../../Assets/Apps/WAW/Templates/static_peleliu_sandbag_lod_0.json");
+	mGameWorld.CreateGameObject("../../Assets/Apps/WAW/Templates/static_peleliu_sandbag_lod_1.json");
+	mGameWorld.CreateGameObject("../../Assets/Apps/WAW/Templates/static_peleliu_sandbag_lod_2.json");
+
 	// TODO: Move over to level asset.
 	renderService->SetSampleFilter(Sampler::Filter::Point);
 	renderService->GetDirectionalLight().direction = Math::Normalize(Vector3(0.0f, -1.0f, 0.0f));
@@ -100,7 +105,7 @@ void GameState::Initialize()
 	StandardEffect& standardEffect = renderService->GetStandardEffect();
 	standardEffect.UseSpecularMap(false);
 	standardEffect.UseBumpMap(false);
-	standardEffect.UseNormalMap(false);
+	standardEffect.UseNormalMap(true); // false
 	standardEffect.UseShadowMap(false);
 
 	mSpriteRenderer = SpriteRenderer::Get();

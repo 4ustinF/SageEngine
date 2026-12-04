@@ -68,3 +68,11 @@
 -scale 0.01 -animOnly ../../Assets/Models/HalfLife/Player/9mmar/9mmar_shoot_01.fbx ../../Assets/Models/HalfLife/Player/9mmar/AnimSets/9mmar_shoot_01.model
 -scale 0.01 -animOnly ../../Assets/Models/HalfLife/Player/9mmar/9mmar_shoot_02.fbx ../../Assets/Models/HalfLife/Player/9mmar/AnimSets/9mmar_shoot_02.model
 
+
+
+
+// WAW
+-scale 0.01 ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD0.fbx ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD0.model
+-scale 0.01 ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.fbx ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.model
+-scale 0.01 ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD2.fbx ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD2.model
+-scale 0.01 ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD3.fbx ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD3.model

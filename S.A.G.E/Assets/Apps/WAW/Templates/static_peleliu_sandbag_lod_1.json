@@ -1,0 +1,19 @@
+{
+  "Name": "Sandbag 1",
+  "Components": {
+    "Transform Component": {
+      "Position": [
+        1.0,
+        -4.572,
+        3.0
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag.material"
+    }
+  }
+}

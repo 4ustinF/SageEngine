@@ -14,6 +14,22 @@
     },
     "Mesh Renderer Component": {
       "MaterialFilePath": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag.material"
+    },
+    "LOD Component": {
+      "Levels": [
+        {
+          "MeshFilePath": "",
+          "TransitionHeight": 0.04
+        },
+        {
+          "MeshFilePath": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.mesh",
+          "TransitionHeight": 0.025
+        },
+        {
+          "MeshFilePath": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD2.mesh",
+          "TransitionHeight": 0.015
+        }
+      ]
     }
   }
 }

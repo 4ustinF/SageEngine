@@ -26,13 +26,13 @@ void LODComponent::LoadComponentFromTemplate(const rj::Value& value)
 		for (const auto& levelValue : value["Levels"].GetArray())
 		{
 			Level level;
-			if (levelValue.HasMember("Mesh"))
+			if (levelValue.HasMember("MeshFilePath"))
 			{
-				level.meshPath = levelValue["Mesh"].GetString();
+				level.meshPath = levelValue["MeshFilePath"].GetString();
 			}
-			if (levelValue.HasMember("Height"))
+			if (levelValue.HasMember("TransitionHeight"))
 			{
-				level.transitionHeight = levelValue["Height"].GetFloat();
+				level.transitionHeight = levelValue["TransitionHeight"].GetFloat();
 			}
 			mLevels.push_back(level);
 		}
@@ -47,7 +47,7 @@ void LODComponent::SaveComponentToTemplate(rj::Value& compObj, rj::MemoryPoolAll
 	for (const Level& level : mLevels)
 	{
 		rj::Value levelObj(rj::kObjectType);
-		levelObj.AddMember("Mesh", rj::Value(level.meshPath.c_str(), allocator), allocator);
+		levelObj.AddMember("MeshFilePath", rj::Value(level.meshPath.c_str(), allocator), allocator);
 		levelObj.AddMember("Height", level.transitionHeight, allocator);
 		levels.PushBack(levelObj, allocator);
 	}
@@ -116,8 +116,6 @@ void LODComponent::DebugUI()
 
 			ImGui::PopID();
 		}
-
-		ImGui::TextDisabled("Add / remove levels via the template for now.");
 	}
 }
 

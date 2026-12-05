@@ -94,8 +94,8 @@ void GameState::Initialize()
 
 	// Sandbags
 	mGameWorld.CreateGameObject("../../Assets/Apps/WAW/Templates/static_peleliu_sandbag_lod_0.json");
-	mGameWorld.CreateGameObject("../../Assets/Apps/WAW/Templates/static_peleliu_sandbag_lod_1.json");
-	mGameWorld.CreateGameObject("../../Assets/Apps/WAW/Templates/static_peleliu_sandbag_lod_2.json");
+	//mGameWorld.CreateGameObject("../../Assets/Apps/WAW/Templates/static_peleliu_sandbag_lod_1.json");
+	//mGameWorld.CreateGameObject("../../Assets/Apps/WAW/Templates/static_peleliu_sandbag_lod_2.json");
 
 	// TODO: Move over to level asset.
 	renderService->SetSampleFilter(Sampler::Filter::Point);

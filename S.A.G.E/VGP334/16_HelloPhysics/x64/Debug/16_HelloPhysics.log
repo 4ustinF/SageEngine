@@ -1,1 +1,7 @@
-﻿  16_HelloPhysics.vcxproj -> D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\16_HelloPhysics.exe
+﻿  GameState.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\VGP334\16_HelloPhysics\GameState.cpp(28,18): error C2039: 'SetSampleSize': is not a member of 'SAGE::Graphics::StandardEffect'
+  WinMain.cpp
+      D:\GitHubFiles\SageEngine\S.A.G.E\Framework\Graphics\Inc\StandardEffect.h(17,8):
+      see declaration of 'SAGE::Graphics::StandardEffect'
+  
+  Generating Code...

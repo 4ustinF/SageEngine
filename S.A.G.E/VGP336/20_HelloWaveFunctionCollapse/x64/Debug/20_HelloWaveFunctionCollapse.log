@@ -1,1 +1,5 @@
-﻿LINK : fatal error LNK1104: cannot open file 'libboost_context-vc143-mt-gd-x64-1_81.lib'
+﻿  GameState.cpp
+  WinMain.cpp
+  Generating Code...
+     Creating library D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\20_HelloWaveFunctionCollapse.lib and object D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\20_HelloWaveFunctionCollapse.exp
+  20_HelloWaveFunctionCollapse.vcxproj -> D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\20_HelloWaveFunctionCollapse.exe

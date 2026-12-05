@@ -36,7 +36,7 @@
     dcl_2d s0
     dcl_2d s1
 
-#line 108 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\DualTextureEffect.fx"
+#line 108 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\DualTextureEffect.fx"
     mov r0.xy, t1.wzyx
     texld r0, r0, s1  // ::overlay<0,1,2,3>
     texld r1, t1, s0  // ::color<0,1,2,3>
@@ -69,10 +69,10 @@ ret
 
 const BYTE DualTextureEffect_PSDualTextureNoFog[] =
 {
-     68,  88,  66,  67, 222,  50, 
-    169, 102, 176, 212,  23, 166, 
-    214, 144, 179,  39, 198,  85, 
-    134,  50,   1,   0,   0,   0, 
+     68,  88,  66,  67, 149, 219, 
+     12, 188,  57, 146,  19,  25, 
+     25,   7,  85, 203,  54, 244, 
+    248,  48,   1,   0,   0,   0, 
      48,   5,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     104,   3,   0,   0, 148,   4, 
@@ -103,7 +103,7 @@ const BYTE DualTextureEffect_PSDualTextureNoFog[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  68, 117,  97, 108,  84, 
     101, 120, 116, 117, 114, 101, 

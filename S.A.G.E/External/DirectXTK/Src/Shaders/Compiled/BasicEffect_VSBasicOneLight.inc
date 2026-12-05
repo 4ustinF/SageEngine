@@ -46,7 +46,7 @@
     dcl_texcoord v0  // vin<0,1,2,3>
     dcl_texcoord1 v1  // vin<4,5,6>
 
-#line 56 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 56 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp3 r0.x, v1, c12
     dp3 r0.y, v1, c13
     dp3 r0.z, v1, c14
@@ -91,21 +91,21 @@
 #line 60
     dp4 oPos.z, v0, c17  // ::VSBasicOneLight<10>
 
-#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 r0.x, v0, c8
     max r0.x, r0.x, c19.x
     min oT1.w, r0.x, c19.y  // ::VSBasicOneLight<7>
 
-#line 60 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 60 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp4 r0.x, v0, c15  // ::vout<0>
     dp4 r0.y, v0, c16  // ::vout<1>
     dp4 r0.z, v0, c18  // ::vout<3>
 
-#line 260 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 260 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     mad oPos.xy, r0.z, c0, r0  // ::VSBasicOneLight<8,9>
     mov oPos.w, r0.z  // ::VSBasicOneLight<11>
 
-#line 43 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 43 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     mov oT0.w, c1.w  // ::VSBasicOneLight<3>
 
 // approximately 42 instruction slots used
@@ -160,10 +160,10 @@ ret
 
 const BYTE BasicEffect_VSBasicOneLight[] =
 {
-     68,  88,  66,  67, 244, 104, 
-    176, 117,  81, 178, 157, 216, 
-     48,  33, 245,  93,   8, 173, 
-     63,  55,   1,   0,   0,   0, 
+     68,  88,  66,  67,  93,  46, 
+    139, 252,   2,  62, 181, 187, 
+    157, 177, 181,  31,   4,  89, 
+     40, 183,   1,   0,   0,   0, 
     148,  14,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
      28,   9,   0,   0, 212,  13, 
@@ -205,7 +205,7 @@ const BYTE BasicEffect_VSBasicOneLight[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  76, 105, 103, 
     104, 116, 105, 110, 103,  46, 
@@ -218,7 +218,7 @@ const BYTE BasicEffect_VSBasicOneLight[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  67, 111, 109, 
     109, 111, 110,  46, 102, 120, 
@@ -231,7 +231,7 @@ const BYTE BasicEffect_VSBasicOneLight[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  66,  97, 115, 105,  99, 
      69, 102, 102, 101,  99, 116, 

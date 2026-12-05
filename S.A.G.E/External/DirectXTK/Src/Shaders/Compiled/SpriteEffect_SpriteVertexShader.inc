@@ -42,7 +42,7 @@
     dcl_texcoord1 v1  // texCoord<0,1>
     dcl_texcoord2 v2  // position<0,1,2,3>
 
-#line 21 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\SpriteEffect.fx"
+#line 21 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\SpriteEffect.fx"
     mul r0, v2.y, c2
     mad r0, v2.x, c1, r0
     mad r0, v2.z, c3, r0
@@ -74,10 +74,10 @@ ret
 
 const BYTE SpriteEffect_SpriteVertexShader[] =
 {
-     68,  88,  66,  67, 166, 198, 
-    168, 192, 228,  36, 111, 179, 
-    115,  46, 195, 246, 242, 153, 
-    228,  99,   1,   0,   0,   0, 
+     68,  88,  66,  67,  98,   3, 
+     95, 253, 147, 112,  77,  95, 
+    144, 159, 206, 130, 218, 201, 
+    242,   4,   1,   0,   0,   0, 
      52,   5,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
      20,   3,   0,   0,  76,   4, 
@@ -109,7 +109,7 @@ const BYTE SpriteEffect_SpriteVertexShader[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  83, 112, 114, 
     105, 116, 101,  69, 102, 102, 

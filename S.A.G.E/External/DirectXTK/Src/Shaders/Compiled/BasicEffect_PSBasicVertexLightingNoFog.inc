@@ -24,7 +24,7 @@
     dcl t0  // pin<0,1,2,3>
     dcl t1  // pin<4,5,6,7>
 
-#line 23 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 23 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     mov r0, t0  // pin<0,1,2,3>
     mad r0.xyz, t1, r0.w, r0  // AddSpecular::color<0,1,2>
     mov r0.w, t0.w
@@ -43,10 +43,10 @@ ret
 
 const BYTE BasicEffect_PSBasicVertexLightingNoFog[] =
 {
-     68,  88,  66,  67, 245, 159, 
-    171, 225, 234,  11, 101, 161, 
-    143, 143, 150, 102, 161, 147, 
-    238,  82,   1,   0,   0,   0, 
+     68,  88,  66,  67, 247, 193, 
+     40, 250,  27, 117, 138, 216, 
+    211,  22, 124, 105, 147, 202, 
+     37, 155,   1,   0,   0,   0, 
     120,   3,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     140,   2,   0,   0, 252,   2, 
@@ -75,7 +75,7 @@ const BYTE BasicEffect_PSBasicVertexLightingNoFog[] =
      71,  46,  69,  92,  69, 120, 
     116, 101, 114, 110,  97, 108, 
      92,  68, 105, 114, 101,  99, 
-    116,  88,  84,  75,  92,  83, 
+    116,  88,  84,  75,  92, 115, 
     114,  99,  92,  83, 104,  97, 
     100, 101, 114, 115,  92,  67, 
     111, 109, 109, 111, 110,  46, 

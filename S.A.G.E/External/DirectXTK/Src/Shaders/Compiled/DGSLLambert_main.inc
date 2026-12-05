@@ -39,7 +39,7 @@
     dcl t0  // pixel<4,5,6,7>
     dcl t2.xyz  // pixel<10,11,12>
 
-#line 95 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\DGSLLambert.hlsl"
+#line 95 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\DGSLLambert.hlsl"
     nrm r0.xyz, t2  // ::worldNormal<0,1,2>
 
 #line 78
@@ -103,10 +103,10 @@ ret
 
 const BYTE DGSLLambert_main[] =
 {
-     68,  88,  66,  67,  60, 159, 
-    112, 126, 188,  97, 224, 120, 
-     30, 130, 128, 219,  26, 189, 
-    164, 161,   1,   0,   0,   0, 
+     68,  88,  66,  67,  39,  85, 
+    249,  37,  24,  30,  22, 224, 
+    209,  80,  72,  90,  48,  19, 
+    208,  28,   1,   0,   0,   0, 
      12,   9,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     120,   5,   0,   0, 236,   7, 
@@ -141,7 +141,7 @@ const BYTE DGSLLambert_main[] =
      71,  46,  69,  92,  69, 120, 
     116, 101, 114, 110,  97, 108, 
      92,  68, 105, 114, 101,  99, 
-    116,  88,  84,  75,  92,  83, 
+    116,  88,  84,  75,  92, 115, 
     114,  99,  92,  83, 104,  97, 
     100, 101, 114, 115,  92,  68, 
      71,  83,  76,  76,  97, 109, 

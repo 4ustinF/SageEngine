@@ -44,7 +44,7 @@
     dcl_texcoord v0  // vin<0,1,2,3>
     dcl_texcoord1 v1  // vin<4,5,6>
 
-#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp4 oPos.z, v0, c11  // ::VSBasicPixelLighting<13>
     dp4 oT0.x, v0, c3  // ::VSBasicPixelLighting<0>
     dp4 oT0.y, v0, c4  // ::VSBasicPixelLighting<1>
@@ -56,17 +56,17 @@
     rsq r0.w, r0.w
     mul oT1.xyz, r0.w, r0  // ::VSBasicPixelLighting<4,5,6>
 
-#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 r0.x, v0, c2
     max r0.x, r0.x, c13.x
     min oT0.w, r0.x, c13.y  // ::VSBasicPixelLighting<3>
 
-#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp4 r0.x, v0, c9  // ::vout<0>
     dp4 r0.y, v0, c10  // ::vout<1>
     dp4 r0.z, v0, c12  // ::vout<3>
 
-#line 370 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 370 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     mad oPos.xy, r0.z, c0, r0  // ::VSBasicPixelLighting<11,12>
     mov oPos.w, r0.z  // ::VSBasicPixelLighting<14>
 
@@ -106,10 +106,10 @@ ret
 
 const BYTE BasicEffect_VSBasicPixelLighting[] =
 {
-     68,  88,  66,  67,  99, 177, 
-    179, 249,  90, 253, 205, 130, 
-     79, 162,  34,  74, 105, 135, 
-    128,  79,   1,   0,   0,   0, 
+     68,  88,  66,  67,  54,  14, 
+    124, 109, 161,  46, 174,  59, 
+    160, 192, 234, 116,   6, 103, 
+    170, 116,   1,   0,   0,   0, 
      76,   9,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
      16,   6,   0,   0, 108,   8, 
@@ -145,7 +145,7 @@ const BYTE BasicEffect_VSBasicPixelLighting[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  76, 105, 103, 
     104, 116, 105, 110, 103,  46, 
@@ -158,7 +158,7 @@ const BYTE BasicEffect_VSBasicPixelLighting[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  67, 111, 109, 
     109, 111, 110,  46, 102, 120, 
@@ -171,7 +171,7 @@ const BYTE BasicEffect_VSBasicPixelLighting[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  66,  97, 115, 105,  99, 
      69, 102, 102, 101,  99, 116, 

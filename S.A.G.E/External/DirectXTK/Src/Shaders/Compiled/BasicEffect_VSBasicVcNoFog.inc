@@ -40,18 +40,18 @@
     dcl_texcoord v0  // vin<0,1,2,3>
     dcl_texcoord1 v1  // vin<4,5,6,7>
 
-#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 oPos.z, v0, c4  // ::VSBasicVcNoFog<6>
 
-#line 85 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 85 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     mul oT0, v1, c1  // ::VSBasicVcNoFog<0,1,2,3>
 
-#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 r0.x, v0, c2  // ::vout<0>
     dp4 r0.y, v0, c3  // ::vout<1>
     dp4 r0.z, v0, c5  // ::vout<3>
 
-#line 78 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 78 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     mad oPos.xy, r0.z, c0, r0  // ::VSBasicVcNoFog<4,5>
     mov oPos.w, r0.z  // ::VSBasicVcNoFog<7>
 
@@ -73,10 +73,10 @@ ret
 
 const BYTE BasicEffect_VSBasicVcNoFog[] =
 {
-     68,  88,  66,  67,  45, 119, 
-    209,  92, 100, 249, 230,  30, 
-    111,  17,  92,  49,  43,  59, 
-     29,  65,   1,   0,   0,   0, 
+     68,  88,  66,  67, 147,  64, 
+    113, 118, 248, 212, 157, 152, 
+    127,  12, 221,  56, 120, 139, 
+    113,  47,   1,   0,   0,   0, 
     144,   5,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     240,   3,   0,   0, 232,   4, 
@@ -110,7 +110,7 @@ const BYTE BasicEffect_VSBasicVcNoFog[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  67, 111, 109, 
     109, 111, 110,  46, 102, 120, 
@@ -123,7 +123,7 @@ const BYTE BasicEffect_VSBasicVcNoFog[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  66,  97, 115, 105,  99, 
      69, 102, 102, 101,  99, 116, 

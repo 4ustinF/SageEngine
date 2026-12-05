@@ -29,7 +29,7 @@
     ps_2_0
     dcl t0  // pixel<4,5,6,7>
 
-#line 79 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\DGSLUnlit.hlsl"
+#line 79 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\DGSLUnlit.hlsl"
     mov oC0, t0  // ::main<0,1,2,3>
 
 // approximately 1 instruction slot used
@@ -43,10 +43,10 @@ ret
 
 const BYTE DGSLUnlit_main[] =
 {
-     68,  88,  66,  67, 150,  69, 
-     75, 163, 166, 228, 224,  15, 
-    211, 192, 176, 197,  28, 240, 
-    227,  32,   1,   0,   0,   0, 
+     68,  88,  66,  67,  44, 106, 
+    128,  55, 204,  22, 209,   5, 
+     30, 124,  80, 208, 245,  55, 
+    239,  33,   1,   0,   0,   0, 
     196,   3,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     100,   2,   0,   0, 164,   2, 
@@ -75,7 +75,7 @@ const BYTE DGSLUnlit_main[] =
      71,  46,  69,  92,  69, 120, 
     116, 101, 114, 110,  97, 108, 
      92,  68, 105, 114, 101,  99, 
-    116,  88,  84,  75,  92,  83, 
+    116,  88,  84,  75,  92, 115, 
     114,  99,  92,  83, 104,  97, 
     100, 101, 114, 115,  92,  68, 
      71,  83,  76,  85, 110, 108, 

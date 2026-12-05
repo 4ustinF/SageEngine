@@ -2,7 +2,7 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>D:\AzureDevOps\S.A.G.E\x64\Debug\07_HelloLighting.exe</FullPath>
+      <FullPath>D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\07_HelloLighting.exe</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />

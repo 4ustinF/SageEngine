@@ -22,7 +22,7 @@
     ps_2_0
     dcl t0  // pin<0,1,2,3>
 
-#line 503 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 503 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     mov oC0, t0  // ::PSBasicNoFog<0,1,2,3>
 
 // approximately 1 instruction slot used
@@ -36,10 +36,10 @@ ret
 
 const BYTE BasicEffect_PSBasicNoFog[] =
 {
-     68,  88,  66,  67, 158, 190, 
-    254, 246,  50, 164,  36, 211, 
-    252,  95, 198, 192, 235, 169, 
-    223, 122,   1,   0,   0,   0, 
+     68,  88,  66,  67, 167, 102, 
+    235,  97,  31,  43, 194, 241, 
+    229, 217,  55, 194,  75, 222, 
+    197, 248,   1,   0,   0,   0, 
     112,   2,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     204,   1,   0,   0,  12,   2, 
@@ -68,7 +68,7 @@ const BYTE BasicEffect_PSBasicNoFog[] =
      71,  46,  69,  92,  69, 120, 
     116, 101, 114, 110,  97, 108, 
      92,  68, 105, 114, 101,  99, 
-    116,  88,  84,  75,  92,  83, 
+    116,  88,  84,  75,  92, 115, 
     114,  99,  92,  83, 104,  97, 
     100, 101, 114, 115,  92,  66, 
      97, 115, 105,  99,  69, 102, 

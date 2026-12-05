@@ -51,7 +51,7 @@
     dcl_texcoord2 v2  // vin<7,8>
     dcl_texcoord3 v3  // vin<9,10,11,12>
 
-#line 54 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 54 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp4 r0.x, v0, c9  // ::pos_ws<0>
     dp4 r0.y, v0, c10  // ::pos_ws<1>
     dp4 r0.z, v0, c11  // ::pos_ws<2>
@@ -87,10 +87,10 @@
     mov r2.xyz, c1  // Parameters::DiffuseColor<0,1,2>
     mad r1.xyz, r1, r2, c2  // ::result<0,1,2>
 
-#line 348 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 348 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     mul oT0.xyz, r1, v3  // ::VSBasicOneLightTxVc<0,1,2>
 
-#line 39 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 39 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     pow r1.x, r0.x, c3.w
     mul r0.x, r0.y, r1.x  // ::specular<0>
 
@@ -101,20 +101,20 @@
 #line 60
     dp4 oPos.z, v0, c17  // ::VSBasicOneLightTxVc<12>
 
-#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 r0.x, v0, c8
     max r0.x, r0.x, c19.x
     min oT1.w, r0.x, c19.y  // ::VSBasicOneLightTxVc<7>
 
-#line 348 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 348 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     mul oT0.w, v3.w, c1.w  // ::VSBasicOneLightTxVc<3>
 
-#line 60 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 60 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp4 r0.x, v0, c15  // ::vout<0>
     dp4 r0.y, v0, c16  // ::vout<1>
     dp4 r0.z, v0, c18  // ::vout<3>
 
-#line 340 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 340 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     mad oPos.xy, r0.z, c0, r0  // ::VSBasicOneLightTxVc<10,11>
     mov oPos.w, r0.z  // ::VSBasicOneLightTxVc<13>
 
@@ -178,10 +178,10 @@ ret
 
 const BYTE BasicEffect_VSBasicOneLightTxVc[] =
 {
-     68,  88,  66,  67, 229, 140, 
-    150, 143, 115,  32,  48, 240, 
-     21, 103,  44,  61,  99,  79, 
-     95, 146,   1,   0,   0,   0, 
+     68,  88,  66,  67, 141, 106, 
+     30, 160,  62, 132,  50,   3, 
+     35,  81, 205, 206,  85,  80, 
+    110,  32,   1,   0,   0,   0, 
      84,  16,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
      32,  10,   0,   0,  52,  15, 
@@ -223,7 +223,7 @@ const BYTE BasicEffect_VSBasicOneLightTxVc[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  76, 105, 103, 
     104, 116, 105, 110, 103,  46, 
@@ -236,7 +236,7 @@ const BYTE BasicEffect_VSBasicOneLightTxVc[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  66,  97, 115, 
     105,  99,  69, 102, 102, 101, 
@@ -249,7 +249,7 @@ const BYTE BasicEffect_VSBasicOneLightTxVc[] =
      71,  46,  69,  92,  69, 120, 
     116, 101, 114, 110,  97, 108, 
      92,  68, 105, 114, 101,  99, 
-    116,  88,  84,  75,  92,  83, 
+    116,  88,  84,  75,  92, 115, 
     114,  99,  92,  83, 104,  97, 
     100, 101, 114, 115,  92,  67, 
     111, 109, 109, 111, 110,  46, 

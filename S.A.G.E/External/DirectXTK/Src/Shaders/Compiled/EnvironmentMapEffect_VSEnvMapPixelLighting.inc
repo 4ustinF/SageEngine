@@ -47,7 +47,7 @@
     dcl_texcoord1 v1  // vin<4,5,6>
     dcl_texcoord2 v2  // vin<7,8>
 
-#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp4 oPos.z, v0, c11  // ::VSEnvMapPixelLighting<15>
     dp4 oT1.x, v0, c3  // ::VSEnvMapPixelLighting<2>
     dp4 oT1.y, v0, c4  // ::VSEnvMapPixelLighting<3>
@@ -59,17 +59,17 @@
     rsq r0.w, r0.w
     mul oT2.xyz, r0.w, r0  // ::VSEnvMapPixelLighting<6,7,8>
 
-#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 r0.x, v0, c2
     max r0.x, r0.x, c13.x
     min oT1.w, r0.x, c13.y  // ::VSEnvMapPixelLighting<5>
 
-#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp4 r0.x, v0, c9  // ::vout<0>
     dp4 r0.y, v0, c10  // ::vout<1>
     dp4 r0.z, v0, c12  // ::vout<3>
 
-#line 236 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\EnvironmentMapEffect.fx"
+#line 236 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\EnvironmentMapEffect.fx"
     mad oPos.xy, r0.z, c0, r0  // ::VSEnvMapPixelLighting<13,14>
     mov oPos.w, r0.z  // ::VSEnvMapPixelLighting<16>
 
@@ -113,10 +113,10 @@ ret
 
 const BYTE EnvironmentMapEffect_VSEnvMapPixelLighting[] =
 {
-     68,  88,  66,  67,  18, 223, 
-     80, 160, 105,  82,  56, 167, 
-    109, 108,  21, 243, 237,  21, 
-    115, 150,   1,   0,   0,   0, 
+     68,  88,  66,  67, 103, 136, 
+    223, 203, 108,  31, 250, 153, 
+    115, 128, 149,  60, 160,  50, 
+    171, 157,   1,   0,   0,   0, 
      36,  10,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     132,   6,   0,   0,  12,   9, 
@@ -152,7 +152,7 @@ const BYTE EnvironmentMapEffect_VSEnvMapPixelLighting[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  76, 105, 103, 
     104, 116, 105, 110, 103,  46, 
@@ -165,7 +165,7 @@ const BYTE EnvironmentMapEffect_VSEnvMapPixelLighting[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  67, 111, 109, 
     109, 111, 110,  46, 102, 120, 
@@ -178,7 +178,7 @@ const BYTE EnvironmentMapEffect_VSEnvMapPixelLighting[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  69, 110, 118, 105, 114, 
     111, 110, 109, 101, 110, 116, 

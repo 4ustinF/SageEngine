@@ -41,7 +41,7 @@
     dcl t2.xy  // pin<8,9>
     dcl_2d s0
 
-#line 110 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\AlphaTestEffect.fx"
+#line 110 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\AlphaTestEffect.fx"
     texld r0, t2, s0
     mad r1.w, r0.w, t0.w, -c0.x
     mul r0, r0, t0  // ::color<0,1,2,3>
@@ -50,7 +50,7 @@
     cmp r1, r1.x, c0.w, c0.z
     texkill r1
 
-#line 17 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 17 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     mad r1.xyz, c1, r0.w, -r0
     mad r0.xyz, t1.w, r1, r0  // ApplyFog::color<0,1,2>
     mov oC0, r0  // ::PSAlphaTestEqNe<0,1,2,3>
@@ -81,10 +81,10 @@ ret
 
 const BYTE AlphaTestEffect_PSAlphaTestEqNe[] =
 {
-     68,  88,  66,  67, 228, 120, 
-     92, 142, 137,  76, 142,  11, 
-    235, 159,  96, 204,  18,  67, 
-    188, 235,   1,   0,   0,   0, 
+     68,  88,  66,  67,  79,  20, 
+      8,   2, 195, 105, 150,  14, 
+    228, 120,  77, 200, 157, 152, 
+    111,  23,   1,   0,   0,   0, 
      64,   6,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     228,   3,   0,   0, 164,   5, 
@@ -116,7 +116,7 @@ const BYTE AlphaTestEffect_PSAlphaTestEqNe[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  65, 108, 112, 
     104,  97,  84, 101, 115, 116, 
@@ -130,7 +130,7 @@ const BYTE AlphaTestEffect_PSAlphaTestEqNe[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  67, 111, 109, 
     109, 111, 110,  46, 102, 120, 

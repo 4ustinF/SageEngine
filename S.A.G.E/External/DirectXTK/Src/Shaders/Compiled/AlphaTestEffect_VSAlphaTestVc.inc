@@ -45,7 +45,7 @@
     dcl_texcoord1 v1  // vin<4,5>
     dcl_texcoord2 v2  // vin<6,7,8,9>
 
-#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 oPos.z, v0, c5  // ::VSAlphaTestVc<12>
 
 #line 11
@@ -53,22 +53,22 @@
     max r0.x, r0.x, c7.x
     min oT1.w, r0.x, c7.y  // ::VSAlphaTestVc<7>
 
-#line 62 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\AlphaTestEffect.fx"
+#line 62 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\AlphaTestEffect.fx"
     mul oT0, v2, c1  // ::VSAlphaTestVc<0,1,2,3>
 
-#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 r0.x, v0, c3  // ::vout<0>
     dp4 r0.y, v0, c4  // ::vout<1>
     dp4 r0.z, v0, c6  // ::vout<3>
 
-#line 54 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\AlphaTestEffect.fx"
+#line 54 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\AlphaTestEffect.fx"
     mad oPos.xy, r0.z, c0, r0  // ::VSAlphaTestVc<10,11>
     mov oPos.w, r0.z  // ::VSAlphaTestVc<13>
 
-#line 42 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 42 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     mov oT1.xyz, c7.x  // ::VSAlphaTestVc<4,5,6>
 
-#line 61 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\AlphaTestEffect.fx"
+#line 61 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\AlphaTestEffect.fx"
     mov oT2.xy, v1  // ::VSAlphaTestVc<8,9>
 
 // approximately 12 instruction slots used
@@ -95,10 +95,10 @@ ret
 
 const BYTE AlphaTestEffect_VSAlphaTestVc[] =
 {
-     68,  88,  66,  67, 116,   7, 
-    227, 252, 121, 235,  81, 227, 
-     43,  18, 171,  51, 160, 246, 
-    252,  79,   1,   0,   0,   0, 
+     68,  88,  66,  67, 192, 235, 
+     31,  67, 154, 125,  39, 218, 
+    150,  79, 191, 150,  47,  75, 
+    208, 100,   1,   0,   0,   0, 
     104,   7,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     248,   4,   0,   0, 104,   6, 
@@ -132,7 +132,7 @@ const BYTE AlphaTestEffect_VSAlphaTestVc[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  67, 111, 109, 
     109, 111, 110,  46, 102, 120, 
@@ -145,7 +145,7 @@ const BYTE AlphaTestEffect_VSAlphaTestVc[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  65, 108, 112, 104,  97, 
      84, 101, 115, 116,  69, 102, 

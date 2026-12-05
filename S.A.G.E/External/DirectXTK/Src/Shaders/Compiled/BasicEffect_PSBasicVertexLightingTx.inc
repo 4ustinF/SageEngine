@@ -41,11 +41,11 @@
     dcl t2.xy  // pin<8,9>
     dcl_2d s0
 
-#line 551 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 551 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     texld r0, t2, s0
     mul r0, r0, t0  // ::color<0,1,2,3>
 
-#line 23 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 23 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     mad r1.xyz, t1, r0.w, r0  // AddSpecular::color<0,1,2>
 
 #line 17
@@ -75,10 +75,10 @@ ret
 
 const BYTE BasicEffect_PSBasicVertexLightingTx[] =
 {
-     68,  88,  66,  67,  90, 227, 
-      3,  57, 178, 118,   5, 209, 
-     80, 242, 173, 157, 183, 124, 
-     20,  71,   1,   0,   0,   0, 
+     68,  88,  66,  67, 176,  22, 
+     20,  85,  68,  47,  61, 163, 
+    245, 161, 247,  92, 142,  25, 
+     80,  42,   1,   0,   0,   0, 
     152,   5,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     188,   3,   0,   0, 252,   4, 
@@ -110,7 +110,7 @@ const BYTE BasicEffect_PSBasicVertexLightingTx[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  66,  97, 115, 
     105,  99,  69, 102, 102, 101, 
@@ -123,7 +123,7 @@ const BYTE BasicEffect_PSBasicVertexLightingTx[] =
      71,  46,  69,  92,  69, 120, 
     116, 101, 114, 110,  97, 108, 
      92,  68, 105, 114, 101,  99, 
-    116,  88,  84,  75,  92,  83, 
+    116,  88,  84,  75,  92, 115, 
     114,  99,  92,  83, 104,  97, 
     100, 101, 114, 115,  92,  67, 
     111, 109, 109, 111, 110,  46, 

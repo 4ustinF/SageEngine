@@ -46,7 +46,7 @@
     dcl_2d s0
     dcl_cube s1
 
-#line 92 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\EnvironmentMapEffect.fx"
+#line 92 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\EnvironmentMapEffect.fx"
     nrm r0.xyz, t2  // ::worldNormal<0,1,2>
     add r1.xyz, -t1, c10
     nrm r2.xyz, r1  // ::eyeVector<0,1,2>
@@ -62,7 +62,7 @@
 #line 100
     texld r1, r1, s1
 
-#line 33 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 33 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp3 r4.x, -c4, r0  // ::dotL<0>
     dp3 r4.y, -c5, r0  // ::dotL<1>
     dp3 r4.z, -c6, r0  // ::dotL<2>
@@ -78,7 +78,7 @@
     mov r5.xyz, c2  // Parameters::DiffuseColor<0,1,2>
     mad r4.xyz, r4, r5, c3  // ::result<0,1,2>
 
-#line 89 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\EnvironmentMapEffect.fx"
+#line 89 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\EnvironmentMapEffect.fx"
     mul r3, r3, t3  // ::color<0,1,2,3>
 
 #line 96
@@ -102,7 +102,7 @@
 #line 109
     mad r0.xyz, c0, r0.w, r0  // ::color<0,1,2>
 
-#line 17 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 17 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     mad r1.xyz, c11, r3.w, -r0
     mad r3.xyz, t1.w, r1, r0  // ApplyFog::color<0,1,2>
     mov oC0, r3  // ::PSEnvMapPixelLightingFresnel<0,1,2,3>
@@ -164,10 +164,10 @@ ret
 
 const BYTE EnvironmentMapEffect_PSEnvMapPixelLightingFresnel[] =
 {
-     68,  88,  66,  67, 126, 142, 
-     56,  27, 224, 172, 111,  62, 
-     61, 185,  20, 237, 207,  11, 
-     12,  70,   1,   0,   0,   0, 
+     68,  88,  66,  67, 218,  55, 
+    164,  22, 137,  53, 114,  93, 
+    224, 248, 170,   5, 174,  82, 
+    229,  24,   1,   0,   0,   0, 
     160,  15,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     128,   9,   0,   0, 236,  14, 
@@ -200,7 +200,7 @@ const BYTE EnvironmentMapEffect_PSEnvMapPixelLightingFresnel[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  69, 110, 118, 105, 114, 
     111, 110, 109, 101, 110, 116, 
@@ -215,7 +215,7 @@ const BYTE EnvironmentMapEffect_PSEnvMapPixelLightingFresnel[] =
     120, 116, 101, 114, 110,  97, 
     108,  92,  68, 105, 114, 101, 
      99, 116,  88,  84,  75,  92, 
-     83, 114,  99,  92,  83, 104, 
+    115, 114,  99,  92,  83, 104, 
      97, 100, 101, 114, 115,  92, 
      76, 105, 103, 104, 116, 105, 
     110, 103,  46, 102, 120, 104, 
@@ -228,7 +228,7 @@ const BYTE EnvironmentMapEffect_PSEnvMapPixelLightingFresnel[] =
     120, 116, 101, 114, 110,  97, 
     108,  92,  68, 105, 114, 101, 
      99, 116,  88,  84,  75,  92, 
-     83, 114,  99,  92,  83, 104, 
+    115, 114,  99,  92,  83, 104, 
      97, 100, 101, 114, 115,  92, 
      67, 111, 109, 109, 111, 110, 
      46, 102, 120, 104,   0, 171, 

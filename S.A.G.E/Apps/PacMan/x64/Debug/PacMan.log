@@ -1,44 +1,165 @@
 ﻿  GameManagerService.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'GameManagerService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,19): error C2039: 'CoroutineSystem': is not a member of 'SAGE'
+  (compiling source file 'GameManagerService.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,34): error C2143: syntax error: missing ';' before '*'
+  (compiling source file 'GameManagerService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,19): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file 'GameManagerService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,62): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'GameManagerService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'GameManagerService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file 'GameManagerService.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,30): error C3646: 'GoToNextLevel': unknown override specifier
+  (compiling source file 'GameManagerService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,43): error C2059: syntax error: '('
+  (compiling source file 'GameManagerService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,45): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'GameManagerService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(13,23): error C2039: 'Coroutine': is not a member of 'SAGE'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(13,23): error C2871: 'Coroutine': a namespace with this name does not exist
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(20,2): error C2065: 'mCoroutineSystem': undeclared identifier
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(20,21): error C2653: 'CoroutineSystem': is not a class or namespace name
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(20,38): error C3861: 'Get': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(100,2): error C2065: 'mCoroutineSystem': undeclared identifier
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(346,3): error C2065: 'mCoroutineSystem': undeclared identifier
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(346,36): error C3861: 'GoToNextLevel': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(651,32): error C2039: 'GoToNextLevel': is not a member of 'GameManagerService'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(29,7):
+      see declaration of 'GameManagerService'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(651,1): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(651,32): error C2146: syntax error: missing ';' before identifier 'GoToNextLevel'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(652,1): error C2143: syntax error: missing ';' before '{'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.cpp(652,1): error C2447: '{': missing function header (old-style formal list?)
   GameState.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,19): error C2039: 'CoroutineSystem': is not a member of 'SAGE'
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,34): error C2143: syntax error: missing ';' before '*'
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,19): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,62): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,30): error C3646: 'GoToNextLevel': unknown override specifier
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,43): error C2059: syntax error: '('
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,45): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/PacMan/GameState.cpp')
+  
   GhostAnimatorComponent.cpp
   GhostControllerComponent.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,19): error C2039: 'CoroutineSystem': is not a member of 'SAGE'
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,34): error C2143: syntax error: missing ';' before '*'
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,19): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,62): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,30): error C3646: 'GoToNextLevel': unknown override specifier
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,43): error C2059: syntax error: '('
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,45): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/PacMan/GhostControllerComponent.cpp')
+  
   PlayerAnimatorComponent.cpp
   PlayerControllerComponent.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,19): error C2039: 'CoroutineSystem': is not a member of 'SAGE'
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,34): error C2143: syntax error: missing ';' before '*'
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,19): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(66,62): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,30): error C3646: 'GoToNextLevel': unknown override specifier
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,43): error C2059: syntax error: '('
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\GameManagerService.h(165,45): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/PacMan/PlayerControllerComponent.cpp')
+  
   TileMapService.cpp
 D:\GitHubFiles\SageEngine\S.A.G.E\Apps\PacMan\TileMapService.cpp(372,13): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
   WinMain.cpp
   Generating Code...
-     Creating library D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\PacMan.lib and object D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\PacMan.exp
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BaseColliderComponent::LoadComponentFromTemplate(class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > const &)" (?LoadComponentFromTemplate@BaseColliderComponent@SAGE@@UEAAXAEBV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BaseColliderComponent::SaveComponentToTemplate(class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > &,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> &)" (?SaveComponentToTemplate@BaseColliderComponent@SAGE@@UEAAXAEAV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@AEAV?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@4@@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BaseColliderComponent::Initialize(void)" (?Initialize@BaseColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BaseColliderComponent::Terminate(void)" (?Terminate@BaseColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BaseColliderComponent::OnEnable(void)" (?OnEnable@BaseColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BaseColliderComponent::OnDisable(void)" (?OnDisable@BaseColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: static void * __cdecl SAGE::BoxColliderComponent::operator new(unsigned __int64)" (??2BoxColliderComponent@SAGE@@SAPEAX_K@Z) referenced in function "class std::unique_ptr<class SAGE::BoxColliderComponent,struct std::default_delete<class SAGE::BoxColliderComponent> > __cdecl std::make_unique<class SAGE::BoxColliderComponent,0>(void)" (??$make_unique@VBoxColliderComponent@SAGE@@$$V$0A@@std@@YA?AV?$unique_ptr@VBoxColliderComponent@SAGE@@U?$default_delete@VBoxColliderComponent@SAGE@@@std@@@0@XZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: static void __cdecl SAGE::BoxColliderComponent::operator delete(void *)" (??3BoxColliderComponent@SAGE@@SAXPEAX@Z) referenced in function "public: virtual void * __cdecl SAGE::BoxColliderComponent::`scalar deleting destructor'(unsigned int)" (??_GBoxColliderComponent@SAGE@@UEAAPEAXI@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: virtual void __cdecl SAGE::BoxColliderComponent::LoadComponentFromTemplate(class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > const &)" (?LoadComponentFromTemplate@BoxColliderComponent@SAGE@@UEAAXAEBV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@@Z) referenced in function "void __cdecl SAGE::GameObjectFactory::TryMakeComponent(char const *,class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > const &,class SAGE::GameObject &)" (?TryMakeComponent@GameObjectFactory@SAGE@@YAXPEBDAEBV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@AEAVGameObject@2@@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BoxColliderComponent::SaveComponentToTemplate(class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > &,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> &)" (?SaveComponentToTemplate@BoxColliderComponent@SAGE@@UEAAXAEAV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@AEAV?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@4@@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BoxColliderComponent::Initialize(void)" (?Initialize@BoxColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BoxColliderComponent::Terminate(void)" (?Terminate@BoxColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BoxColliderComponent::DebugUI(void)" (?DebugUI@BoxColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::BoxColliderComponent::OnEnable(void)" (?OnEnable@BoxColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: static void * __cdecl SAGE::CapsuleColliderComponent::operator new(unsigned __int64)" (??2CapsuleColliderComponent@SAGE@@SAPEAX_K@Z) referenced in function "class std::unique_ptr<class SAGE::CapsuleColliderComponent,struct std::default_delete<class SAGE::CapsuleColliderComponent> > __cdecl std::make_unique<class SAGE::CapsuleColliderComponent,0>(void)" (??$make_unique@VCapsuleColliderComponent@SAGE@@$$V$0A@@std@@YA?AV?$unique_ptr@VCapsuleColliderComponent@SAGE@@U?$default_delete@VCapsuleColliderComponent@SAGE@@@std@@@0@XZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: static void __cdecl SAGE::CapsuleColliderComponent::operator delete(void *)" (??3CapsuleColliderComponent@SAGE@@SAXPEAX@Z) referenced in function "public: virtual void * __cdecl SAGE::CapsuleColliderComponent::`scalar deleting destructor'(unsigned int)" (??_GCapsuleColliderComponent@SAGE@@UEAAPEAXI@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: virtual void __cdecl SAGE::CapsuleColliderComponent::LoadComponentFromTemplate(class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > const &)" (?LoadComponentFromTemplate@CapsuleColliderComponent@SAGE@@UEAAXAEBV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@@Z) referenced in function "void __cdecl SAGE::GameObjectFactory::TryMakeComponent(char const *,class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > const &,class SAGE::GameObject &)" (?TryMakeComponent@GameObjectFactory@SAGE@@YAXPEBDAEBV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@AEAVGameObject@2@@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::CapsuleColliderComponent::SaveComponentToTemplate(class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > &,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> &)" (?SaveComponentToTemplate@CapsuleColliderComponent@SAGE@@UEAAXAEAV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@AEAV?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@4@@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::CapsuleColliderComponent::Initialize(void)" (?Initialize@CapsuleColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::CapsuleColliderComponent::Terminate(void)" (?Terminate@CapsuleColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::CapsuleColliderComponent::DebugUI(void)" (?DebugUI@CapsuleColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::CapsuleColliderComponent::OnEnable(void)" (?OnEnable@CapsuleColliderComponent@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: static void * __cdecl SAGE::RigidBodyComponentOld::operator new(unsigned __int64)" (??2RigidBodyComponentOld@SAGE@@SAPEAX_K@Z) referenced in function "class std::unique_ptr<class SAGE::RigidBodyComponentOld,struct std::default_delete<class SAGE::RigidBodyComponentOld> > __cdecl std::make_unique<class SAGE::RigidBodyComponentOld,0>(void)" (??$make_unique@VRigidBodyComponentOld@SAGE@@$$V$0A@@std@@YA?AV?$unique_ptr@VRigidBodyComponentOld@SAGE@@U?$default_delete@VRigidBodyComponentOld@SAGE@@@std@@@0@XZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: static void __cdecl SAGE::RigidBodyComponentOld::operator delete(void *)" (??3RigidBodyComponentOld@SAGE@@SAXPEAX@Z) referenced in function "public: virtual void * __cdecl SAGE::RigidBodyComponentOld::`scalar deleting destructor'(unsigned int)" (??_GRigidBodyComponentOld@SAGE@@UEAAPEAXI@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::RigidBodyComponentOld::DebugUI(void)" (?DebugUI@RigidBodyComponentOld@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::RigidBodyComponentOld::OnEnable(void)" (?OnEnable@RigidBodyComponentOld@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2001: unresolved external symbol "public: virtual void __cdecl SAGE::RigidBodyComponentOld::OnDisable(void)" (?OnDisable@RigidBodyComponentOld@SAGE@@UEAAXXZ)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: void __cdecl SAGE::RigidBodyComponentOld::SetMass(float)" (?SetMass@RigidBodyComponentOld@SAGE@@QEAAXM@Z) referenced in function "void __cdecl SAGE::GameObjectFactory::TryMakeComponent(char const *,class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > const &,class SAGE::GameObject &)" (?TryMakeComponent@GameObjectFactory@SAGE@@YAXPEBDAEBV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@AEAVGameObject@2@@Z)
-SAGE.lib(GameObjectFactory.obj) : error LNK2019: unresolved external symbol "public: void __cdecl SAGE::RigidBodyComponentOld::SetConstraints(struct SAGE::Math::Vector3Int const &,struct SAGE::Math::Vector3Int const &)" (?SetConstraints@RigidBodyComponentOld@SAGE@@QEAAXAEBUVector3Int@Math@2@0@Z) referenced in function "void __cdecl SAGE::GameObjectFactory::TryMakeComponent(char const *,class rapidjson::GenericValue<struct rapidjson::UTF8<char>,class rapidjson::MemoryPoolAllocator<class rapidjson::CrtAllocator> > const &,class SAGE::GameObject &)" (?TryMakeComponent@GameObjectFactory@SAGE@@YAXPEBDAEBV?$GenericValue@U?$UTF8@D@rapidjson@@V?$MemoryPoolAllocator@VCrtAllocator@rapidjson@@@2@@rapidjson@@AEAVGameObject@2@@Z)
-SAGE.lib(BPhysicsComponent.obj) : error LNK2019: unresolved external symbol "public: class btRigidBody * __cdecl SAGE::RigidBodyComponentOld::GetRigidBody(void)" (?GetRigidBody@RigidBodyComponentOld@SAGE@@QEAAPEAVbtRigidBody@@XZ) referenced in function "public: void __cdecl SAGE::BPhysicsComponent::UpdatePhysics(float)" (?UpdatePhysics@BPhysicsComponent@SAGE@@QEAAXM@Z)
-SAGE.lib(TransformComponent.obj) : error LNK2001: unresolved external symbol "public: class btRigidBody * __cdecl SAGE::RigidBodyComponentOld::GetRigidBody(void)" (?GetRigidBody@RigidBodyComponentOld@SAGE@@QEAAPEAVbtRigidBody@@XZ)
-SAGE.lib(BPhysicsService.obj) : error LNK2001: unresolved external symbol "public: class btRigidBody * __cdecl SAGE::RigidBodyComponentOld::GetRigidBody(void)" (?GetRigidBody@RigidBodyComponentOld@SAGE@@QEAAPEAVbtRigidBody@@XZ)
-D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\PacMan.exe : fatal error LNK1120: 30 unresolved externals

@@ -31,7 +31,7 @@
     dcl t0  // pin<0,1,2,3>
     dcl t1  // pin<4,5,6,7>
 
-#line 17 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 17 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     mad r0.xyz, c0, t0.w, -t0
     mov r1.xyz, t0  // pin<0,1,2>
     mad r0.xyz, t1.w, r0, r1  // ApplyFog::color<0,1,2>
@@ -54,10 +54,10 @@ ret
 
 const BYTE BasicEffect_PSBasic[] =
 {
-     68,  88,  66,  67,  68, 227, 
-    189, 100, 140,  47, 105,  97, 
-    202, 126, 219, 119,  51,  37, 
-    152, 135,   1,   0,   0,   0, 
+     68,  88,  66,  67, 175,  81, 
+     47, 172,  37, 100,  55, 139, 
+    113, 111,  15,  30, 226,  34, 
+      5, 250,   1,   0,   0,   0, 
     204,   3,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     156,   2,   0,   0,  80,   3, 
@@ -88,7 +88,7 @@ const BYTE BasicEffect_PSBasic[] =
      71,  46,  69,  92,  69, 120, 
     116, 101, 114, 110,  97, 108, 
      92,  68, 105, 114, 101,  99, 
-    116,  88,  84,  75,  92,  83, 
+    116,  88,  84,  75,  92, 115, 
     114,  99,  92,  83, 104,  97, 
     100, 101, 114, 115,  92,  67, 
     111, 109, 109, 111, 110,  46, 

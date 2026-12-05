@@ -46,7 +46,7 @@
     dcl_2d s0
     dcl_cube s1
 
-#line 305 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\EnvironmentMapEffect.fx"
+#line 305 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\EnvironmentMapEffect.fx"
     texld r0, t3, s1
     texld r1, t2, s0
     mul r1, r1, t0  // ::color<0,1,2,3>
@@ -57,7 +57,7 @@
     mad r0.xyz, t1, r0, r1  // ::color<0,1,2>
     mad r0.xyz, c0, r0.w, r0  // ::color<0,1,2>
 
-#line 17 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 17 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     mad r2.xyz, c1, r1.w, -r0
     mad r1.xyz, t1.w, r2, r0  // ApplyFog::color<0,1,2>
     mov oC0, r1  // ::PSEnvMapSpecular<0,1,2,3>
@@ -91,10 +91,10 @@ ret
 
 const BYTE EnvironmentMapEffect_PSEnvMapSpecular[] =
 {
-     68,  88,  66,  67, 167, 246, 
-    107, 178,  50,  60, 202,  25, 
-    198,  78, 163, 229, 127, 165, 
-     83,   5,   1,   0,   0,   0, 
+     68,  88,  66,  67,  39,  51, 
+    150, 125, 222,  49,  74, 174, 
+    153, 109, 131, 246,  38,  37, 
+     49, 102,   1,   0,   0,   0, 
      84,   7,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     168,   4,   0,   0, 160,   6, 
@@ -129,7 +129,7 @@ const BYTE EnvironmentMapEffect_PSEnvMapSpecular[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  69, 110, 118, 105, 114, 
     111, 110, 109, 101, 110, 116, 
@@ -144,7 +144,7 @@ const BYTE EnvironmentMapEffect_PSEnvMapSpecular[] =
     120, 116, 101, 114, 110,  97, 
     108,  92,  68, 105, 114, 101, 
      99, 116,  88,  84,  75,  92, 
-     83, 114,  99,  92,  83, 104, 
+    115, 114,  99,  92,  83, 104, 
      97, 100, 101, 114, 115,  92, 
      67, 111, 109, 109, 111, 110, 
      46, 102, 120, 104,   0, 171, 

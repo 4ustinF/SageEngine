@@ -3,4 +3,5 @@
   PipeComponent.cpp
   WinMain.cpp
   Generating Code...
-LINK : fatal error LNK1104: cannot open file 'libboost_context-vc143-mt-gd-x64-1_81.lib'
+     Creating library D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\FlappyBird.lib and object D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\FlappyBird.exp
+  FlappyBird.vcxproj -> D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\FlappyBird.exe

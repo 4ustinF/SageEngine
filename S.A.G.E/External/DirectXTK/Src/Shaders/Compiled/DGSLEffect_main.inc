@@ -54,7 +54,7 @@
     dcl_texcoord2 v2  // vertex<7,8,9,10>
     dcl_texcoord3 v3  // vertex<11,12>
 
-#line 125 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\DGSLEffect.fx"
+#line 125 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\DGSLEffect.fx"
     dp4 oPos.z, v0, c7  // ::main<2>
     mad r0.xyz, v3.xyxw, c12.xxyw, c12.yyxw
     dp3 oT1.x, r0, c9.xyww  // ::main<8>
@@ -132,10 +132,10 @@ ret
 
 const BYTE DGSLEffect_main[] =
 {
-     68,  88,  66,  67, 159, 211, 
-    160,  46, 114, 227, 206, 253, 
-    106, 237, 112, 130,  65, 191, 
-     48, 122,   1,   0,   0,   0, 
+     68,  88,  66,  67, 122, 209, 
+     73, 218, 170,  63, 230, 179, 
+     54,  23, 242, 172,  37,  93, 
+     88, 126,   1,   0,   0,   0, 
     128,  10,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
      16,   6,   0,   0,   0,   9, 
@@ -175,7 +175,7 @@ const BYTE DGSLEffect_main[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  68,  71,  83, 
      76,  69, 102, 102, 101,  99, 

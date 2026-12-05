@@ -1,1 +1,11 @@
-﻿LINK : fatal error LNK1104: cannot open file 'libboost_context-vc143-mt-gd-x64-1_81.lib'
+﻿  GameState.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\VGP242\05_HelloCube\GameState.h(17,33): warning C4305: 'initializing': truncation from 'double' to 'const float'
+  (compiling source file 'GameState.cpp')
+  
+  WinMain.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\VGP242\05_HelloCube\GameState.h(17,33): warning C4305: 'initializing': truncation from 'double' to 'const float'
+  (compiling source file 'WinMain.cpp')
+  
+  Generating Code...
+     Creating library D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\05_HelloCube.lib and object D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\05_HelloCube.exp
+  05_HelloCube.vcxproj -> D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\05_HelloCube.exe

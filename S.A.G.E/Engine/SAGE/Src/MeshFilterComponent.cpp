@@ -280,7 +280,7 @@ void MeshFilterComponent::GenerateMesh()
 		GenerateSphereMesh();
 		break;
 	case MeshType::Custom:
-		ModelIO::LoadMesh(mMeshFilterData.customFilePath, mMesh);
+		GenerateCustomMesh();
 		break;
 	}
 
@@ -346,4 +346,10 @@ void MeshFilterComponent::GenerateBoundingBox()
 
 	mLocalBoundingBox.center = (minPos + maxPos) * 0.5f;
 	mLocalBoundingBox.extend = (maxPos - minPos) * 0.5f;
+}
+
+void MeshFilterComponent::GenerateCustomMesh()
+{
+	ModelIO::LoadMesh(mMeshFilterData.customFilePath, mMesh);
+	mRenderObject.meshBuffer.Initialize(mMesh);
 }

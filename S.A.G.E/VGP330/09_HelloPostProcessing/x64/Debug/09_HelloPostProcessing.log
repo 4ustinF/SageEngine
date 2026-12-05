@@ -1,1 +1,5 @@
-﻿  09_HelloPostProcessing.vcxproj -> D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\09_HelloPostProcessing.exe
+﻿  GameState.cpp
+  WinMain.cpp
+  Generating Code...
+     Creating library D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\09_HelloPostProcessing.lib and object D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\09_HelloPostProcessing.exp
+  09_HelloPostProcessing.vcxproj -> D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\09_HelloPostProcessing.exe

@@ -1,1 +1,7 @@
-﻿LINK : fatal error LNK1104: cannot open file 'libboost_context-vc143-mt-gd-x64-1_81.lib'
+﻿  GameState.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\VGP334\18_HelloReflection\GameState.cpp(28,18): error C2039: 'SetSampleSize': is not a member of 'SAGE::Graphics::StandardEffect'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Framework\Graphics\Inc\StandardEffect.h(17,8):
+      see declaration of 'SAGE::Graphics::StandardEffect'
+  
+  WinMain.cpp
+  Generating Code...

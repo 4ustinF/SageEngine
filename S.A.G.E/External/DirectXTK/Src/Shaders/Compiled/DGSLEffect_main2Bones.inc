@@ -59,7 +59,7 @@
     dcl_texcoord4 v4  // vertex<13,14,15,16>
     dcl_texcoord5 v5  // vertex<17,18,19,20>
 
-#line 93 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\DGSLEffect.fx"
+#line 93 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\DGSLEffect.fx"
     mul r0.xy, v4, c228.x
     mova a0.xy, r0.yxzw
     mul r0, v5.y, c0[a0.x]
@@ -187,10 +187,10 @@ ret
 
 const BYTE DGSLEffect_main2Bones[] =
 {
-     68,  88,  66,  67,  87, 156, 
-    244,  23, 219,  84,   9, 113, 
-    229,  67,   5,  83,  62, 197, 
-    203,  86,   1,   0,   0,   0, 
+     68,  88,  66,  67,  61, 229, 
+    145,  58,  41,  59, 112, 213, 
+    124, 178, 123, 176, 223,  63, 
+    131, 165,   1,   0,   0,   0, 
      96,  16,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
      64,   9,   0,   0, 148,  14, 
@@ -232,7 +232,7 @@ const BYTE DGSLEffect_main2Bones[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  68,  71,  83, 
      76,  69, 102, 102, 101,  99, 

@@ -1,1 +1,5 @@
-﻿  VGP330_Final.vcxproj -> D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\VGP330_Final.exe
+﻿  GameState.cpp
+  WinMain.cpp
+  Generating Code...
+     Creating library D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\VGP330_Final.lib and object D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\VGP330_Final.exp
+  VGP330_Final.vcxproj -> D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\VGP330_Final.exe

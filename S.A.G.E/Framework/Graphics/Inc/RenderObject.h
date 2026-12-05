@@ -17,10 +17,7 @@ namespace SAGE::Graphics
 		void Terminate();
 		void DebugUI();
 
-		const MeshBuffer& GetActiveMeshBuffer() const // TODO: 
-		{
-			return (activeLod == 0 || activeLod > lodMeshBuffers.size()) ? meshBuffer : lodMeshBuffers[activeLod - 1];
-		}
+		const MeshBuffer& GetActiveMeshBuffer() const; // TODO:
 
 		void SetLodLevel(uint32_t level, bool culled) { activeLod = level; culledByLod = culled; }
 		void TerminateLods();

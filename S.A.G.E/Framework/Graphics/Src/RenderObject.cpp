@@ -28,6 +28,16 @@ void RenderObject::DebugUI()
 	ImGui::Checkbox("Can Cast Shadows##RenderObject", &canCastShadows);
 }
 
+const MeshBuffer& RenderObject::GetActiveMeshBuffer() const // TODO:
+{
+	if (activeLod == 0 || activeLod > lodMeshBuffers.size())
+	{
+		return meshBuffer;
+	}
+
+	return lodMeshBuffers[activeLod - 1];
+}
+
 void RenderObject::TerminateLods()
 {
 	for (MeshBuffer& buffer : lodMeshBuffers)

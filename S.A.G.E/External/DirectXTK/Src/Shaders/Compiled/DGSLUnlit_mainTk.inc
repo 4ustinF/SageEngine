@@ -30,7 +30,7 @@
     def c0, -1, -0, 0, 0
     dcl t0  // pixel<4,5,6,7>
 
-#line 89 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\DGSLUnlit.hlsl"
+#line 89 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\DGSLUnlit.hlsl"
     mul r0.w, t0.w, t0.w
     cmp r0, -r0.w, c0.x, c0.y
     texkill r0
@@ -51,10 +51,10 @@ ret
 
 const BYTE DGSLUnlit_mainTk[] =
 {
-     68,  88,  66,  67, 148,  33, 
-    234,  35,  16, 147, 136, 115, 
-    123,  62,  66, 255, 194,  75, 
-     45, 127,   1,   0,   0,   0, 
+     68,  88,  66,  67, 245, 136, 
+    215, 116, 125, 249, 210, 115, 
+    143, 253, 202,  92,  76,  91, 
+    170, 191,   1,   0,   0,   0, 
     120,   4,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     232,   2,   0,   0,  88,   3, 
@@ -83,7 +83,7 @@ const BYTE DGSLUnlit_mainTk[] =
      71,  46,  69,  92,  69, 120, 
     116, 101, 114, 110,  97, 108, 
      92,  68, 105, 114, 101,  99, 
-    116,  88,  84,  75,  92,  83, 
+    116,  88,  84,  75,  92, 115, 
     114,  99,  92,  83, 104,  97, 
     100, 101, 114, 115,  92,  68, 
      71,  83,  76,  85, 110, 108, 

@@ -32,7 +32,7 @@
     dcl t1.xy  // texCoord<0,1>
     dcl_2d s0
 
-#line 28 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\SpriteEffect.fx"
+#line 28 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\SpriteEffect.fx"
     texld r0, t1, s0
     mul r0, r0, t0  // ::SpritePixelShader<0,1,2,3>
     mov oC0, r0  // ::SpritePixelShader<0,1,2,3>
@@ -53,10 +53,10 @@ ret
 
 const BYTE SpriteEffect_SpritePixelShader[] =
 {
-     68,  88,  66,  67, 239,   1, 
-     49,  29, 159,  79, 246, 125, 
-    120,  64, 168, 132, 203, 114, 
-    121,  28,   1,   0,   0,   0, 
+     68,  88,  66,  67,   1,  49, 
+     90, 218, 209, 207, 130, 110, 
+     20, 160,  63, 201, 148, 132, 
+     92, 251,   1,   0,   0,   0, 
     124,   3,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
      92,   2,   0,   0, 248,   2, 
@@ -86,7 +86,7 @@ const BYTE SpriteEffect_SpritePixelShader[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  83, 112, 114, 
     105, 116, 101,  69, 102, 102, 

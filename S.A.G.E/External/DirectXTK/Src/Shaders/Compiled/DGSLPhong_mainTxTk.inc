@@ -53,7 +53,7 @@
     dcl t4.xyz  // pixel<16,17,18>
     dcl_2d s0
 
-#line 200 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\DGSLPhong.hlsl"
+#line 200 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\DGSLPhong.hlsl"
     texld r0, t1, s0
     mul r1.w, r0.w, t0.w  // ::local6<0>
 
@@ -209,10 +209,10 @@ ret
 
 const BYTE DGSLPhong_mainTxTk[] =
 {
-     68,  88,  66,  67, 195, 227, 
-    251,  99,  79,  86, 149, 241, 
-    126, 157,  36, 187, 139, 149, 
-    121, 131,   1,   0,   0,   0, 
+     68,  88,  66,  67,  71, 231, 
+    143, 206, 197, 193, 245, 155, 
+    153, 212,  24,  31, 187,  57, 
+     28,   8,   1,   0,   0,   0, 
      20,  18,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
      40,  10,   0,   0, 244,  16, 
@@ -254,7 +254,7 @@ const BYTE DGSLPhong_mainTxTk[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  68,  71,  83, 
      76,  80, 104, 111, 110, 103, 

@@ -32,7 +32,7 @@
     dcl t1.xy  // pin<4,5>
     dcl_2d s0
 
-#line 521 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 521 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     texld r0, t1, s0
     mul r0, r0, t0  // ::PSBasicTxNoFog<0,1,2,3>
     mov oC0, r0  // ::PSBasicTxNoFog<0,1,2,3>
@@ -53,10 +53,10 @@ ret
 
 const BYTE BasicEffect_PSBasicTxNoFog[] =
 {
-     68,  88,  66,  67, 169, 180, 
-    125, 237, 203,  61,  54,  72, 
-    181,  66, 143,  84,  89, 230, 
-     87,  48,   1,   0,   0,   0, 
+     68,  88,  66,  67, 221,  52, 
+    168,  49, 241,  71, 112, 130, 
+    229, 111, 122, 135,  33,  32, 
+    188, 193,   1,   0,   0,   0, 
     132,   3,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     100,   2,   0,   0,   0,   3, 
@@ -86,7 +86,7 @@ const BYTE BasicEffect_PSBasicTxNoFog[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  66,  97, 115, 
     105,  99,  69, 102, 102, 101, 

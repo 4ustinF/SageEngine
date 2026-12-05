@@ -50,7 +50,7 @@
     dcl_texcoord3 v3  // vin<9,10,11,12>
     dcl_texcoord4 v4  // vin<13,14,15,16>
 
-#line 15 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Skinning.fxh"
+#line 15 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Skinning.fxh"
     mul r0.x, v3.x, c243.z
     mova a0.x, r0.x
     mul r0, v4.x, c26[a0.x]  // ::skinning<0,3,6,9>
@@ -66,22 +66,22 @@
     dp4 r1.y, v0, r2  // Skin::vin<1>
     dp4 r1.z, v0, r3  // Skin::vin<2>
 
-#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     mov r1.w, v0.w
     dp4 oPos.z, r1, c24  // ::VSSkinnedPixelLightingOneBoneBn<15>
     dp4 oT1.x, r1, c15  // ::VSSkinnedPixelLightingOneBoneBn<2>
     dp4 oT1.y, r1, c16  // ::VSSkinnedPixelLightingOneBoneBn<3>
     dp4 oT1.z, r1, c17  // ::VSSkinnedPixelLightingOneBoneBn<4>
 
-#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Utilities.fxh"
+#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Utilities.fxh"
     mad r4.xyz, v1, c243.x, c243.y  // ::BiasX2<0,1,2>
 
-#line 19 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Skinning.fxh"
+#line 19 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Skinning.fxh"
     dp3 r0.x, r4, r0  // ::Skin<0>
     dp3 r0.y, r4, r2  // ::Skin<1>
     dp3 r0.z, r4, r3  // ::Skin<2>
 
-#line 84 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 84 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp3 r2.x, r0, c19
     dp3 r2.y, r0, c20
     dp3 r2.z, r0, c21
@@ -89,17 +89,17 @@
     rsq r0.x, r0.x
     mul oT2.xyz, r0.x, r2  // ::VSSkinnedPixelLightingOneBoneBn<6,7,8>
 
-#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 11 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 r0.x, r1, c14
     max r0.x, r0.x, c243.w
     min oT1.w, r0.x, -c243.y  // ::VSSkinnedPixelLightingOneBoneBn<5>
 
-#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Lighting.fxh"
+#line 82 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Lighting.fxh"
     dp4 r0.x, r1, c22  // ::vout<0>
     dp4 r0.y, r1, c23  // ::vout<1>
     dp4 r0.z, r1, c25  // ::vout<3>
 
-#line 249 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\SkinnedEffect.fx"
+#line 249 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\SkinnedEffect.fx"
     mad oPos.xy, r0.z, c242, r0  // ::VSSkinnedPixelLightingOneBoneBn<13,14>
     mov oPos.w, r0.z  // ::VSSkinnedPixelLightingOneBoneBn<16>
 
@@ -159,10 +159,10 @@ ret
 
 const BYTE SkinnedEffect_VSSkinnedPixelLightingOneBoneBn[] =
 {
-     68,  88,  66,  67, 239,   8, 
-     40, 230, 121, 235,   7,  81, 
-    175, 236, 135, 139, 124,  54, 
-    185, 139,   1,   0,   0,   0, 
+     68,  88,  66,  67, 243, 153, 
+    142, 228,  70,  52,  89, 219, 
+     30, 175, 102, 207, 154,   9, 
+    158, 178,   1,   0,   0,   0, 
     128,  15,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     236,   9,   0,   0,  28,  14, 
@@ -194,7 +194,7 @@ const BYTE SkinnedEffect_VSSkinnedPixelLightingOneBoneBn[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  83, 107, 105, 
     110, 110, 105, 110, 103,  46, 
@@ -207,7 +207,7 @@ const BYTE SkinnedEffect_VSSkinnedPixelLightingOneBoneBn[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  76, 105, 103, 
     104, 116, 105, 110, 103,  46, 
@@ -220,7 +220,7 @@ const BYTE SkinnedEffect_VSSkinnedPixelLightingOneBoneBn[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  85, 116, 105, 
     108, 105, 116, 105, 101, 115, 
@@ -233,7 +233,7 @@ const BYTE SkinnedEffect_VSSkinnedPixelLightingOneBoneBn[] =
      46,  69,  92,  69, 120, 116, 
     101, 114, 110,  97, 108,  92, 
      68, 105, 114, 101,  99, 116, 
-     88,  84,  75,  92,  83, 114, 
+     88,  84,  75,  92, 115, 114, 
      99,  92,  83, 104,  97, 100, 
     101, 114, 115,  92,  67, 111, 
     109, 109, 111, 110,  46, 102, 
@@ -246,7 +246,7 @@ const BYTE SkinnedEffect_VSSkinnedPixelLightingOneBoneBn[] =
      92,  69, 120, 116, 101, 114, 
     110,  97, 108,  92,  68, 105, 
     114, 101,  99, 116,  88,  84, 
-     75,  92,  83, 114,  99,  92, 
+     75,  92, 115, 114,  99,  92, 
      83, 104,  97, 100, 101, 114, 
     115,  92,  83, 107, 105, 110, 
     110, 101, 100,  69, 102, 102, 

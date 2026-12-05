@@ -1,5 +1,73 @@
 ﻿  AnimalComponent.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,19): error C2039: 'Enumerator': is not a member of 'SAGE'
   CameraControllerComponent.cpp
+  (compiling source file 'AnimalComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,30): error C3646: 'ChangeCameraFOV': unknown override specifier
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,45): error C2059: syntax error: '('
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,79): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file 'AnimalComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,30): error C3646: 'MineBlock': unknown override specifier
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,39): error C2059: syntax error: '('
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,75): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file 'AnimalComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,30): error C3646: 'MineInstantBlock': unknown override specifier
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,46): error C2059: syntax error: '('
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,48): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file 'AnimalComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,30): error C3646: 'ScreenShake': unknown override specifier
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,41): error C2059: syntax error: '('
+  (compiling source file 'AnimalComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,86): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'AnimalComponent.cpp')
+  
 D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\AnimalComponent.cpp(58,43): error C2039: 'position': is not a member of 'SAGE::TransformComponent'
       D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\TransformComponent.h(13,8):
       see declaration of 'SAGE::TransformComponent'
@@ -16,15 +84,262 @@ D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\AnimalComponent.cpp(103,69):
       D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\TransformComponent.h(13,8):
       see declaration of 'SAGE::TransformComponent'
   
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file 'CameraControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,30): error C3646: 'ChangeCameraFOV': unknown override specifier
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,45): error C2059: syntax error: '('
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,79): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file 'CameraControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,30): error C3646: 'MineBlock': unknown override specifier
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,39): error C2059: syntax error: '('
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,75): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file 'CameraControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,30): error C3646: 'MineInstantBlock': unknown override specifier
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,46): error C2059: syntax error: '('
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,48): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file 'CameraControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,30): error C3646: 'ScreenShake': unknown override specifier
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,41): error C2059: syntax error: '('
+  (compiling source file 'CameraControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,86): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'CameraControllerComponent.cpp')
+  
   ChunkMeshCreator.cpp
   CloudService.cpp
   GameState.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,30): error C3646: 'LiftChunk': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,39): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,71): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,30): error C3646: 'ChangeCameraFOV': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,45): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,79): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,30): error C3646: 'MineBlock': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,39): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,75): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,30): error C3646: 'MineInstantBlock': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,46): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,48): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,30): error C3646: 'ScreenShake': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,41): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,86): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/GameState.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\GameState.cpp(92,18): error C2039: 'SetSampleSize': is not a member of 'SAGE::Graphics::StandardEffect'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Framework\Graphics\Inc\StandardEffect.h(17,8):
+      see declaration of 'SAGE::Graphics::StandardEffect'
+  
   MobService.cpp
 D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\MobService.cpp(30,67): error C2039: 'position': is not a member of 'SAGE::TransformComponent'
       D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\TransformComponent.h(13,8):
       see declaration of 'SAGE::TransformComponent'
   
   PlayerControllerComponent.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,30): error C3646: 'ChangeCameraFOV': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,45): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,79): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,30): error C3646: 'MineBlock': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,39): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,75): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,30): error C3646: 'MineInstantBlock': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,46): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,48): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,30): error C3646: 'ScreenShake': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,41): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,86): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,30): error C3646: 'LiftChunk': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,39): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,71): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerControllerComponent.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(12,23): error C2039: 'Coroutine': is not a member of 'SAGE'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(12,23): error C2871: 'Coroutine': a namespace with this name does not exist
 D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(177,22): error C2039: 'position': is not a member of 'SAGE::TransformComponent'
       D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\TransformComponent.h(13,8):
       see declaration of 'SAGE::TransformComponent'
@@ -33,7 +348,178 @@ D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cp
       D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\TransformComponent.h(13,8):
       see declaration of 'SAGE::TransformComponent'
   
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(558,5): error C2653: 'CoroutineSystem': is not a class or namespace name
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(558,22): error C3861: 'Get': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(558,44): error C3861: 'MineInstantBlock': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(565,4): error C2653: 'CoroutineSystem': is not a class or namespace name
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(565,21): error C3861: 'Get': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(565,43): error C3861: 'MineBlock': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1083,3): error C2653: 'CoroutineSystem': is not a class or namespace name
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1083,20): error C3861: 'Get': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1083,42): error C3861: 'ChangeCameraFOV': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1087,39): error C2039: 'ChangeCameraFOV': is not a member of 'PlayerControllerComponent'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(10,7):
+      see declaration of 'PlayerControllerComponent'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1087,1): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1087,39): error C2146: syntax error: missing ';' before identifier 'ChangeCameraFOV'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1088,1): error C2143: syntax error: missing ';' before '{'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1088,1): error C2447: '{': missing function header (old-style formal list?)
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1113,39): error C2039: 'MineBlock': is not a member of 'PlayerControllerComponent'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(10,7):
+      see declaration of 'PlayerControllerComponent'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1113,1): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1113,1): error C2086: 'int Enumerator': redefinition
+      D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1087,1):
+      see declaration of 'Enumerator'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1113,39): error C2146: syntax error: missing ';' before identifier 'MineBlock'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1114,1): error C2143: syntax error: missing ';' before '{'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1114,1): error C2447: '{': missing function header (old-style formal list?)
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1151,39): error C2039: 'MineInstantBlock': is not a member of 'PlayerControllerComponent'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(10,7):
+      see declaration of 'PlayerControllerComponent'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1151,1): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1151,1): error C2086: 'int Enumerator': redefinition
+      D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1087,1):
+      see declaration of 'Enumerator'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1151,39): error C2146: syntax error: missing ';' before identifier 'MineInstantBlock'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1152,1): error C2143: syntax error: missing ';' before '{'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1152,1): error C2447: '{': missing function header (old-style formal list?)
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1215,39): error C2039: 'ScreenShake': is not a member of 'PlayerControllerComponent'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(10,7):
+      see declaration of 'PlayerControllerComponent'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1215,1): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1215,1): error C2086: 'int Enumerator': redefinition
+      D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1087,1):
+      see declaration of 'Enumerator'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1215,39): error C2146: syntax error: missing ';' before identifier 'ScreenShake'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1216,1): error C2143: syntax error: missing ';' before '{'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.cpp(1216,1): error C2447: '{': missing function header (old-style formal list?)
   PlayerUIService.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,30): error C3646: 'LiftChunk': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,39): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,71): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,30): error C3646: 'ChangeCameraFOV': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,45): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(113,79): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,30): error C3646: 'MineBlock': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,39): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(116,75): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,30): error C3646: 'MineInstantBlock': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,46): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(117,48): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,30): error C3646: 'ScreenShake': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,41): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\PlayerControllerComponent.h(137,86): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/PlayerUIService.cpp')
+  
   WinMain.cpp
   WorldService.cpp
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,8): error C3083: 'Coroutine': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Apps/ProjectVoxel/WorldService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,19): error C2039: 'Enumerator': is not a member of 'SAGE'
+  (compiling source file '../../Apps/ProjectVoxel/WorldService.cpp')
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,30): error C3646: 'LiftChunk': unknown override specifier
+  (compiling source file '../../Apps/ProjectVoxel/WorldService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,39): error C2059: syntax error: '('
+  (compiling source file '../../Apps/ProjectVoxel/WorldService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(165,71): error C2238: unexpected token(s) preceding ';'
+  (compiling source file '../../Apps/ProjectVoxel/WorldService.cpp')
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(8,23): error C2039: 'Coroutine': is not a member of 'SAGE'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Engine\SAGE\Inc\SAGE.h(52,11):
+      see declaration of 'SAGE'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(8,23): error C2871: 'Coroutine': a namespace with this name does not exist
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(1562,3): error C2653: 'CoroutineSystem': is not a class or namespace name
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(1562,20): error C3861: 'Get': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(1562,42): error C3861: 'LiftChunk': identifier not found
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(1649,26): error C2039: 'LiftChunk': is not a member of 'WorldService'
+      D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.h(9,7):
+      see declaration of 'WorldService'
+  
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(1649,1): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(1649,26): error C2146: syntax error: missing ';' before identifier 'LiftChunk'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(1650,1): error C2143: syntax error: missing ';' before '{'
+D:\GitHubFiles\SageEngine\S.A.G.E\Apps\ProjectVoxel\WorldService.cpp(1650,1): error C2447: '{': missing function header (old-style formal list?)
   Generating Code...

@@ -2,7 +2,7 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>D:\AzureDevOps\S.A.G.E\x64\Debug\12_Hello_ToonShading.exe</FullPath>
+      <FullPath>D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\12_Hello_ToonShading.exe</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />

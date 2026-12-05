@@ -43,18 +43,18 @@
     dcl_texcoord1 v1  // vin<4,5>
     dcl_texcoord2 v2  // vin<6,7,8,9>
 
-#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 oPos.z, v0, c4  // ::VSAlphaTestVcNoFog<8>
 
-#line 77 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\AlphaTestEffect.fx"
+#line 77 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\AlphaTestEffect.fx"
     mul oT0, v2, c1  // ::VSAlphaTestVcNoFog<0,1,2,3>
 
-#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 r0.x, v0, c2  // ::vout<0>
     dp4 r0.y, v0, c3  // ::vout<1>
     dp4 r0.z, v0, c5  // ::vout<3>
 
-#line 69 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\AlphaTestEffect.fx"
+#line 69 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\AlphaTestEffect.fx"
     mad oPos.xy, r0.z, c0, r0  // ::VSAlphaTestVcNoFog<6,7>
     mov oPos.w, r0.z  // ::VSAlphaTestVcNoFog<9>
 
@@ -82,10 +82,10 @@ ret
 
 const BYTE AlphaTestEffect_VSAlphaTestVcNoFog[] =
 {
-     68,  88,  66,  67, 219, 177, 
-    129, 128, 151, 121, 123, 199, 
-    106,  75,  11, 118, 170, 140, 
-    207,   7,   1,   0,   0,   0, 
+     68,  88,  66,  67,  93, 181, 
+     15, 136,  78,  18,  16,  10, 
+      3, 108, 126, 134,  25, 205, 
+     59, 236,   1,   0,   0,   0, 
     112,   6,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
     100,   4,   0,   0, 136,   5, 
@@ -119,7 +119,7 @@ const BYTE AlphaTestEffect_VSAlphaTestVcNoFog[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  67, 111, 109, 
     109, 111, 110,  46, 102, 120, 
@@ -132,7 +132,7 @@ const BYTE AlphaTestEffect_VSAlphaTestVcNoFog[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  65, 108, 112, 104,  97, 
      84, 101, 115, 116,  69, 102, 

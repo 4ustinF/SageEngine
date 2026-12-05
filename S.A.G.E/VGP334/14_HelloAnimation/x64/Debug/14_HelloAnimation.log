@@ -1,2 +1,5 @@
 ﻿  GameState.cpp
+  WinMain.cpp
+  Generating Code...
+     Creating library D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\14_HelloAnimation.lib and object D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\14_HelloAnimation.exp
   14_HelloAnimation.vcxproj -> D:\GitHubFiles\SageEngine\S.A.G.E\x64\Debug\14_HelloAnimation.exe

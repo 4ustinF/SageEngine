@@ -41,7 +41,7 @@
     def c7, 0, 1, 0, 0
     dcl_texcoord v0  // vin<0,1,2,3>
 
-#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     dp4 oPos.z, v0, c5  // ::VSBasic<10>
 
 #line 11
@@ -54,11 +54,11 @@
     dp4 r0.y, v0, c4  // ::vout<1>
     dp4 r0.z, v0, c6  // ::vout<3>
 
-#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\BasicEffect.fx"
+#line 40 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\BasicEffect.fx"
     mad oPos.xy, r0.z, c0, r0  // ::VSBasic<8,9>
     mov oPos.w, r0.z  // ::VSBasic<11>
 
-#line 41 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\Src\Shaders\Common.fxh"
+#line 41 "D:\GitHubFiles\SageEngine\S.A.G.E\External\DirectXTK\src\Shaders\Common.fxh"
     mov oT0, c1  // ::VSBasic<0,1,2,3>
     mov oT1.xyz, c7.x  // ::VSBasic<4,5,6>
 
@@ -82,10 +82,10 @@ ret
 
 const BYTE BasicEffect_VSBasic[] =
 {
-     68,  88,  66,  67,  73, 235, 
-    255,  13, 147, 157, 184, 220, 
-    217,   7, 231, 241,  20, 192, 
-    240,   3,   1,   0,   0,   0, 
+     68,  88,  66,  67,  42, 212, 
+     87,  76,  82,  45, 183, 101, 
+    118, 204,  47, 206, 101, 166, 
+    104, 100,   1,   0,   0,   0, 
      44,   6,   0,   0,   4,   0, 
       0,   0,  48,   0,   0,   0, 
      92,   4,   0,   0, 140,   5, 
@@ -121,7 +121,7 @@ const BYTE BasicEffect_VSBasic[] =
      69,  92,  69, 120, 116, 101, 
     114, 110,  97, 108,  92,  68, 
     105, 114, 101,  99, 116,  88, 
-     84,  75,  92,  83, 114,  99, 
+     84,  75,  92, 115, 114,  99, 
      92,  83, 104,  97, 100, 101, 
     114, 115,  92,  67, 111, 109, 
     109, 111, 110,  46, 102, 120, 
@@ -134,7 +134,7 @@ const BYTE BasicEffect_VSBasic[] =
      69, 120, 116, 101, 114, 110, 
      97, 108,  92,  68, 105, 114, 
     101,  99, 116,  88,  84,  75, 
-     92,  83, 114,  99,  92,  83, 
+     92, 115, 114,  99,  92,  83, 
     104,  97, 100, 101, 114, 115, 
      92,  66,  97, 115, 105,  99, 
      69, 102, 102, 101,  99, 116, 

@@ -72,7 +72,7 @@ void GaussianBlurEffect::Render(const RenderObject& renderObject)
 	mHorizontalBlurRenderTarget.BeginRender();
 	mSourceTexture->BindPS(0);
 	mHorizontalBlurPixelShader.Bind();
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 	Texture::UnbindPS(0);
 	mHorizontalBlurRenderTarget.EndRender();
 
@@ -82,7 +82,7 @@ void GaussianBlurEffect::Render(const RenderObject& renderObject)
 		mVerticalBlurRenderTarget.BeginRender();
 		mHorizontalBlurRenderTarget.BindPS(0);
 		mVerticalBlurPixelShader.Bind();
-		renderObject.meshBuffer.Render();
+		renderObject.GetActiveMeshBuffer().Render();
 		Texture::UnbindPS(0);
 		mVerticalBlurRenderTarget.EndRender();
 
@@ -90,7 +90,7 @@ void GaussianBlurEffect::Render(const RenderObject& renderObject)
 		mHorizontalBlurRenderTarget.BeginRender();
 		mVerticalBlurRenderTarget.BindPS(0);
 		mHorizontalBlurPixelShader.Bind();
-		renderObject.meshBuffer.Render();
+		renderObject.GetActiveMeshBuffer().Render();
 		Texture::UnbindPS(0);
 		mHorizontalBlurRenderTarget.EndRender();
 	}
@@ -99,7 +99,7 @@ void GaussianBlurEffect::Render(const RenderObject& renderObject)
 	mVerticalBlurRenderTarget.BeginRender();
 	mHorizontalBlurRenderTarget.BindPS(0);
 	mVerticalBlurPixelShader.Bind();
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 	Texture::UnbindPS(0);
 	mVerticalBlurRenderTarget.EndRender();
 }

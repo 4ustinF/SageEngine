@@ -140,7 +140,7 @@ void ShadowEffect::Render(const RenderObject& renderObject, const CachedBoneTran
 	mTransformBuffer.Update(transformData);
 	mSettingsBuffer.Update(settingsData);
 
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 }
 
 void ShadowEffect::DebugUI()

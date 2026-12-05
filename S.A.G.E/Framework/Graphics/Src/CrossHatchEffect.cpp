@@ -106,7 +106,7 @@ void CrossHatchEffect::Render(const RenderObject& renderObject)
 	tm->BindPS(renderObject.specularMapId, 3);
 	tm->BindPS(renderObject.normalMapId, 4);
 
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 }
 
 void CrossHatchEffect::SetCamera(const Camera& camera)

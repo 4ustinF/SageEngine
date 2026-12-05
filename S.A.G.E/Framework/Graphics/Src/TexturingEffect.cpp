@@ -62,7 +62,7 @@ void TexturingEffect::Render(const RenderObject& renderObject)
 	tm->BindVS(renderObject.bumpMapId, 2);
 	tm->BindPS(renderObject.normalMapId, 3);
 
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 }
 
 void TexturingEffect::SetCamera(const Camera& camera)

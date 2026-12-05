@@ -280,7 +280,7 @@ void MeshFilterComponent::GenerateMesh()
 		GenerateSphereMesh();
 		break;
 	case MeshType::Custom:
-		GenerateCustomMesh();
+		ModelIO::LoadMesh(mMeshFilterData.customFilePath, mMesh);
 		break;
 	}
 
@@ -315,50 +315,6 @@ void MeshFilterComponent::GenerateQuadMesh()
 void MeshFilterComponent::GenerateSphereMesh()
 {
 	mMesh = MeshBuilder::CreateSphere(mMeshFilterData.divisions.x, mMeshFilterData.divisions.y, mMeshFilterData.radius);
-	mRenderObject.meshBuffer.Initialize(mMesh);
-}
-
-void MeshFilterComponent::GenerateCustomMesh()
-{
-	if (mMeshFilterData.customFilePath.empty())
-	{
-		return;
-	}
-
-	FILE* file = nullptr;
-	fopen_s(&file, mMeshFilterData.customFilePath.c_str(), "r"); // fopen_s(&file, filePath.u8string().c_str(), "r");
-	if (file == nullptr)
-		return;
-
-	uint32_t vertexCount = 0;
-	fscanf_s(file, "VertexCount: %u\n", &vertexCount);
-	mMesh.vertices.resize(vertexCount);
-
-	for (auto& vertex : mMesh.vertices)
-	{
-		fscanf_s(file, "%f %f %f %f %f %f %f %f %f %f %f %d %d %d %d %f %f %f %f\n",
-			&vertex.position.x, &vertex.position.y, &vertex.position.z,
-			&vertex.normal.x, &vertex.normal.y, &vertex.normal.z,
-			&vertex.tangent.x, &vertex.tangent.y, &vertex.tangent.z,
-			&vertex.uv.x, &vertex.uv.y,
-			&vertex.boneIndices[0], &vertex.boneIndices[1], &vertex.boneIndices[2], &vertex.boneIndices[3],
-			&vertex.boneWeights[0], &vertex.boneWeights[1], &vertex.boneWeights[2], &vertex.boneWeights[3]
-		);
-	}
-
-	uint32_t indexCount = 0;
-	fscanf_s(file, "IndexCount: %u\n", &indexCount);
-	mMesh.indices.resize(indexCount);
-
-	for (size_t i = 0; i < indexCount; i += 3)
-	{
-		fscanf_s(file, "%d %d %d\n",
-			&mMesh.indices[i],
-			&mMesh.indices[i + 1u],
-			&mMesh.indices[i + 2u]);
-	}
-
-	fclose(file);
 	mRenderObject.meshBuffer.Initialize(mMesh);
 }
 

@@ -1,5 +1,7 @@
 #pragma once
 
+#include "MeshTypes.h"
+
 namespace SAGE::Graphics
 {
 	struct Model;
@@ -7,6 +9,7 @@ namespace SAGE::Graphics
 	namespace ModelIO
 	{
 		void SaveMeshes(std::filesystem::path filePath, const Model& model);
+		bool LoadMesh(const std::string& filePath, Mesh& mesh);
 		void SaveModel(std::filesystem::path filePath, const Model& model);
 		void LoadModel(std::filesystem::path filePath, Model& model);
 

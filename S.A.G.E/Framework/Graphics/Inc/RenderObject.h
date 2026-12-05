@@ -17,8 +17,15 @@ namespace SAGE::Graphics
 		void Terminate();
 		void DebugUI();
 
-		Transform transform;
+		const MeshBuffer& GetActiveMeshBuffer() const // TODO: 
+		{
+			return (activeLod == 0 || activeLod > lodMeshBuffers.size()) ? meshBuffer : lodMeshBuffers[activeLod - 1];
+		}
 
+		void SetLodLevel(uint32_t level, bool culled) { activeLod = level; culledByLod = culled; }
+		void TerminateLods();
+
+		Transform transform;
 		Material material;
 
 		TextureId diffuseMapId = 0;
@@ -27,6 +34,10 @@ namespace SAGE::Graphics
 		TextureId normalMapId = 0;
 
 		MeshBuffer meshBuffer;
+		std::vector<MeshBuffer> lodMeshBuffers;
+		uint32_t activeLod = 0;
+		bool culledByLod = false;
+
 		SAGE::Math::Vector2 tilingSize = SAGE::Math::Vector2::One;
 		SAGE::Math::Vector2 tilingOffset = SAGE::Math::Vector2::Zero;
 		bool canCastShadows = true;

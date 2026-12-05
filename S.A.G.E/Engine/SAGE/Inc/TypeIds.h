@@ -14,6 +14,7 @@ namespace SAGE
 		Collider,
 		FollowCameraController,
 		FPSCameraController,
+		LOD,
 		MeshFilter,
 		MeshRenderer,
 		Model,

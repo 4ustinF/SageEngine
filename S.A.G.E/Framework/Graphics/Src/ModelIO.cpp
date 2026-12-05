@@ -19,7 +19,7 @@ namespace
 			m._41, m._42, m._43, m._44);
 	}
 
-	void ReadMatrix(FILE* file, const Math::Matrix4& m)
+	void ReadMatrix(FILE* file, Math::Matrix4& m)
 	{
 		fscanf_s(file, "%f %f %f %f %f %f %f %f %f %f %f %f %f %f %f %f\n",
 			&m._11, &m._12, &m._13, &m._14,
@@ -84,6 +84,61 @@ void ModelIO::SaveMeshes(std::filesystem::path filePath, const Model& model)
 
 		fclose(file);
 	}
+}
+
+bool ModelIO::LoadMesh(const std::string& filePath, Mesh& mesh)
+{
+	mesh = Mesh();
+	if (filePath.empty())
+	{
+		return false;
+	}
+
+	FILE* file = nullptr;
+	fopen_s(&file, filePath.c_str(), "r");
+	if (file == nullptr)
+	{
+		return false;
+	}
+
+	uint32_t vertexCount = 0;
+	if (fscanf_s(file, "VertexCount: %u\n", &vertexCount) != 1 || vertexCount == 0)
+	{
+		fclose(file);
+		return false;
+	}
+
+	mesh.vertices.resize(vertexCount);
+	for (auto& vertex : mesh.vertices)
+	{
+		fscanf_s(file, "%f %f %f %f %f %f %f %f %f %f %f %d %d %d %d %f %f %f %f\n",
+			&vertex.position.x, &vertex.position.y, &vertex.position.z,
+			&vertex.normal.x, &vertex.normal.y, &vertex.normal.z,
+			&vertex.tangent.x, &vertex.tangent.y, &vertex.tangent.z,
+			&vertex.uv.x, &vertex.uv.y,
+			&vertex.boneIndices[0], &vertex.boneIndices[1], &vertex.boneIndices[2], &vertex.boneIndices[3],
+			&vertex.boneWeights[0], &vertex.boneWeights[1], &vertex.boneWeights[2], &vertex.boneWeights[3]);
+	}
+
+	uint32_t indexCount = 0;
+	if (fscanf_s(file, "IndexCount: %u\n", &indexCount) != 1 || indexCount == 0 || indexCount % 3 != 0)
+	{
+		fclose(file);
+		mesh = Mesh();
+		return false;
+	}
+
+	mesh.indices.resize(indexCount);
+	for (size_t i = 0; i < indexCount; i += 3)
+	{
+		fscanf_s(file, "%d %d %d\n",
+			&mesh.indices[i],
+			&mesh.indices[i + 1u],
+			&mesh.indices[i + 2u]);
+	}
+
+	fclose(file);
+	return true;
 }
 
 void ModelIO::SaveModel(std::filesystem::path filePath, const Model& model)

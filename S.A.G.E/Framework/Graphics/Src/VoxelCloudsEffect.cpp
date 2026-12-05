@@ -76,7 +76,7 @@ void VoxelCloudsEffect::Render(const RenderObject& renderObject)
 	tm->BindPS(renderObject.bumpMapId, 1);
 
 	mAlphaBlendState.Set();
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 	BlendState::ClearState();
 }
 

@@ -97,7 +97,7 @@ void TerrainEffect::Render(const RenderObject& renderObject)
 	tm->BindPS(renderObject.diffuseMapId, 0);
 	tm->BindPS(renderObject.specularMapId, 1);
 
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 }
 
 void TerrainEffect::SetCamera(const Camera& camera)

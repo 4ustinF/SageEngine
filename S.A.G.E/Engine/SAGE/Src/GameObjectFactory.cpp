@@ -11,6 +11,7 @@
 #include "ColliderComponent.h"
 #include "FollowCameraControllerComponent.h"
 #include "FPSCameraControllerComponent.h"
+#include "LODComponent.h"
 #include "MeshFilterComponent.h"
 #include "MeshRendererComponent.h"
 #include "ModelComponent.h"
@@ -257,6 +258,11 @@ void GameObjectFactory::TryMakeComponent(const char* componentName, const rapidj
 			const auto speed = value["TurnSpeed"].GetFloat();
 			cameraComponent->SetTurnSpeed(speed);
 		}
+	}
+	else if (strcmp(componentName, "LOD Component") == 0)
+	{
+		LODComponent* lodComponent = gameObject.AddComponent<LODComponent>();
+		lodComponent->LoadComponentFromTemplate(value);
 	}
 	else if (strcmp(componentName, "Mesh Filter Component") == 0)
 	{

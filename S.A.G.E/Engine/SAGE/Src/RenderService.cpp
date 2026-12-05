@@ -8,6 +8,7 @@
 #include "GameWorld.h"
 
 #include "AnimatorComponent.h"
+#include "LODComponent.h"
 #include "MeshFilterComponent.h"
 #include "MeshRendererComponent.h"
 #include "ModelComponent.h"
@@ -131,6 +132,8 @@ void RenderService::Render()
 		const std::vector<MeshRendererComponent*>& dynamicRenderers = GetMeshRendererBucket(DynamicOpaque);
 
 		UpdateRenderObjectsTransform();
+		UpdateLODs();
+
 		RenderSkyBox();
 		RenderBasicRenderObjects(frustumPlanes);
 		RenderStandardRenderObjects(staticRenderers, dynamicRenderers, frustumPlanes);
@@ -203,6 +206,7 @@ void RenderService::RenderStandardRenderObjects(const std::vector<MeshRendererCo
 			{
 				const CachedBoneTransforms* cachedBoneTransforms = GetOrComputeBoneCache(renderObject);
 				mStandardEffect.Render(renderObject, cachedBoneTransforms);
+				mItemRenderCount += 1;
 			}
 		}
 
@@ -259,70 +263,6 @@ void RenderService::RenderShadowEffect(const std::vector<MeshRendererComponent*>
 	mShadowEffect.End();
 	mShadowEffect.MarkClean();
 }
-
-//void RenderService::RenderSpotShadowEffect(const std::vector<MeshRendererComponent*>& staticRenderers, const std::vector<MeshRendererComponent*>& dynamicRenderers)
-//{
-//	const int spotlightCompsSize = static_cast<int>(mSpotlightComponents.size());
-//	for (int i = 0; i < spotlightCompsSize; ++i)
-//	{
-//		SpotlightComponent* spotlightComponent = mSpotlightComponents[i];
-//		SpotShadowEffect& spotShadowEffect = spotlightComponent->GetSpotShadowEffect();
-//
-//		if (spotShadowEffect.NeedsUpdate())
-//		{
-//			Camera& spotLightCamera = spotShadowEffect.GetLightCamera();
-//			const Matrix4 viewProjection = spotLightCamera.GetViewMatrix() * spotLightCamera.GetProjectionMatrix();
-//			spotShadowEffect.SetSpotLight(spotlightComponent->GetSpotLightData());
-//			mStandardEffect.SetSpotLightViewProj(i, viewProjection);
-//
-//			if (spotlightComponent->GetCanCastShadows())
-//			{
-//				const Plane* frustumPlanes = spotLightCamera.GetFrustrumPlanes();
-//				spotShadowEffect.Begin();
-//				for (auto& entry : mRenderEntries)
-//				{
-//					//spotShadowEffect.Render(entry.renderGroup, &mBoneTransformCache);
-//					for (auto& renderObject : entry.renderGroup)
-//					{
-//						const CachedBoneTransforms* cachedBoneTransforms = GetOrComputeBoneCache(renderObject);
-//						spotShadowEffect.Render(renderObject, cachedBoneTransforms);
-//					}
-//				}
-//
-//				for (auto& entry : staticRenderers)
-//				{
-//					const OBB aabb = entry->GetGlobalBoundingBox();
-//					if (IsAABBInFrustum(frustumPlanes, aabb.center, aabb.extend))
-//					{
-//						spotShadowEffect.Render(entry->GetRenderObject());
-//					}
-//				}
-//
-//				for (auto& entry : dynamicRenderers)
-//				{
-//					const OBB aabb = entry->GetGlobalBoundingBox();
-//					if (IsAABBInFrustum(frustumPlanes, aabb.center, aabb.extend))
-//					{
-//						spotShadowEffect.Render(entry->GetRenderObject());
-//					}
-//				}
-//
-//				spotShadowEffect.End();
-//
-//				mStandardEffect.SetSpotShadowMap(i, &spotShadowEffect.GetDepthMap());
-//				mShadowMask |= (1 << i);
-//			}
-//			else
-//			{
-//				mStandardEffect.SetSpotShadowMap(i, nullptr);
-//				mShadowMask |= (0 << i);
-//			}
-//
-//			spotShadowEffect.MarkClean();
-//		}
-//	}
-//	mStandardEffect.SetSpotShadowMask(mShadowMask);
-//}
 
 void RenderService::RenderSpotShadowEffect(const std::vector<MeshRendererComponent*>& staticRenderers, const std::vector<MeshRendererComponent*>& dynamicRenderers)
 {
@@ -590,6 +530,27 @@ void RenderService::SetSkyBoxPos(Vector3 position)
 void RenderService::SetShadowFocus(const Vector3& focusPosition)
 {
 	mShadowEffect.SetFocus(focusPosition);
+}
+
+void RenderService::RegisterLOD(LODComponent* lod) 
+{ 
+	mLODComponents.push_back(lod); 
+}
+
+void RenderService::UnregisterLOD(LODComponent* lod)
+{
+	mLODComponents.erase(std::remove(mLODComponents.begin(), mLODComponents.end(), lod), mLODComponents.end());
+}
+
+void RenderService::UpdateLODs()
+{
+	const Camera& camera = mCameraService->GetCamera();
+	const Vector3 cameraPos = camera.GetPosition();
+	const float projScaleY = camera.GetProjectionMatrix()._22; // = 1 / tan(fovY / 2); adjust to your Matrix4 accessor
+	for (LODComponent* lod : mLODComponents)
+	{
+		lod->UpdateLOD(cameraPos, projScaleY, mLodBias);
+	}
 }
 
 RenderGroup* RenderService::Register(const ModelComponent* modelComponent, bool isBasic)

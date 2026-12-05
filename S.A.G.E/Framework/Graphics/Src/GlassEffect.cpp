@@ -153,7 +153,7 @@ void GlassEffect::Render(const RenderObject& renderObject)
 	mGlassBuffer.Update(glassData);
 
 	mAlphaBlendState.Set();
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 	BlendState::ClearState();
 }
 

@@ -163,7 +163,7 @@ void VoxelTerrainEffect::Render(const RenderObject& renderObject)
 	tm->BindPS(mWheat7TextureID, 47);
 
 	mAlphaBlendState.Set();
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 	BlendState::ClearState();
 }
 

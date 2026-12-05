@@ -5,6 +5,7 @@
 namespace SAGE
 {
 	class AnimatorComponent;
+	class LODComponent;
 	class ModelComponent;
 	class TransformComponent;
 	class SpotlightComponent;
@@ -60,6 +61,13 @@ namespace SAGE
 		Graphics::StandardEffect& GetStandardEffect() { return mStandardEffect; }
 
 	private:
+		friend class LODComponent;
+		void RegisterLOD(LODComponent* lodComponent);
+		void UnregisterLOD(LODComponent* lodComponent);
+		void UpdateLODs();
+		std::vector<LODComponent*> mLODComponents;
+		float mLodBias = 1.0f;
+
 		friend class ModelComponent;
 		Graphics::RenderGroup* Register(const ModelComponent* modelComponent, bool isBasic = false);
 		void Unregister(const ModelComponent* modelComponent, bool isBasic = false);

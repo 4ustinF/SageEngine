@@ -12,6 +12,7 @@ void RenderObject::Terminate()
 	normalMapId = 0;
 
 	meshBuffer.Terminate();
+	TerminateLods();
 }
 
 void RenderObject::DebugUI()
@@ -25,6 +26,18 @@ void RenderObject::DebugUI()
 	ImGui::ColorEdit4("Emissive##RenderObject", &material.emissive.r);
 	ImGui::DragFloat("Power##RenderObject", &material.power, 1.0f, 1.0f, 100.0f);
 	ImGui::Checkbox("Can Cast Shadows##RenderObject", &canCastShadows);
+}
+
+void RenderObject::TerminateLods()
+{
+	for (MeshBuffer& buffer : lodMeshBuffers)
+	{ 
+		buffer.Terminate(); 
+	}
+
+	lodMeshBuffers.clear();
+	activeLod = 0;
+	culledByLod = false;
 }
 
 RenderGroup SAGE::Graphics::CreateRenderGroup(const Model& model, const IAnimator* animator)

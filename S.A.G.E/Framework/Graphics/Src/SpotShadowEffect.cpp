@@ -151,7 +151,7 @@ void SpotShadowEffect::Render(const RenderObject& renderObject, const CachedBone
 	mSharedResources->transformBuffer.Update(transformData);
 	mSharedResources->settingsBuffer.Update(settingsData);
 
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 }
 
 void SpotShadowEffect::SetSpotLight(const SpotLight& spotLight)

@@ -89,7 +89,7 @@ void GameState::Render()
 	//renderObject.bumpMap.BindVS(2);
 	//renderObject.normalMap.BindPS(3);
 
-	//renderObject.meshBuffer.Render();
+	//renderObject.GetActiveMeshBuffer().Render();
 
 	//Show nomal lines
 	if (mShowNormals) {

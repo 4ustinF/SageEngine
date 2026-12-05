@@ -112,7 +112,7 @@ void PostProcessingEffect::End()
 
 void PostProcessingEffect::Render(const RenderObject& renderObject)
 {
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 }
 
 void PostProcessingEffect::SetTexture(const Texture* texture, uint32_t slot)

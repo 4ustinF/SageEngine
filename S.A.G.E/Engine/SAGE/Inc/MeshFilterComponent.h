@@ -55,7 +55,6 @@ namespace SAGE
 		void GeneratePlaneMesh();
 		void GenerateQuadMesh();
 		void GenerateSphereMesh();
-		void GenerateCustomMesh();
 		void GenerateBoundingBox(); // We need to update the bounding box when the transform comp updates.
 
 		TransformComponent* mTransformComponent = nullptr;

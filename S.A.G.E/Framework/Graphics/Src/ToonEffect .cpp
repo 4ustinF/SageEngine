@@ -89,7 +89,7 @@ void ToonEffect::Render(const RenderObject& renderObject)
 
 	tm->BindPS(renderObject.diffuseMapId, 0);
 
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 }
 
 void ToonEffect::SetCamera(const Camera& camera)

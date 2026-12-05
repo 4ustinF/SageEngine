@@ -15,6 +15,7 @@
 #include "ColliderComponent.h"
 #include "FollowCameraControllerComponent.h"
 #include "FPSCameraControllerComponent.h"
+#include "LODComponent.h"
 #include "MeshFilterComponent.h"
 #include "MeshRendererComponent.h"
 #include "ModelComponent.h"

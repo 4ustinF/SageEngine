@@ -108,7 +108,7 @@ void VoxelWaterEffect::Render(const RenderObject& renderObject)
 	tm->BindPS(renderObject.normalMapId, 2);
 
 	mAlphaBlendState.Set();
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 	BlendState::ClearState();
 }
 

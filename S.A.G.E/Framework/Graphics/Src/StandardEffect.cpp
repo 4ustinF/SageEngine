@@ -227,7 +227,7 @@ void StandardEffect::Render(const RenderObject& renderObject, const CachedBoneTr
 	tm->BindPS(renderObject.normalMapId, 3);
 
 	mAlphaBlendState.Set();
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 	BlendState::ClearState();
 }
 

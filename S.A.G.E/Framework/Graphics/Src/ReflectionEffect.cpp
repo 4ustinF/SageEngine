@@ -90,7 +90,7 @@ void ReflectionEffect::Render(const RenderObject& renderObject)
 	tm->BindPS(renderObject.diffuseMapId, 0);
 
 	mAlphaBlendState.Set();
-	renderObject.meshBuffer.Render();
+	renderObject.GetActiveMeshBuffer().Render();
 	BlendState::ClearState();
 }
 

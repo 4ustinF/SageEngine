@@ -5,6 +5,7 @@
 namespace SAGE
 {
 	class RenderService;
+	class LODComponent;
 	class MeshFilterComponent;
 	class TransformComponent;
 
@@ -35,7 +36,6 @@ namespace SAGE
 		const Math::OBB GetGlobalBoundingBox() const;
 
 		// Setters
-		void SetMeshFilterComponent(MeshFilterComponent* meshFilterComponent) { mMeshFilter = meshFilterComponent; }
 		void SetDiffuseMapFileName(const char* fileName);				
 		void SetSpecularMapFileName(const char* fileName) { mMaterialData.specularMapName = fileName; } // TODO:
 		void SetBumpMapFileName(const char* fileName) { mMaterialData.bumpMapName = fileName; } // TODO:
@@ -52,8 +52,9 @@ namespace SAGE
 		void SetIsTransparent(bool isTransparent);
 
 	private:
-		MeshFilterComponent* mMeshFilter = nullptr;
 		RenderService* mRenderService = nullptr;
+		LODComponent* mLODComponent = nullptr;
+		MeshFilterComponent* mMeshFilter = nullptr;
 		TransformComponent* mTransformComponent = nullptr;
 		Graphics::TextureManager* mTextureManager = nullptr;
 

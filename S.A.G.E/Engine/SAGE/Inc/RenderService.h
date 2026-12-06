@@ -62,8 +62,6 @@ namespace SAGE
 
 	private:
 		friend class LODComponent;
-		void RegisterLOD(LODComponent* lodComponent);
-		void UnregisterLOD(LODComponent* lodComponent);
 		void UpdateLODs();
 		std::vector<LODComponent*> mLODComponents;
 		float mLodBias = 1.0f;

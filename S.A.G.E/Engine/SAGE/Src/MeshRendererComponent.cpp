@@ -4,6 +4,7 @@
 #include "GameWorld.h"
 #include "GameObject.h"
 #include "RenderService.h"
+#include "LODComponent.h"
 #include "MeshFilterComponent.h"
 #include "TransformComponent.h"
 
@@ -17,6 +18,13 @@ MEMORY_POOL_DEFINE(MeshRendererComponent, 600);
 
 void MeshRendererComponent::LoadComponentFromTemplate(const rapidjson::Value& value)
 {
+	// Mesh Renderer Requires a Mesh Filter Component as well.
+	mMeshFilter = GetOwner().GetComponent<MeshFilterComponent>();
+	if (mMeshFilter == nullptr)
+	{
+		mMeshFilter = GetOwner().AddComponent<MeshFilterComponent>();
+	}
+
 	if (value.HasMember("MaterialFilePath"))
 	{
 		LoadMaterial(value["MaterialFilePath"].GetString());
@@ -213,8 +221,11 @@ void MeshRendererComponent::SaveComponentToTemplate(rapidjson::Value& compObj, r
 
 void MeshRendererComponent::Initialize()
 {
-	mRenderService = GetOwner().GetWorld().GetService<RenderService>();
-	mTransformComponent = GetOwner().GetComponent<TransformComponent>();
+	GameObject& owner = GetOwner();
+	mRenderService = owner.GetWorld().GetService<RenderService>();
+	mTransformComponent = owner.GetComponent<TransformComponent>();
+	mLODComponent = owner.GetComponent<LODComponent>();
+
 	UpdateScaleSizeDelegateHandle();
 	LoadTextures();
 }
@@ -228,6 +239,7 @@ void MeshRendererComponent::Terminate()
 
 	mMissingTextureID = 0;
 	mMeshFilter = nullptr;
+	mLODComponent = nullptr;
 	mTransformComponent = nullptr;
 	mRenderService = nullptr;
 	mTextureManager = nullptr;

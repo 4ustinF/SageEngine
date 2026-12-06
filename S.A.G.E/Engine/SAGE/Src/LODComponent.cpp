@@ -121,12 +121,10 @@ void LODComponent::DebugUI()
 
 void LODComponent::OnEnable()
 {
-	mRenderService->RegisterLOD(this);
 }
 
 void LODComponent::OnDisable()
 {
-	mRenderService->UnregisterLOD(this);
 	ResetRenderObject();
 }
 

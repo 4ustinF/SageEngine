@@ -272,15 +272,6 @@ void GameObjectFactory::TryMakeComponent(const char* componentName, const rapidj
 	else if (strcmp(componentName, "Mesh Renderer Component") == 0)
 	{
 		MeshRendererComponent* meshRendererComponent = gameObject.AddComponent<MeshRendererComponent>();
-
-		// Mesh Renderer Requires a Mesh Filter Component as well.
-		MeshFilterComponent* meshFilterComponent = gameObject.GetComponent<MeshFilterComponent>();
-		if (meshFilterComponent == nullptr)
-		{
-			meshFilterComponent = gameObject.AddComponent<MeshFilterComponent>();
-		}
-
-		meshRendererComponent->SetMeshFilterComponent(meshFilterComponent);
 		meshRendererComponent->LoadComponentFromTemplate(value);
 	}
 	else if (strcmp(componentName, "Model Component") == 0)

@@ -532,16 +532,6 @@ void RenderService::SetShadowFocus(const Vector3& focusPosition)
 	mShadowEffect.SetFocus(focusPosition);
 }
 
-void RenderService::RegisterLOD(LODComponent* lod) 
-{ 
-	mLODComponents.push_back(lod); 
-}
-
-void RenderService::UnregisterLOD(LODComponent* lod)
-{
-	mLODComponents.erase(std::remove(mLODComponents.begin(), mLODComponents.end(), lod), mLODComponents.end());
-}
-
 void RenderService::UpdateLODs()
 {
 	const Camera& camera = mCameraService->GetCamera();

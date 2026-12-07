@@ -20,9 +20,7 @@ namespace SAGE
 		void Initialize() override;
 		void Terminate() override;
 
-		void Update(float deltaTime) override;
 		void DebugUI() override;
-		void OnEnable() override;
 		void OnDisable() override;
 
 		void UpdateLOD(const Math::Vector3& cameraPos, float projScaleY, float lodBias);
@@ -39,6 +37,7 @@ namespace SAGE
 		void SetHysteresis(float hysteresis) { mHysteresis = hysteresis; }
 		int GetLevelCount() const { return static_cast<int>(mLevels.size()); }
 		int GetActiveLevel() const { return mActiveLevel; } // == GetLevelCount() means culled.
+		bool IsCulled() const { return mActiveLevel >= GetLevelCount(); }
 
 	private:
 		void BuildLevels();

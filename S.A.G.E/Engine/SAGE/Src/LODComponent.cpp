@@ -48,7 +48,7 @@ void LODComponent::SaveComponentToTemplate(rj::Value& compObj, rj::MemoryPoolAll
 	{
 		rj::Value levelObj(rj::kObjectType);
 		levelObj.AddMember("MeshFilePath", rj::Value(level.meshPath.c_str(), allocator), allocator);
-		levelObj.AddMember("Height", level.transitionHeight, allocator);
+		levelObj.AddMember("TransitionHeight", level.transitionHeight, allocator);
 		levels.PushBack(levelObj, allocator);
 	}
 	compObj.AddMember("Levels", levels, allocator);
@@ -75,11 +75,6 @@ void LODComponent::Terminate()
 {
 	mMeshFilter = nullptr;
 	mRenderService = nullptr;
-}
-
-void LODComponent::Update(float deltaTime)
-{
-
 }
 
 void LODComponent::DebugUI()
@@ -117,10 +112,6 @@ void LODComponent::DebugUI()
 			ImGui::PopID();
 		}
 	}
-}
-
-void LODComponent::OnEnable()
-{
 }
 
 void LODComponent::OnDisable()

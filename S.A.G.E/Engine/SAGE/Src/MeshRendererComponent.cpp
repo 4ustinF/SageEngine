@@ -327,6 +327,32 @@ void MeshRendererComponent::OnDisable()
 	mRenderService->UnregisterMeshRenderer(this);
 }
 
+void MeshRendererComponent::UpdateVisibility(const Camera& camera, const Plane* frustumPlanes)
+{
+	// Check if its culled by the camera frustum.
+	const OBB aabb = GetGlobalBoundingBox(); // TODO: We should do an obb check on the frustrum instead of an aabb check. This will be more accurate.
+	if (!IsAABBInFrustum(frustumPlanes, aabb.center, aabb.extend))
+	{
+		mIsVisible = false;
+		return;
+	}
+
+	// Check if its culled by the LOD component.
+	if (mLODComponent != nullptr)
+	{
+		const Vector3 cameraPos = camera.GetPosition();
+		const float projScaleY = camera.GetProjectionMatrix()._22; // = 1 / tan(fovY / 2); adjust to your Matrix4 accessor
+		mLODComponent->UpdateLOD(cameraPos, projScaleY, 1.0f); // mLodBias
+		if (mLODComponent->IsCulled())
+		{
+			mIsVisible = false;
+			return;
+		}
+	}
+
+	mIsVisible = true;
+}
+
 RenderObject& MeshRendererComponent::GetRenderObject()
 {
 	return mMeshFilter->GetRenderObject();

@@ -61,11 +61,6 @@ namespace SAGE
 		Graphics::StandardEffect& GetStandardEffect() { return mStandardEffect; }
 
 	private:
-		friend class LODComponent;
-		void UpdateLODs();
-		std::vector<LODComponent*> mLODComponents;
-		float mLodBias = 1.0f;
-
 		friend class ModelComponent;
 		Graphics::RenderGroup* Register(const ModelComponent* modelComponent, bool isBasic = false);
 		void Unregister(const ModelComponent* modelComponent, bool isBasic = false);
@@ -80,11 +75,11 @@ namespace SAGE
 
 		void UpdateRenderObjectsTransform();
 		void RenderSkyBox();
-		void RenderBasicRenderObjects(const Math::Plane* frustumPlanes);
-		void RenderStandardRenderObjects(const std::vector<MeshRendererComponent*>& staticRenderers, const std::vector<MeshRendererComponent*>& dynamicRenderers, const Math::Plane* frustumPlanes);
+		void RenderBasicRenderObjects(const Graphics::Camera& camera, const Math::Plane* frustumPlanes);
+		void RenderStandardRenderObjects(const Graphics::Camera& camera, const std::vector<MeshRendererComponent*>& staticRenderers, const std::vector<MeshRendererComponent*>& dynamicRenderers, const Math::Plane* frustumPlanes);
 		void RenderShadowEffect(const std::vector<MeshRendererComponent*>& staticRenderers, const std::vector<MeshRendererComponent*>& dynamicRenderers);
 		void RenderSpotShadowEffect(const std::vector<MeshRendererComponent*>& staticRenderers, const std::vector<MeshRendererComponent*>& dynamicRenderers);
-		void RenderTransparentRenderObjects(const Math::Vector3& cameraPos, const Math::Plane* frustumPlanes);
+		void RenderTransparentRenderObjects(const Graphics::Camera& camera, const Math::Plane* frustumPlanes);
 		void RenderTerrain();
 
 		struct Entry

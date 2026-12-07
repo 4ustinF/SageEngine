@@ -28,10 +28,13 @@ namespace SAGE
 		void OnEnable() override;
 		void OnDisable() override;
 
+		void UpdateVisibility(const Graphics::Camera& camera, const Math::Plane* frustumPlanes);
+
 		// Getters
 		Graphics::RenderObject& GetRenderObject();
 		bool GetShouldBloom() const { return mAllowBloom; }
 		bool GetIsTransparent() const { return mIsTransparent; }
+		bool GetIsVisible() const { return mIsVisible; }
 		bool GetCanCastShadows() const;
 		const Math::OBB GetGlobalBoundingBox() const;
 
@@ -82,5 +85,6 @@ namespace SAGE
 		bool mIsBasic = false;
 		bool mAllowBloom = false;
 		bool mIsTransparent = false; // TODO: Make it so when we update this value it updates the render service buckets.
+		bool mIsVisible = false;
 	};
 }

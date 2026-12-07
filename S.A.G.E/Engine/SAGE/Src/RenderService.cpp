@@ -132,14 +132,13 @@ void RenderService::Render()
 		const std::vector<MeshRendererComponent*>& dynamicRenderers = GetMeshRendererBucket(DynamicOpaque);
 
 		UpdateRenderObjectsTransform();
-		UpdateLODs();
 
 		RenderSkyBox();
-		RenderBasicRenderObjects(frustumPlanes);
-		RenderStandardRenderObjects(staticRenderers, dynamicRenderers, frustumPlanes);
+		RenderBasicRenderObjects(camera, frustumPlanes);
+		RenderStandardRenderObjects(camera, staticRenderers, dynamicRenderers, frustumPlanes);
 		RenderShadowEffect(staticRenderers, dynamicRenderers);
 		RenderSpotShadowEffect(staticRenderers, dynamicRenderers);
-		RenderTransparentRenderObjects(camera.GetPosition(), frustumPlanes);
+		RenderTransparentRenderObjects(camera, frustumPlanes);
 		RenderTerrain();
 	}
 	//mBaseRenderTarget.EndRender();
@@ -176,14 +175,14 @@ void RenderService::RenderSkyBox()
 	mSkyBoxEffect.End();
 }
 
-void RenderService::RenderBasicRenderObjects(const Plane* frustumPlanes)
+void RenderService::RenderBasicRenderObjects(const Camera& camera, const Plane* frustumPlanes)
 {
 	mTexturingEffect.Begin();
 	const std::vector<MeshRendererComponent*>& basicRenderers = GetMeshRendererBucket(Basic);
 	for (auto& entry : basicRenderers)
 	{
-		const OBB aabb = entry->GetGlobalBoundingBox();
-		if (IsAABBInFrustum(frustumPlanes, aabb.center, aabb.extend))
+		entry->UpdateVisibility(camera, frustumPlanes);
+		if (entry->GetIsVisible())
 		{
 			mTexturingEffect.Render(entry->GetRenderObject());
 		}
@@ -194,13 +193,14 @@ void RenderService::RenderBasicRenderObjects(const Plane* frustumPlanes)
 	mTexturingEffect.End();
 }
 
-void RenderService::RenderStandardRenderObjects(const std::vector<MeshRendererComponent*>& staticRenderers, const std::vector<MeshRendererComponent*>& dynamicRenderers, const Plane* frustumPlanes)
+void RenderService::RenderStandardRenderObjects(const Camera& camera, const std::vector<MeshRendererComponent*>& staticRenderers, const std::vector<MeshRendererComponent*>& dynamicRenderers, const Plane* frustumPlanes)
 {
 	mItemRenderCount = 0;
 
 	mStandardEffect.Begin();
 	{
-		for (auto& entry : mRenderEntries) {
+		for (auto& entry : mRenderEntries) 
+		{
 			//mStandardEffect.Render(entry.renderGroup);
 			for (auto& renderObject : entry.renderGroup)
 			{
@@ -212,18 +212,18 @@ void RenderService::RenderStandardRenderObjects(const std::vector<MeshRendererCo
 
 		for (auto& entry : staticRenderers)
 		{
-			const OBB aabb = entry->GetGlobalBoundingBox();
-			if (IsAABBInFrustum(frustumPlanes, aabb.center, aabb.extend))
-			{
-				mStandardEffect.Render(entry->GetRenderObject());
-				mItemRenderCount += 1;
-			}
+			 entry->UpdateVisibility(camera, frustumPlanes);
+			 if (entry->GetIsVisible())
+			 {
+			 	 mStandardEffect.Render(entry->GetRenderObject());
+			 	 mItemRenderCount += 1;
+			 }
 		}
 
 		for (auto& entry : dynamicRenderers)
 		{
-			const OBB aabb = entry->GetGlobalBoundingBox();
-			if (IsAABBInFrustum(frustumPlanes, aabb.center, aabb.extend))
+			entry->UpdateVisibility(camera, frustumPlanes);
+			if (entry->GetIsVisible())
 			{
 				mStandardEffect.Render(entry->GetRenderObject());
 				mItemRenderCount += 1;
@@ -242,7 +242,8 @@ void RenderService::RenderShadowEffect(const std::vector<MeshRendererComponent*>
 
 	mShadowEffect.Begin();
 	{
-		for (auto& entry : mRenderEntries) {
+		for (auto& entry : mRenderEntries) 
+		{
 			//mShadowEffect.Render(entry.renderGroup);
 			for (auto& renderObject : entry.renderGroup)
 			{
@@ -250,7 +251,8 @@ void RenderService::RenderShadowEffect(const std::vector<MeshRendererComponent*>
 				mShadowEffect.Render(renderObject, cachedBoneTransforms);
 			}
 		}
-		for (auto& entry : staticRenderers) { // TODO: Should we be doing frustum culling for shadow renderers? We will need to grab the frustrum from this camera.
+		for (auto& entry : staticRenderers) // TODO: Should we be doing frustum culling for shadow renderers? We will need to grab the frustrum from this camera.
+		{
 			mShadowEffect.Render(entry->GetRenderObject());
 		}
 		for (auto& entry : dynamicRenderers) {
@@ -330,11 +332,12 @@ void RenderService::RenderSpotShadowEffect(const std::vector<MeshRendererCompone
 	mStandardEffect.SetSpotShadowMask(mShadowMask);
 }
 
-void RenderService::RenderTransparentRenderObjects(const Vector3& cameraPos, const Plane* frustumPlanes)
+void RenderService::RenderTransparentRenderObjects(const Camera& camera, const Plane* frustumPlanes)
 {
 	std::vector<MeshRendererComponent*>& transparentRenderers = GetMeshRendererBucket(Transparent);
 
 	// Hack to sort transparent stuff from back to front. 
+	const Vector3 cameraPos = camera.GetPosition();
 	std::sort(transparentRenderers.begin(), transparentRenderers.end(), [&cameraPos](const auto* a, const auto* b)
 	{
 		const TransformComponent* transformA = a->GetOwner().GetComponent<TransformComponent>();
@@ -351,8 +354,8 @@ void RenderService::RenderTransparentRenderObjects(const Vector3& cameraPos, con
 	mStandardEffect.Begin();
 	for (auto* entry : transparentRenderers)
 	{
-		const OBB aabb = entry->GetGlobalBoundingBox();
-		if (IsAABBInFrustum(frustumPlanes, aabb.center, aabb.extend))
+		entry->UpdateVisibility(camera, frustumPlanes);
+		if (entry->GetIsVisible())
 		{
 			mStandardEffect.Render(entry->GetRenderObject());
 			mItemRenderCount += 1;
@@ -530,17 +533,6 @@ void RenderService::SetSkyBoxPos(Vector3 position)
 void RenderService::SetShadowFocus(const Vector3& focusPosition)
 {
 	mShadowEffect.SetFocus(focusPosition);
-}
-
-void RenderService::UpdateLODs()
-{
-	const Camera& camera = mCameraService->GetCamera();
-	const Vector3 cameraPos = camera.GetPosition();
-	const float projScaleY = camera.GetProjectionMatrix()._22; // = 1 / tan(fovY / 2); adjust to your Matrix4 accessor
-	for (LODComponent* lod : mLODComponents)
-	{
-		lod->UpdateLOD(cameraPos, projScaleY, mLodBias);
-	}
 }
 
 RenderGroup* RenderService::Register(const ModelComponent* modelComponent, bool isBasic)

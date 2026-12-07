@@ -19,11 +19,11 @@
       "Levels": [
         {
           "MeshFilePath": "",
-          "TransitionHeight": 0.04
+          "TransitionHeight": 0.045
         },
         {
           "MeshFilePath": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.mesh",
-          "TransitionHeight": 0.025
+          "TransitionHeight": 0.03
         },
         {
           "MeshFilePath": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD2.mesh",

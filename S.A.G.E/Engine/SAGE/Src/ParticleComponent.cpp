@@ -94,7 +94,7 @@ void ParticleComponent::BuildMesh(const Vector2 uv)
 	quadMesh.vertices.push_back({ {-size, -size, 0.0f}, -Vector3::ZAxis, Vector3::XAxis, {0.0f, uv.y} }); // 2 Bot Left
 	quadMesh.vertices.push_back({ {+size, -size, 0.0f}, -Vector3::ZAxis, Vector3::XAxis, {uv.x, uv.y} }); // 3 Bot Right
 	quadMesh.indices = { 0, 1, 2, 3, 2, 1 };
-	mParticleQuad.meshBuffer.Initialize(quadMesh);
+	mParticleQuad.GetBaseMeshBuffer().Initialize(quadMesh);
 }
 
 int ParticleComponent::Partition(std::vector<ParticleData>& particleList, int low, int high, const SAGE::Math::Vector3 cameraPos)

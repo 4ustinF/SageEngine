@@ -40,7 +40,7 @@ void PlayerControllerComponent::Initialize()
 	mMiningCube.material.emissive = { 0.1f, 0.1f, 0.1f, 1.0f };
 	mMiningCube.material.power = 10.0f;
 	mMiningCube.diffuseMapId = mDestroyStagesTextureIDs[0];
-	mMiningCube.meshBuffer.Initialize(MeshBuilder::CreateCube());
+	mMiningCube.GetBaseMeshBuffer().Initialize(MeshBuilder::CreateCube());
 	mMiningCube.transform.scale = Vector3(1.005f, 1.005f, 1.005f);
 }
 
@@ -174,7 +174,7 @@ void PlayerControllerComponent::OnEnable()
 	//playerRBC->AddCollisionMask(CollisionGroups::Group1);
 
 	auto tc = GetOwner().GetComponent<TransformComponent>();
-	tc->SetPosition(tc->position + Vector3::YAxis);
+	tc->SetPosition(tc->GetPosition() + Vector3::YAxis);
 }
 
 void PlayerControllerComponent::TakeDamage(int dmg)

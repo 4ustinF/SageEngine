@@ -89,7 +89,7 @@ void GameState::Initialize()
 	mStandardEffect.UseBumpMap(false);
 	mStandardEffect.SetDepthBias(0.000040f);
 	mStandardEffect.SetBumpWeight(0.0f);
-	mStandardEffect.SetSampleSize(0);
+	//mStandardEffect.SetSampleSize(0);
 	//mStandardEffect.UseFog(true);
 	//mStandardEffect.SetFogColor(Colors::Gray);
 	//mStandardEffect.SetFogStart(64.0f);
@@ -144,7 +144,7 @@ void GameState::Initialize()
 	mBlockInHandRenderObject.material.emissive = { 0.1f, 0.1f, 0.1f, 1.0f };
 	mBlockInHandRenderObject.material.power = 10.0f;
 	mBlockInHandRenderObject.diffuseMapId = TextureManager::Get()->LoadTexture("../Sprites/SageCraft/Textures/Block/dirt.png");
-	mBlockInHandRenderObject.meshBuffer.Initialize(MeshBuilder::CreateCube());
+	mBlockInHandRenderObject.GetBaseMeshBuffer().Initialize(MeshBuilder::CreateCube());
 	mBlockInHandRenderObject.transform.scale = Vector3(0.3f);
 
 	mItemInHandRenderObject.material.ambient = { 0.5f, 0.5f, 0.5f, 1.0f };
@@ -162,7 +162,7 @@ void GameState::Initialize()
 	itemInHandMesh.vertices.push_back({ {+itemSize, -itemSize, +itemSize}, Math::Vector3::ZAxis, Math::Vector3::XAxis, {1.0f, 1.0f} });
 
 	itemInHandMesh.indices = { 2, 1, 0,	2, 0, 3 };
-	mItemInHandRenderObject.meshBuffer.Initialize(std::move(itemInHandMesh));
+	mItemInHandRenderObject.GetBaseMeshBuffer().Initialize(std::move(itemInHandMesh));
 	mItemInHandRotation = Quaternion::RotationAxis(Vector3::YAxis, 110.0f * Constants::DegToRad) * Quaternion::RotationAxis(Vector3::ZAxis, 25.0f * Constants::DegToRad) * Quaternion::RotationAxis(Vector3::XAxis, -15.0f * Constants::DegToRad);
 
 	CreateArm();
@@ -333,7 +333,7 @@ void GameState::CreateArm()
 					16,17,18,	19,16,18,	//Top
 					22,21,20,	22,20,23,	//Bot
 	};
-	mArmRenderObject.meshBuffer.Initialize(std::move(armMesh));
+	mArmRenderObject.GetBaseMeshBuffer().Initialize(std::move(armMesh));
 	mArmRotation = Quaternion::RotationAxis(Vector3::YAxis, 20.0f * Constants::DegToRad) * Quaternion::RotationAxis(Vector3::ZAxis, 25.0f * Constants::DegToRad) * Quaternion::RotationAxis(Vector3::XAxis, 15.0f * Constants::DegToRad);
 
 	mArmRenderObject.transform.scale = { 0.25f, 0.25f , 1.0f };

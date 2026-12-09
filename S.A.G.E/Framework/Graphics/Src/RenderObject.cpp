@@ -11,8 +11,9 @@ void RenderObject::Terminate()
 	bumpMapId = 0;
 	normalMapId = 0;
 
-	meshBuffer.Terminate();
+	meshBuffers[0].Terminate();
 	TerminateLods();
+	meshBuffers.clear();
 }
 
 void RenderObject::DebugUI()
@@ -28,24 +29,50 @@ void RenderObject::DebugUI()
 	ImGui::Checkbox("Can Cast Shadows##RenderObject", &canCastShadows);
 }
 
-const MeshBuffer& RenderObject::GetActiveMeshBuffer() const // TODO:
+const MeshBuffer& RenderObject::GetActiveMeshBuffer() const
 {
-	if (activeLod == 0 || activeLod > lodMeshBuffers.size())
-	{
-		return meshBuffer;
-	}
+	return meshBuffers[activeLod];
+}
 
-	return lodMeshBuffers[activeLod - 1];
+const std::vector<MeshBuffer>& RenderObject::GetMeshBuffers() const
+{
+	return meshBuffers;
+}
+
+MeshBuffer& RenderObject::GetBaseMeshBuffer()
+{
+	return meshBuffers[0];
+}
+
+const MeshBuffer& RenderObject::GetBaseMeshBuffer() const
+{
+	return meshBuffers[0];
+}
+
+void RenderObject::AddLodLevel(Mesh& mesh)
+{
+	meshBuffers.emplace_back().Initialize(std::move(mesh));
+}
+
+void RenderObject::SetLodLevel(uint32_t level, bool culled)
+{
+	activeLod = level; 
+	culledByLod = culled; 
 }
 
 void RenderObject::TerminateLods()
 {
-	for (MeshBuffer& buffer : lodMeshBuffers)
-	{ 
-		buffer.Terminate(); 
+	const size_t meshBuffersSize = meshBuffers.size();
+	if (meshBuffersSize > 1)
+	{
+		for (size_t i = 1; i < meshBuffersSize; ++i)
+		{
+			meshBuffers[i].Terminate();
+		}
+
+		meshBuffers.erase(meshBuffers.begin() + 1, meshBuffers.end());
 	}
 
-	lodMeshBuffers.clear();
 	activeLod = 0;
 	culledByLod = false;
 }
@@ -78,7 +105,7 @@ RenderGroup SAGE::Graphics::CreateRenderGroup(const Model& model, const IAnimato
 		renderObject.skeleton = model.skeleton.get();
 		renderObject.animator = animator;
 
-		renderObject.meshBuffer.Initialize(meshData.mesh);
+		renderObject.GetBaseMeshBuffer().Initialize(meshData.mesh);
 	}
 	return renderGroup;
 }

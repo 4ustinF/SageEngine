@@ -52,7 +52,7 @@ void TerrainService::LoadTerrain(const char* fileName, float maxHeight)
 	mTerrainRenderObject.material.emissive = { 0.1f, 0.1f, 0.1f, 1.0f };
 	mTerrainRenderObject.material.power = 10.0f;
 
-	mTerrainRenderObject.meshBuffer.Initialize(mTerrain.mesh);
+	mTerrainRenderObject.GetBaseMeshBuffer().Initialize(mTerrain.mesh);
 }
 
 void TerrainService::LoadTexture(const char* fileName, uint32_t index)

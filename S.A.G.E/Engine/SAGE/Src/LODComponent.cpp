@@ -96,13 +96,12 @@ void LODComponent::DebugUI()
 		ImGui::DragFloat("Hysteresis##LODComponent", &mHysteresis, 0.01f, 0.0f, 0.5f);
 
 		const RenderObject& renderObject = mMeshFilter->GetRenderObject();
+		const auto& lodMeshBuffers = renderObject.GetMeshBuffers();
 		for (int i = 0; i < levelCount; ++i)
 		{
 			ImGui::PushID(i);
 
-			const uint32_t vertexCount = (i == 0) ? renderObject.meshBuffer.GetVertexCount()
-				: renderObject.lodMeshBuffers[i - 1].GetVertexCount();
-
+			const uint32_t vertexCount = lodMeshBuffers[i].GetVertexCount();
 			const char* label = (i == levelCount - 1) ? "LOD %i  (%u verts)  cull below" : "LOD %i  (%u verts)  switch below";
 			ImGui::Text(label, i, vertexCount);
 			ImGui::SameLine();
@@ -153,7 +152,7 @@ void LODComponent::UpdateLOD(const Vector3& cameraPos, float projScaleY, float l
 void LODComponent::BuildLevels()
 {
 	RenderObject& renderObject = mMeshFilter->GetRenderObject();
-	renderObject.TerminateLods();
+	renderObject.TerminateLods(); // TODO: This is causing us an issue.
 
 	for (size_t i = 1; i < mLevels.size(); ++i)
 	{
@@ -166,7 +165,7 @@ void LODComponent::BuildLevels()
 			break;
 		}
 
-		renderObject.lodMeshBuffers.emplace_back().Initialize(mesh);
+		renderObject.AddLodLevel(mesh);
 		// 'mesh' (CPU copy) goes out of scope here on purpose: LOD levels only need to live on the GPU.
 	}
 

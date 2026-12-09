@@ -1502,7 +1502,7 @@ void ChunkMeshCreator::CreateMeshFromData(const SAGE::Math::Vector2Int& chunkCoo
 			chunkRenderer.vertices.push_back(opaqueMesh.vertices[opaqueMesh.indices[i]].position);
 		}
 
-		chunkRenderer.opaqueChunkRenderObject.meshBuffer.Initialize(std::move(opaqueMesh));
+		chunkRenderer.opaqueChunkRenderObject.GetBaseMeshBuffer().Initialize(std::move(opaqueMesh));
 	}
 
 	chunkRenderer.transChunkActive = !transMesh.vertices.empty();
@@ -1512,13 +1512,13 @@ void ChunkMeshCreator::CreateMeshFromData(const SAGE::Math::Vector2Int& chunkCoo
 			chunkRenderer.vertices.push_back(transMesh.vertices[transMesh.indices[i]].position);
 		}
 
-		chunkRenderer.transparentChunkRenderObject.meshBuffer.Initialize(std::move(transMesh));
+		chunkRenderer.transparentChunkRenderObject.GetBaseMeshBuffer().Initialize(std::move(transMesh));
 	}
 
 	chunkRenderer.waterChunkActive = !waterMesh.vertices.empty();
 	if (chunkRenderer.waterChunkActive)
 	{
-		chunkRenderer.waterChunkRenderObject.meshBuffer.Initialize(std::move(waterMesh));
+		chunkRenderer.waterChunkRenderObject.GetBaseMeshBuffer().Initialize(std::move(waterMesh));
 	}
 }
 

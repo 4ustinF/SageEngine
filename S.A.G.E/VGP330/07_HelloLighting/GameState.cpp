@@ -32,7 +32,7 @@ void GameState::Initialize()
 	mEarthRenderObject.normalMapId = tm->LoadTexture("earth_normal.jpg");
 
 	mMesh = MeshBuilder::CreateSphere(512, 1024, 1.0f);
-	mEarthRenderObject.meshBuffer.Initialize(mMesh);
+	mEarthRenderObject.GetBaseMeshBuffer().Initialize(mMesh);
 }
 
 void GameState::Terminate()

@@ -18,8 +18,13 @@ namespace SAGE::Graphics
 		void DebugUI();
 
 		const MeshBuffer& GetActiveMeshBuffer() const; // TODO:
+		const std::vector<MeshBuffer>& GetMeshBuffers() const;
 
-		void SetLodLevel(uint32_t level, bool culled) { activeLod = level; culledByLod = culled; }
+		MeshBuffer& GetBaseMeshBuffer();
+		const MeshBuffer& GetBaseMeshBuffer() const;
+
+		void AddLodLevel(Mesh& mesh);
+		void SetLodLevel(uint32_t level, bool culled);
 		void TerminateLods();
 
 		Transform transform;
@@ -30,8 +35,6 @@ namespace SAGE::Graphics
 		TextureId bumpMapId = 0;
 		TextureId normalMapId = 0;
 
-		MeshBuffer meshBuffer;
-		std::vector<MeshBuffer> lodMeshBuffers;
 		uint32_t activeLod = 0;
 		bool culledByLod = false;
 
@@ -41,6 +44,9 @@ namespace SAGE::Graphics
 
 		const Skeleton* skeleton = nullptr;
 		const IAnimator* animator = nullptr;
+
+	private:
+		std::vector<MeshBuffer> meshBuffers = std::vector<MeshBuffer>(1, MeshBuffer());
 	};
 
 	using RenderGroup = std::vector<RenderObject>;

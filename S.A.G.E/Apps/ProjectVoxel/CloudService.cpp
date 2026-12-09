@@ -32,7 +32,7 @@ void CloudService::Initialize()
 	mCloudsRenderObject.diffuseMapId = TextureManager::Get()->LoadTexture("../Sprites/SageCraft/FastCloud.png");
 	mCloudsRenderObject.bumpMapId = TextureManager::Get()->LoadTexture("../Sprites/SageCraft/CloudNoise.png");
 
-	mCloudsRenderObject.meshBuffer.Initialize(MeshBuilder::CreatePlane(1, 1, 1.0f, true));
+	mCloudsRenderObject.GetBaseMeshBuffer().Initialize(MeshBuilder::CreatePlane(1, 1, 1.0f, true));
 	mCloudsRenderObject.transform.position = { 0.0f, 64.0f, 0.0f };
 	mCloudsRenderObject.transform.scale = { 1000.0f, 1.0f, 1000.0f };
 

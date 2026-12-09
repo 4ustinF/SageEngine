@@ -66,7 +66,7 @@ void RenderService::Initialize()
 	mGaussianBlurEffect.BlurIterations() = 10;
 	mGaussianBlurEffect.BlurSaturation() = 1.0f;
 
-	mScreenQuad.meshBuffer.Initialize(MeshBuilder::CreateScreenQuad());
+	mScreenQuad.GetBaseMeshBuffer().Initialize(MeshBuilder::CreateScreenQuad());
 
 	auto gs = GraphicsSystem::Get();
 	const auto screenWidth = gs->GetBackBufferWidth();
@@ -481,7 +481,7 @@ void RenderService::LoadCubeMapSkyBox(const std::vector<const char*>& fileNames,
 	for (auto& mesh : meshes)
 	{
 		RenderObject ro;
-		ro.meshBuffer.Initialize(mesh);
+		ro.GetBaseMeshBuffer().Initialize(mesh);
 		ro.transform.scale *= size;
 		mNewSkyBox.push_back(ro);
 	}
@@ -500,7 +500,7 @@ void RenderService::LoadCrossCubeMapSkyBox(const char* fileName, float size)
 {
 	if (size < 0.0f) { size = mSkyBoxDefaultSize; }
 	mSkyBox.diffuseMapId = TextureManager::Get()->LoadTexture(fileName);
-	mSkyBox.meshBuffer.Initialize(MeshBuilder::CreateCrossCubeSkyBox());
+	mSkyBox.GetBaseMeshBuffer().Initialize(MeshBuilder::CreateCrossCubeSkyBox());
 	mSkyBox.transform.scale *= size;
 	mSkyBoxType = SkyBoxType::CrossCubeMap;
 }
@@ -509,7 +509,7 @@ void RenderService::LoadSkyDome(const char* fileName, int divisions, float radiu
 {
 	if (radius < 0.0f) { radius = mSkyBoxDefaultSize; }
 	mSkyBox.diffuseMapId = TextureManager::Get()->LoadTexture(fileName);
-	mSkyBox.meshBuffer.Initialize(MeshBuilder::CreateSkyDome(divisions, divisions, radius));
+	mSkyBox.GetBaseMeshBuffer().Initialize(MeshBuilder::CreateSkyDome(divisions, divisions, radius));
 	mSkyBoxType = SkyBoxType::Dome;
 }
 

@@ -18,7 +18,7 @@ void PostProcessingService::Initialize()
 	const auto screenHeight = gs->GetBackBufferHeight();
 	mRenderTarget.Initialize(screenWidth, screenHeight, RenderTarget::Format::RGBA_U8);
 
-	mScreenQuad.meshBuffer.Initialize(MeshBuilder::CreateScreenQuad());
+	mScreenQuad.GetBaseMeshBuffer().Initialize(MeshBuilder::CreateScreenQuad());
 }
 
 void PostProcessingService::Terminate()

@@ -99,14 +99,14 @@ void MeshFilterComponent::DebugUI()
 				mAdjustedMeshFilterData = MeshFilterData(); // Reset adjustedMeshFilterData.
 				mMeshFilterData = mAdjustedMeshFilterData;
 				mMeshType = currentMeshType;
-				mRenderObject.meshBuffer.Terminate();
+				mRenderObject.GetBaseMeshBuffer().Terminate();
 				GenerateMesh();
 			}
 		}
 
 		// TODO: Make it so we can modify mesh settings here.
 		// Display vertices count
-		ImGui::Text("Vertex Count: %s", std::to_string(mRenderObject.meshBuffer.GetVertexCount()).c_str());
+		ImGui::Text("Vertex Count: %s", std::to_string(mRenderObject.GetBaseMeshBuffer().GetVertexCount()).c_str());
 
 		// Display data accordingly per mesh type
 		switch (mMeshType)
@@ -291,31 +291,31 @@ void MeshFilterComponent::GenerateMesh()
 void MeshFilterComponent::GenerateCubeMesh()
 {
 	mMesh = MeshBuilder::CreateCube(); // TODO: Maybe take in some params like extend or spacing to make rectangular?
-	mRenderObject.meshBuffer.Initialize(mMesh);
+	mRenderObject.GetBaseMeshBuffer().Initialize(mMesh);
 }
 
 void MeshFilterComponent::GenerateCylinderMesh()
 {
 	mMesh = MeshBuilder::CreateCylinder(mMeshFilterData.divisions.x, mMeshFilterData.divisions.y); // And radius?
-	mRenderObject.meshBuffer.Initialize(mMesh);
+	mRenderObject.GetBaseMeshBuffer().Initialize(mMesh);
 }
 
 void MeshFilterComponent::GeneratePlaneMesh()
 {
 	mMesh = MeshBuilder::CreatePlane(mMeshFilterData.divisions.x, mMeshFilterData.divisions.y, mMeshFilterData.spacing, mMeshFilterData.flipVertices, mMeshFilterData.pivot);
-	mRenderObject.meshBuffer.Initialize(mMesh);
+	mRenderObject.GetBaseMeshBuffer().Initialize(mMesh);
 }
 
 void MeshFilterComponent::GenerateQuadMesh()
 {
 	mMesh = MeshBuilder::CreatePlane(mMeshFilterData.divisions.x, mMeshFilterData.divisions.y, mMeshFilterData.spacing, mMeshFilterData.flipVertices, mMeshFilterData.pivot);
-	mRenderObject.meshBuffer.Initialize(mMesh);
+	mRenderObject.GetBaseMeshBuffer().Initialize(mMesh);
 }
 
 void MeshFilterComponent::GenerateSphereMesh()
 {
 	mMesh = MeshBuilder::CreateSphere(mMeshFilterData.divisions.x, mMeshFilterData.divisions.y, mMeshFilterData.radius);
-	mRenderObject.meshBuffer.Initialize(mMesh);
+	mRenderObject.GetBaseMeshBuffer().Initialize(mMesh);
 }
 
 void MeshFilterComponent::GenerateBoundingBox()
@@ -351,5 +351,5 @@ void MeshFilterComponent::GenerateBoundingBox()
 void MeshFilterComponent::GenerateCustomMesh()
 {
 	ModelIO::LoadMesh(mMeshFilterData.customFilePath, mMesh);
-	mRenderObject.meshBuffer.Initialize(mMesh);
+	mRenderObject.GetBaseMeshBuffer().Initialize(mMesh);
 }

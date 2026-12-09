@@ -808,7 +808,7 @@ void GameWorld::UpdateVertexCount()
 		{
 			if (const MeshFilterComponent* meshFilterComponent = gameObject->GetComponent<MeshFilterComponent>())
 			{
-				mVertexCount += meshFilterComponent->GetRenderObject().meshBuffer.GetVertexCount();
+				mVertexCount += meshFilterComponent->GetRenderObject().GetActiveMeshBuffer().GetVertexCount();
 			}
 			// TODO: Add support for other components that have vertex data, such as ModelComp,SkinnedMeshComponent, etc.
 		}

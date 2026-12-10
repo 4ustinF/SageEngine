@@ -10,6 +10,9 @@
     },
     {
       "TemplateFile": "../../Assets/Apps/WAW/Templates/static_peleliu_sandbag.json"
+    },
+    {
+      "TemplateFile": "../../Assets/Apps/WAW/Templates/temp_layout.json"
     }
   ]
 }

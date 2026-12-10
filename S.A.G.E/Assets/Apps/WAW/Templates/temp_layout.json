@@ -1,0 +1,10 @@
+{
+  "Name": "Temp Layout",
+  "Components": {
+    "Transform Component": {
+    },
+    "Model Component": {
+      "FileName": "../../Assets/Apps/WAW/Models/TempLevel/nazi_zombie_prototype.model"
+    }
+  }
+}

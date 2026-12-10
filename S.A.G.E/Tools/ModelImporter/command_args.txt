@@ -76,3 +76,5 @@
 -scale 0.01 ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.fbx ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.model
 -scale 0.01 ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD2.fbx ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD2.model
 -scale 0.01 ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD3.fbx ../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD3.model
+
+-scale 0.01 ../../Assets/Apps/WAW/Models/Level/nazi_zombie_prototype.fbx ../../Assets/Apps/WAW/Models/Level/nazi_zombie_prototype.model

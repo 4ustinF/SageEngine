@@ -33,11 +33,14 @@ void GameState::Initialize()
 	renderService->GetDirectionalLight().direction = Math::Normalize(Vector3(0.0f, -1.0f, 0.0f));
 	renderService->GetDirectionalLight().ambient = Colors::White;
 	renderService->GetDirectionalLight().diffuse = Colors::White;
+	renderService->SetShadowFocus(Vector3(9.0f, 0.0f, 0.0f));
+	renderService->GetShadowEffect().SetSize(321.0f);
+
 	StandardEffect& standardEffect = renderService->GetStandardEffect();
 	standardEffect.UseSpecularMap(false);
 	standardEffect.UseBumpMap(false);
-	standardEffect.UseNormalMap(true); // false
-	standardEffect.UseShadowMap(false);
+	standardEffect.UseNormalMap(true);
+	standardEffect.UseShadowMap(false); // true
 
 	mSpriteRenderer = SpriteRenderer::Get();
 	auto tm = TextureManager::Get();
@@ -49,6 +52,8 @@ void GameState::Initialize()
 	mPhysicsWorld.Initialize(settings);
 
 	SoundEffectManager::Get()->SetMasterVolume(0.03f); // TODO: Just making game sounds quieter for now.
+
+	GraphicsSystem::Get()->SetClearColor(Colors::Pink);
 }
 
 void GameState::Terminate()

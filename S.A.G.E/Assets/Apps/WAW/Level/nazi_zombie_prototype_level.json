@@ -1,0 +1,15 @@
+{
+  "Capacity":  1000,
+  "Services": {
+    "Camera Service": {
+    }
+  },
+  "GameObjects": [
+    {
+      "TemplateFile": "../../Assets/Templates/HalfLifeTemplates/fps_cam_controller.json"
+    },
+    {
+      "TemplateFile": "../../Assets/Apps/WAW/Templates/static_peleliu_sandbag.json"
+    }
+  ]
+}

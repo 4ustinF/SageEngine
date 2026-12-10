@@ -1,0 +1,83 @@
+#include "GameState.h"
+
+using namespace SAGE;
+using namespace SAGE::Physics;
+using namespace SAGE::Graphics;
+using namespace SAGE::Math;
+using namespace SAGE::Input;
+
+namespace
+{
+	// Check for custom components
+	bool OnMake(const char* componentName, const rapidjson::Value& value, GameObject& gameObject)
+	{
+		return false;
+	}
+}
+
+void GameState::Initialize()
+{
+	mCameraService = mGameWorld.AddService<CameraService>();
+	RenderService* renderService = mGameWorld.AddService<RenderService>();
+	RBPhysicsService* physicsService = mGameWorld.AddService<RBPhysicsService>();
+	mGameWorld.Initialize(2000);
+	mGameWorld.SetEditMode(true);
+
+	GameObjectFactory::SetMakeOverride(OnMake);
+	mGameWorld.LoadLevel("../../Assets/Apps/WAW/Level/nazi_zombie_prototype_level.json");
+
+	mInputSystem = InputSystem::Get();
+
+	// TODO: Move over to level asset.
+	renderService->SetSampleFilter(Sampler::Filter::Point);
+	renderService->GetDirectionalLight().direction = Math::Normalize(Vector3(0.0f, -1.0f, 0.0f));
+	renderService->GetDirectionalLight().ambient = Colors::White;
+	renderService->GetDirectionalLight().diffuse = Colors::White;
+	StandardEffect& standardEffect = renderService->GetStandardEffect();
+	standardEffect.UseSpecularMap(false);
+	standardEffect.UseBumpMap(false);
+	standardEffect.UseNormalMap(true); // false
+	standardEffect.UseShadowMap(false);
+
+	mSpriteRenderer = SpriteRenderer::Get();
+	auto tm = TextureManager::Get();
+	mTempCrosshairTextureID = tm->LoadTexture("crosshair.png");
+
+	PhysicsWorld::Settings settings;
+	settings.iterations = 10;
+	settings.drag = 0.1f;
+	mPhysicsWorld.Initialize(settings);
+
+	SoundEffectManager::Get()->SetMasterVolume(0.03f); // TODO: Just making game sounds quieter for now.
+}
+
+void GameState::Terminate()
+{
+	mTempCrosshairTextureID = 0;
+
+	mCameraService = nullptr;
+	mInputSystem = nullptr;
+	mGameWorld.Terminate();
+}
+
+void GameState::Update(float deltaTime)
+{
+	mPhysicsWorld.Update(deltaTime);
+	mGameWorld.Update(deltaTime);
+}
+
+void GameState::Render()
+{
+	mGameWorld.Render();
+	mSpriteRenderer->Draw(mTempCrosshairTextureID, SpriteParams{ .position = Vector2(640.0f, 360.0f), .scale = Vector2(0.08f, 0.08f) });
+}
+
+void GameState::DebugUI()
+{
+	mPhysicsWorld.DebugDraw();
+	mGameWorld.DebugUI();
+
+	//ImGui::Begin("Debug Control", nullptr, ImGuiWindowFlags_AlwaysAutoResize);
+
+	//ImGui::End();
+}

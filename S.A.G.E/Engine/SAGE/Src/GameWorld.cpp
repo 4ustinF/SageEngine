@@ -190,17 +190,33 @@ void GameWorld::LoadLevel(std::filesystem::path levelFile)
 	}
 
 	std::vector<GameObjectHandle> created;
-	for (auto& gameObject : document["GameObjects"].GetArray())
+	if (document.HasMember("GameObjects") && document["GameObjects"].IsArray()) // Old Loading.
 	{
-		if (!gameObject.HasMember("TemplateFile") || !gameObject["TemplateFile"].IsString())
+		for (auto& gameObject : document["GameObjects"].GetArray())
 		{
-			continue;
+			if (!gameObject.HasMember("TemplateFile") || !gameObject["TemplateFile"].IsString())
+			{
+				continue;
+			}
+
+			const char* objectName = (gameObject.HasMember("Name") && gameObject["Name"].IsString())
+				? gameObject["Name"].GetString() : nullptr;
+
+			InstantiateRecursive(gameObject["TemplateFile"].GetString(), nullptr, objectName, created);
 		}
+	}
 
-		const char* objectName = (gameObject.HasMember("Name") && gameObject["Name"].IsString())
-			? gameObject["Name"].GetString() : nullptr;
+	if (document.HasMember("Game Objects") && document["Game Objects"].IsArray()) // New Loading
+	{
+		for (auto& child : document["Game Objects"].GetArray())
+		{
+			if (!child.IsString())
+			{
+				continue;
+			}
 
-		InstantiateRecursive(gameObject["TemplateFile"].GetString(), nullptr, objectName, created);
+			InstantiateRecursive(child.GetString(), nullptr, nullptr, created);
+		}
 	}
 
 	// Everything in the level exists now, so init.
@@ -324,6 +340,7 @@ GameObject* GameWorld::InstantiateRecursive(const std::filesystem::path& templat
 	outCreated.push_back(handle);
 	mHierarchyDirty = true;
 
+	// Old Loading
 	if (document.HasMember("GameObjects") && document["GameObjects"].IsArray())
 	{
 		for (auto& child : document["GameObjects"].GetArray())
@@ -337,6 +354,20 @@ GameObject* GameWorld::InstantiateRecursive(const std::filesystem::path& templat
 				? child["Name"].GetString() : nullptr;
 
 			InstantiateRecursive(child["TemplateFile"].GetString(), newObject.get(), childName, outCreated);
+		}
+	}
+
+	// New Loading.
+	if (document.HasMember("Game Objects") && document["Game Objects"].IsArray())
+	{
+		for (auto& child : document["Game Objects"].GetArray())
+		{
+			if (!child.IsString())
+			{
+				continue;
+			}
+
+			InstantiateRecursive(child.GetString(), newObject.get(), nullptr, outCreated);
 		}
 	}
 

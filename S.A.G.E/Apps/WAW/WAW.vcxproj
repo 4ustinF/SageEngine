@@ -148,10 +148,12 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="FlashlightComponent.cpp" />
     <ClCompile Include="GameState.cpp" />
     <ClCompile Include="WinMain.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="FlashlightComponent.h" />
     <ClInclude Include="GameState.h" />
     <ClInclude Include="TypeIds.h" />
   </ItemGroup>

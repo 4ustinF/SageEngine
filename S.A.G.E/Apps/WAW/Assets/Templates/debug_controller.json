@@ -1,5 +1,5 @@
 {
-  "Name": "FPS Cam Controller",
+  "Name": "Debug Controller",
   "Components": {
     "CameraComponent": {
       "Position": [ 0, 6, -15 ]
@@ -9,5 +9,10 @@
       "FastSpeed": 15.0,
       "TurnSpeed": 0.15
     }
-  }
+  },
+  "GameObjects": [
+    {
+      "TemplateFile": "Assets/Templates/flashlight.json"
+    }
+  ]
 }

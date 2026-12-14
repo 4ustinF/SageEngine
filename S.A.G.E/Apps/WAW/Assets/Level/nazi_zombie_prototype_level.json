@@ -6,7 +6,7 @@
   },
   "GameObjects": [
     {
-      "TemplateFile": "Assets/Templates/fps_cam_controller.json"
+      "TemplateFile": "Assets/Templates/debug_controller.json"
     },
     {
       "TemplateFile": "Assets/Templates/static_peleliu_sandbag.json"

@@ -10,6 +10,9 @@
     <Filter Include="Other">
       <UniqueIdentifier>{8f667f89-3d27-401b-8939-cfcc3154aac3}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Components\Other">
+      <UniqueIdentifier>{0c3fe3dd-8707-4423-8ddc-d1575086ab7c}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="GameState.cpp">
@@ -18,6 +21,9 @@
     <ClCompile Include="WinMain.cpp">
       <Filter>Game</Filter>
     </ClCompile>
+    <ClCompile Include="FlashlightComponent.cpp">
+      <Filter>Components\Other</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="GameState.h">
@@ -25,6 +31,9 @@
     </ClInclude>
     <ClInclude Include="TypeIds.h">
       <Filter>Other</Filter>
+    </ClInclude>
+    <ClInclude Include="FlashlightComponent.h">
+      <Filter>Components\Other</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

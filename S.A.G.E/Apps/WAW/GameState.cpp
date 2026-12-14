@@ -1,5 +1,7 @@
 #include "GameState.h"
 
+#include "FlashlightComponent.h"
+
 using namespace SAGE;
 using namespace SAGE::Physics;
 using namespace SAGE::Graphics;
@@ -11,6 +13,13 @@ namespace
 	// Check for custom components
 	bool OnMake(const char* componentName, const rapidjson::Value& value, GameObject& gameObject)
 	{
+		if (strcmp(componentName, "Flashlight Component") == 0)
+		{
+			FlashlightComponent* flashlightComponent = gameObject.AddComponent<FlashlightComponent>();
+			flashlightComponent->LoadComponentFromTemplate(value);
+			return true;
+		}
+
 		return false;
 	}
 }

@@ -632,6 +632,13 @@ void MeshRendererComponent::LoadMaterial(std::filesystem::path filePath)
 	uint32_t numMaterials = 0;
 	fscanf_s(file, "MaterialCount: %d\n", &numMaterials);
 
+	auto& material = mMaterialData.material;
+	fscanf_s(file, "%f %f %f %f\n", &material.ambient.r, &material.ambient.g, &material.ambient.b, &material.ambient.a);
+	fscanf_s(file, "%f %f %f %f\n", &material.diffuse.r, &material.diffuse.g, &material.diffuse.b, &material.diffuse.a);
+	fscanf_s(file, "%f %f %f %f\n", &material.specular.r, &material.specular.g, &material.specular.b, &material.specular.a);
+	fscanf_s(file, "%f %f %f %f\n", &material.emissive.r, &material.emissive.g, &material.emissive.b, &material.emissive.a);
+	fscanf_s(file, "%f\n", &material.power);
+
 	auto TryReadTextureName = [&](auto& destName)
 		{
 			char textureName[1024]{};
@@ -639,13 +646,6 @@ void MeshRendererComponent::LoadMaterial(std::filesystem::path filePath)
 				destName = filePath.replace_filename(textureName).u8string().c_str();
 			}
 		};
-
-	auto& material = mMaterialData.material;
-	fscanf_s(file, "%f %f %f %f\n", &material.ambient.r, &material.ambient.g, &material.ambient.b, &material.ambient.a);
-	fscanf_s(file, "%f %f %f %f\n", &material.diffuse.r, &material.diffuse.g, &material.diffuse.b, &material.diffuse.a);
-	fscanf_s(file, "%f %f %f %f\n", &material.specular.r, &material.specular.g, &material.specular.b, &material.specular.a);
-	fscanf_s(file, "%f %f %f %f\n", &material.emissive.r, &material.emissive.g, &material.emissive.b, &material.emissive.a);
-	fscanf_s(file, "%f\n", &material.power);
 
 	TryReadTextureName(mMaterialData.diffuseMapName);
 	TryReadTextureName(mMaterialData.specularMapName);
@@ -664,7 +664,7 @@ void MeshRendererComponent::LoadTextures()
 
 	if (!mMaterialData.diffuseMapName.empty())
 	{
-		renderObject.diffuseMapId = mTextureManager->LoadTexture(mMaterialData.diffuseMapName);
+		renderObject.diffuseMapId = mTextureManager->LoadModelTexture(mMaterialData.diffuseMapName);
 	}
 	else
 	{
@@ -673,17 +673,17 @@ void MeshRendererComponent::LoadTextures()
 
 	if (!mMaterialData.specularMapName.empty())
 	{
-		renderObject.specularMapId = mTextureManager->LoadTexture(mMaterialData.specularMapName);
+		renderObject.specularMapId = mTextureManager->LoadModelTexture(mMaterialData.specularMapName);
 	}
 
 	if (!mMaterialData.bumpMapName.empty())
 	{
-		renderObject.bumpMapId = mTextureManager->LoadTexture(mMaterialData.bumpMapName);
+		renderObject.bumpMapId = mTextureManager->LoadModelTexture(mMaterialData.bumpMapName);
 	}
 
 	if (!mMaterialData.normalMapName.empty())
 	{
-		renderObject.normalMapId = mTextureManager->LoadTexture(mMaterialData.normalMapName);
+		renderObject.normalMapId = mTextureManager->LoadModelTexture(mMaterialData.normalMapName);
 	}
 
 	renderObject.material = mMaterialData.material;

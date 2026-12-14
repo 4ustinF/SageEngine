@@ -24,7 +24,7 @@ void GameState::Initialize()
 	mGameWorld.SetEditMode(true);
 
 	GameObjectFactory::SetMakeOverride(OnMake);
-	mGameWorld.LoadLevel("../../Assets/Apps/WAW/Level/nazi_zombie_prototype_level.json");
+	mGameWorld.LoadLevel("Assets/Level/nazi_zombie_prototype_level.json");
 
 	mInputSystem = InputSystem::Get();
 

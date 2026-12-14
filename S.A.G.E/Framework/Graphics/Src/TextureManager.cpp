@@ -47,6 +47,18 @@ TextureId TextureManager::LoadTexture(std::filesystem::path fileName)
 	return textureId;
 }
 
+TextureId TextureManager::LoadModelTexture(std::filesystem::path fileName)
+{
+	auto textureId = std::filesystem::hash_value(fileName);
+	auto [iter, success] = mInventory.insert({ textureId , nullptr });
+	if (success) {
+		auto& texturePtr = iter->second;
+		texturePtr = std::make_unique<Texture>();
+		texturePtr->Initialize(fileName);
+	}
+	return textureId;
+}
+
 void TextureManager::BindVS(TextureId id, uint32_t slot) const
 {
 	auto iter = mInventory.find(id);

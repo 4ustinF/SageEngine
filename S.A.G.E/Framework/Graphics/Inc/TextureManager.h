@@ -26,6 +26,7 @@ namespace SAGE::Graphics
 		void SetRootDirectory(std::filesystem::path root) { mRootDiretory = std::move(root); }
 
 		TextureId LoadTexture(std::filesystem::path fileName);
+		TextureId LoadModelTexture(std::filesystem::path fileName);
 
 		void BindVS(TextureId id, uint32_t slot) const;
 		void BindPS(TextureId id, uint32_t slot) const;

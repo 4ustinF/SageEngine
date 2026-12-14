@@ -9,10 +9,9 @@ int WINAPI WinMain(HINSTANCE instance, HINSTANCE, LPSTR, int)
 	appConfig.winWidth = 1280;
 	appConfig.winHeight = 720;
 	appConfig.debugDrawLimit = 20000;
-	//appConfig.textureRoot = "../../Assets/Apps/WAW/Images";
-	appConfig.textureRoot = "../../Assets/Images";
-	appConfig.audioRoot = "../../Assets/Apps/WAW/Audio";
-	// appConfig.assetRoot = "../../Assets"; // TODO:
+	appConfig.textureRoot = "Assets/Images";
+	appConfig.audioRoot = "Assets/Audio";
+	// appConfig.assetRoot = "Assets"; // TODO:
 
 	auto& app = MainApp();
 	app.AddState<GameState>("GameState");

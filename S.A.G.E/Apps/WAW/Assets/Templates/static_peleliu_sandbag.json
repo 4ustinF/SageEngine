@@ -10,10 +10,10 @@
     },
     "Mesh Filter Component": {
       "MeshType": "Custom",
-      "Custom Mesh File Path": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD0.mesh"
+      "Custom Mesh File Path": "Assets/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD0.mesh"
     },
     "Mesh Renderer Component": {
-      "MaterialFilePath": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag.material"
+      "MaterialFilePath": "Assets/Models/static_peleliu_sandbag/static_peleliu_sandbag.material"
     },
     "LOD Component": {
       "Levels": [
@@ -22,11 +22,11 @@
           "TransitionHeight": 0.045
         },
         {
-          "MeshFilePath": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.mesh",
+          "MeshFilePath": "Assets/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.mesh",
           "TransitionHeight": 0.03
         },
         {
-          "MeshFilePath": "../../Assets/Apps/WAW/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD2.mesh",
+          "MeshFilePath": "Assets/Models/static_peleliu_sandbag/static_peleliu_sandbag_LOD2.mesh",
           "TransitionHeight": 0.015
         }
       ]

@@ -6,6 +6,7 @@
   },
   "Game Objects": [
     "Assets/Templates/debug_controller.json",
-    "Assets/Templates/temp_layout.json"
+    "Assets/Templates/temp_layout.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype.json"
   ]
 }

@@ -1,5 +1,6 @@
 {
   "Name": "Temp Layout",
+  "Is Active": false,
   "Components": {
     "Transform Component": {
     },

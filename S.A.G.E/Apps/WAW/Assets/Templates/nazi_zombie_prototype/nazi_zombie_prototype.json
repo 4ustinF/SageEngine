@@ -3,6 +3,20 @@
   "Components": {
   },
   "Game Objects": [
-
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/nazi_zombie_prototype_spawn_room.json",
+    "Assets/Templates/nazi_zombie_prototype/HelpRoom/nazi_zombie_prototype_help_room.json",
+    "Assets/Templates/nazi_zombie_prototype/UpstairsRoom/nazi_zombie_prototype_outside.json",
+    "Assets/Templates/nazi_zombie_prototype/Outside/nazi_zombie_prototype_upstairs_room.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_0.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_1.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_2.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_3.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_4.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_5.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_6.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_7.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_8.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_9.json",
+    "Assets/Templates/nazi_zombie_prototype/nazi_zombie_prototype_10.json"
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "Name": "Item 10",
+  "Components": {
+    "Transform Component": {
+    },
+    "Model Component": {
+      "FileName": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_010/nazi_zombie_prototype_10.model"
+    }
+  }
+}

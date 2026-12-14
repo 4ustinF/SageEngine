@@ -7,6 +7,26 @@ using namespace SAGE::Graphics;
 namespace
 {
 	std::unique_ptr<TextureManager> sInstance;
+
+	std::filesystem::path ResolveTexturePath(const std::filesystem::path& root, const std::filesystem::path& fileName)
+	{
+		namespace fs = std::filesystem;
+
+		// (If fileName is absolute, operator/ just returns fileName.)
+		const fs::path rooted = root / fileName;
+		if (fs::exists(rooted))
+		{
+			return rooted.lexically_normal();
+		}
+
+		if (fs::exists(fileName))
+		{
+			return fileName.lexically_normal();
+		}
+
+		// Nothing found, so default to the root
+		return rooted.lexically_normal();
+	}
 }
 
 void TextureManager::StaticInitialize(std::filesystem::path root)
@@ -37,24 +57,15 @@ TextureManager::~TextureManager()
 
 TextureId TextureManager::LoadTexture(std::filesystem::path fileName)
 {
-	auto textureId = std::filesystem::hash_value(fileName);
-	auto [iter, success] = mInventory.insert({ textureId , nullptr});
-	if (success) {
-		auto& texturePtr = iter->second;
-		texturePtr = std::make_unique<Texture>();
-		texturePtr->Initialize(mRootDiretory / fileName);
-	}
-	return textureId;
-}
+	const std::filesystem::path fullPath = ResolveTexturePath(mRootDiretory, fileName);
+	const size_t textureId = std::filesystem::hash_value(fullPath);
 
-TextureId TextureManager::LoadModelTexture(std::filesystem::path fileName)
-{
-	auto textureId = std::filesystem::hash_value(fileName);
-	auto [iter, success] = mInventory.insert({ textureId , nullptr });
-	if (success) {
+	auto [iter, success] = mInventory.insert({ textureId, nullptr });
+	if (success)
+	{
 		auto& texturePtr = iter->second;
 		texturePtr = std::make_unique<Texture>();
-		texturePtr->Initialize(fileName);
+		texturePtr->Initialize(fullPath);
 	}
 	return textureId;
 }

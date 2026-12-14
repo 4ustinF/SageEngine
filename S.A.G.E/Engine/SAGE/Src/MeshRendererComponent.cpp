@@ -664,7 +664,7 @@ void MeshRendererComponent::LoadTextures()
 
 	if (!mMaterialData.diffuseMapName.empty())
 	{
-		renderObject.diffuseMapId = mTextureManager->LoadModelTexture(mMaterialData.diffuseMapName);
+		renderObject.diffuseMapId = mTextureManager->LoadTexture(mMaterialData.diffuseMapName);
 	}
 	else
 	{
@@ -673,17 +673,17 @@ void MeshRendererComponent::LoadTextures()
 
 	if (!mMaterialData.specularMapName.empty())
 	{
-		renderObject.specularMapId = mTextureManager->LoadModelTexture(mMaterialData.specularMapName);
+		renderObject.specularMapId = mTextureManager->LoadTexture(mMaterialData.specularMapName);
 	}
 
 	if (!mMaterialData.bumpMapName.empty())
 	{
-		renderObject.bumpMapId = mTextureManager->LoadModelTexture(mMaterialData.bumpMapName);
+		renderObject.bumpMapId = mTextureManager->LoadTexture(mMaterialData.bumpMapName);
 	}
 
 	if (!mMaterialData.normalMapName.empty())
 	{
-		renderObject.normalMapId = mTextureManager->LoadModelTexture(mMaterialData.normalMapName);
+		renderObject.normalMapId = mTextureManager->LoadTexture(mMaterialData.normalMapName);
 	}
 
 	renderObject.material = mMaterialData.material;

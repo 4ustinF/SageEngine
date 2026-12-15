@@ -1,0 +1,15 @@
+{
+  "Name": "Total",
+  "Components": {
+  },
+  "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_4.json",
+    "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_5.json",
+    "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_10.json",
+    "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_12.json",
+    "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_16.json",
+    "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_17.json",
+    "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_18.json",
+    "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_20.json"
+  ]
+}

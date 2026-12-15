@@ -5,10 +5,10 @@
     },
     "Mesh Filter Component": {
       "MeshType": "Custom",
-      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_008/nazi_zombie_prototype_8.mesh"
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_8/nazi_zombie_prototype_8.mesh"
     },
     "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_008/nazi_zombie_prototype_8.material"
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_8/nazi_zombie_prototype_8.material"
     }
   }
 }

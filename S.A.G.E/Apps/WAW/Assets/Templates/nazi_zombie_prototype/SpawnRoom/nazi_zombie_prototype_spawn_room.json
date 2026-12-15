@@ -3,6 +3,8 @@
   "Components": {
   },
   "Game Objects": [
-
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/nazi_zombie_prototype_2.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/nazi_zombie_prototype_7.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/nazi_zombie_prototype_8.json"
   ]
 }

@@ -8,7 +8,7 @@
       "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_8/nazi_zombie_prototype_8.mesh"
     },
     "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_8/nazi_zombie_prototype_8.material"
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_8/makin_foliage_bark_palm_chipped.material"
     }
   }
 }

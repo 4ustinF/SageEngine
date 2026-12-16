@@ -8,7 +8,7 @@
       "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_19/nazi_zombie_prototype_19.mesh"
     },
     "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_19/nazi_zombie_prototype_19.material"
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_19/peleliu_trim_wood_exposed_broken.material"
     }
   }
 }

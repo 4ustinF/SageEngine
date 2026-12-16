@@ -8,7 +8,7 @@
       "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_12/nazi_zombie_prototype_12.mesh"
     },
     "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_12/nazi_zombie_prototype_12.material"
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_12/peleliu_door_metal_armored01.material"
     }
   }
 }

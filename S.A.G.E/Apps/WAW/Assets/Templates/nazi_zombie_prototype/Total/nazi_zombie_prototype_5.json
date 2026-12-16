@@ -8,7 +8,7 @@
       "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_5/nazi_zombie_prototype_5.mesh"
     },
     "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_5/nazi_zombie_prototype_5.material"
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_5/berlin_floors_rock_tile2.material"
     }
   }
 }

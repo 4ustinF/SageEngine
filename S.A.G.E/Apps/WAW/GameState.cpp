@@ -46,7 +46,7 @@ void GameState::Initialize()
 	renderService->GetShadowEffect().SetSize(321.0f);
 
 	StandardEffect& standardEffect = renderService->GetStandardEffect();
-	standardEffect.UseSpecularMap(false);
+	standardEffect.UseSpecularMap(true);
 	standardEffect.UseBumpMap(false);
 	standardEffect.UseNormalMap(true);
 	standardEffect.UseShadowMap(false); // true

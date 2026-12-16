@@ -8,7 +8,7 @@ int WINAPI WinMain(HINSTANCE instance, HINSTANCE, LPSTR, int)
 	appConfig.appName = L"WAW";
 	appConfig.winWidth = 1280;
 	appConfig.winHeight = 720;
-	appConfig.debugDrawLimit = 20000;
+	appConfig.debugDrawLimit = 50000;
 	appConfig.textureRoot = "Assets/Images";
 	appConfig.audioRoot = "Assets/Audio";
 	// appConfig.assetRoot = "Assets"; // TODO:

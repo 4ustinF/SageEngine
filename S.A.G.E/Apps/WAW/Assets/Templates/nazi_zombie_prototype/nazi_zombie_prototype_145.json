@@ -1,15 +1,15 @@
 {
-  "Name": "Item 120",
+  "Name": "Item 145",
   "Components": {
     "Transform Component": {
       "Is Static": true
     },
     "Mesh Filter Component": {
       "MeshType": "Custom",
-      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_120/nazi_zombie_prototype_120.mesh"
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_145/nazi_zombie_prototype_145.mesh"
     },
     "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_120/11n_10n_10n.material"
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_145/decal_drainstain.material"
     }
   }
 }

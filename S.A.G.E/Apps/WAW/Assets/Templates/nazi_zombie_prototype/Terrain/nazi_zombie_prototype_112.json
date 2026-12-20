@@ -1,0 +1,15 @@
+{
+  "Name": "Item 112",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_112/nazi_zombie_prototype_112.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_112/37n_39n.material"
+    }
+  }
+}

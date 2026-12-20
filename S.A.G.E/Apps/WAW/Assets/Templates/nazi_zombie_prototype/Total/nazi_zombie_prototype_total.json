@@ -1,7 +1,5 @@
 {
   "Name": "Total",
-  "Components": {
-  },
   "Game Objects": [
     "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_4.json",
     "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_5.json",

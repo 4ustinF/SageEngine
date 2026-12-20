@@ -1,14 +1,1 @@
-{
-  "Name": "Item 5",
-  "Components": {
-    "Transform Component": {
-    },
-    "Mesh Filter Component": {
-      "MeshType": "Custom",
-      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_5/nazi_zombie_prototype_5.mesh"
-    },
-    "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_5/berlin_floors_rock_tile2.material"
-    }
-  }
-}
+{"Name":"Item 5","Components":{"Transform Component":{"Is Static":true},"Mesh Filter Component":{"MeshType":"Custom","Custom Mesh File Path":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_5/nazi_zombie_prototype_5.mesh"},"Mesh Renderer Component":{"MaterialFilePath":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_5/berlin_floors_rock_tile2.material"}}}

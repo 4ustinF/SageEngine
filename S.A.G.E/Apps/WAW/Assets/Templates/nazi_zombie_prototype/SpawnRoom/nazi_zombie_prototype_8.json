@@ -1,14 +1,1 @@
-{
-  "Name": "Item 8",
-  "Components": {
-    "Transform Component": {
-    },
-    "Mesh Filter Component": {
-      "MeshType": "Custom",
-      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_8/nazi_zombie_prototype_8.mesh"
-    },
-    "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_8/makin_foliage_bark_palm_chipped.material"
-    }
-  }
-}
+{"Name":"Item 8","Components":{"Transform Component":{"Is Static":true},"Mesh Filter Component":{"MeshType":"Custom","Custom Mesh File Path":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_8/nazi_zombie_prototype_8.mesh"},"Mesh Renderer Component":{"MaterialFilePath":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_8/makin_foliage_bark_palm_chipped.material"}}}

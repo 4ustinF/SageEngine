@@ -1,14 +1,1 @@
-{
-  "Name": "Item 57",
-  "Components": {
-    "Transform Component": {
-    },
-    "Mesh Filter Component": {
-      "MeshType": "Custom",
-      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_57/nazi_zombie_prototype_57.mesh"
-    },
-    "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_57/peleliu_terrain_rock_coral_dark.material"
-    }
-  }
-}
+{"Name":"Item 57","Components":{"Transform Component":{"Is Static":true},"Mesh Filter Component":{"MeshType":"Custom","Custom Mesh File Path":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_57/nazi_zombie_prototype_57.mesh"},"Mesh Renderer Component":{"MaterialFilePath":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_57/peleliu_terrain_rock_coral_dark.material"}}}

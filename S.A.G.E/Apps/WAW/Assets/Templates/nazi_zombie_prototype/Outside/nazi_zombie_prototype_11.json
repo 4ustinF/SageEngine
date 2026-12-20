@@ -1,14 +1,1 @@
-{
-  "Name": "Item 11",
-  "Components": {
-    "Transform Component": {
-    },
-    "Mesh Filter Component": {
-      "MeshType": "Custom",
-      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_11/nazi_zombie_prototype_11.mesh"
-    },
-    "Mesh Renderer Component": {
-      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_11/okinawa_wall_concrete_grimy.material"
-    }
-  }
-}
+{"Name":"Item 11","Components":{"Transform Component":{"Is Static":true},"Mesh Filter Component":{"MeshType":"Custom","Custom Mesh File Path":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_11/nazi_zombie_prototype_11.mesh"},"Mesh Renderer Component":{"MaterialFilePath":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_11/okinawa_wall_concrete_grimy.material"}}}

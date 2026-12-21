@@ -1,5 +1,6 @@
 {
   "Name": "Sky Box",
+  "Is Active": false,
   "Components": {
     "Transform Component": {
       "Is Static": true

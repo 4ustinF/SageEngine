@@ -143,7 +143,8 @@ void MeshFilterComponent::DebugUI()
 			const Vector3& vertLocalPos = mMesh.vertices[mDebugVertIndex].position;
 			Vector3 vertWorldPos = TransformCoord(vertLocalPos, world);
 			ImGui::DragFloat3("Debug Vert Pos##MeshFilterComponent", &vertWorldPos.x, 0.1f);
-			SimpleDraw::AddSphere(vertWorldPos, 32, 0.1f, Colors::Green);
+			ImGui::DragFloat("Debug Vert Size##MeshFilterComponent", &mDebugVertSize, 0.1f, 0.01f, 10.0f);
+			SimpleDraw::AddSphere(vertWorldPos, 32, mDebugVertSize, Colors::Green);
 		}
 
 		if (ImGui::CollapsingHeader("Adjust Mesh##MeshFilterComponent ", ImGuiTreeNodeFlags_CollapsingHeader))

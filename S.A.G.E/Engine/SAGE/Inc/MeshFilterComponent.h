@@ -92,5 +92,6 @@ namespace SAGE
 		bool mFillWireframe = false;
 		Math::OBB mLocalBoundingBox;
 		int mDebugVertIndex = -1;
+		float mDebugVertSize = 0.1f;
 	};
 }

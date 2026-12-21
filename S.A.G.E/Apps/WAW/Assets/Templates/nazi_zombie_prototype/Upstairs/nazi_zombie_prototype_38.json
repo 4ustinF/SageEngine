@@ -1,1 +1,15 @@
-{"Name":"Item 38","Components":{"Transform Component":{"Is Static":true},"Mesh Filter Component":{"MeshType":"Custom","Custom Mesh File Path":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_38/nazi_zombie_prototype_38.mesh"},"Mesh Renderer Component":{"MaterialFilePath":"Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_38/1n_30n.material"}}}
+{
+  "Name": "Item 38",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_38/nazi_zombie_prototype_38.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/nazi_zombie_prototype_38/1n_30n.material"
+    }
+  }
+}

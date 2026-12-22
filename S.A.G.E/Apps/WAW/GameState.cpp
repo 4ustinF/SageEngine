@@ -8,6 +8,26 @@ using namespace SAGE::Graphics;
 using namespace SAGE::Math;
 using namespace SAGE::Input;
 
+// Notes:
+// WAW = ft, SAGE = m // ft * 0.0254 = m
+// WAW = Right Handed, SAGE = Left Handed
+// -1 * WAW x = SAGE x, WAW y = SAGE z, WAW z = -1 * SAGE y
+// {
+//     "Name": "static_makin_table_jap_bunker",
+//     "PosX": "-192.5000",
+//     "PosY": "899.5000",
+//     "PosZ": "0.5000",
+//     "RotX": "0.0000",
+//     "RotY": "0.0000",
+//     "RotZ": "-90.0000",
+//     "Scale": "1.0000"
+// },
+// Exported with Y up and z forward
+// = 4.8895, 0.0127, -22.8473
+// = 0, 90, 0
+// TODO:
+// Set fov to 65
+
 namespace
 {
 	// Check for custom components

@@ -1,0 +1,24 @@
+{
+  "Name": "Makin Table Jap Bunker",
+  "Components": {
+    "Transform Component": {
+      "Position": [
+        4.8895,
+        0.0127,
+        -22.8473
+      ],
+      "Rotation": [
+        0.0,
+        90.0,
+        0.0
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.material"
+    }
+  }
+}

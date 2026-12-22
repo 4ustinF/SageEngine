@@ -84,5 +84,9 @@
 -scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_crate01/static_peleliu_crate01_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_crate01/static_peleliu_crate01_LOD2.model
 -scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_crate01/untitled.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_crate01/untitled.model
 
-
 -scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.model
+
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD0.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD1.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD2.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD3.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD3.model

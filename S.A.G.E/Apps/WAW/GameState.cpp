@@ -25,6 +25,25 @@ using namespace SAGE::Input;
 // Exported with Y up and z forward
 // = 4.8895, 0.0127, -22.8473
 // = 0, 90, 0
+
+// {
+// "Name": "static_peleliu_shelves_ammo",
+// "PosX" : "261.9000",
+// "PosY" : "1089.3000",
+// "PosZ" : "1.0000",
+// "RotX" : "0.0000",
+// "RotY" : "0.0000",
+// "RotZ" : "-0.3000",
+// "Scale" : "1.0000"
+// },
+// Exported with Y up and z forward
+// = -6.65226, 0.0254, -27.66822
+// = 0, 0.3, 0
+
+// SAGE x = WAWx * -0.0254f;
+// SAGE y = WAWz * 0.0254f;
+// SAGE z = WAWy * -0.0254f;
+
 // TODO:
 // Set fov to 65
 

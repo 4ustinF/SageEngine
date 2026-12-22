@@ -11,7 +11,8 @@
         0.0,
         90.0,
         0.0
-      ]
+      ],
+      "Is Static": true
     },
     "Mesh Filter Component": {
       "MeshType": "Custom",

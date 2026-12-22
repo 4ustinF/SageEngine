@@ -7,6 +7,7 @@
     "Assets/Templates/nazi_zombie_prototype/Total/nazi_zombie_prototype_total.json",
     "Assets/Templates/nazi_zombie_prototype/SpawnRoom/nazi_zombie_prototype_spawn_room.json",
     "Assets/Templates/nazi_zombie_prototype/HelpRoom/nazi_zombie_prototype_help_room.json",
-    "Assets/Templates/nazi_zombie_prototype/Upstairs/nazi_zombie_prototype_upstairs.json"
+    "Assets/Templates/nazi_zombie_prototype/Upstairs/nazi_zombie_prototype_upstairs.json",
+    "Assets/Templates/nazi_zombie_prototype/static_peleliu_shelves_ammo.json"
   ]
 }

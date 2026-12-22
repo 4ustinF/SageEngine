@@ -71,6 +71,8 @@ namespace SAGE::RBPhysics
 		void DrawPhysicsObjects(bool fillShapes);
 		void DebugUI();
 
+		void SetIsPaused(bool paused) { mSettings.pause = paused; }
+
 		RBPhysicsObject* CreatePhysicsObject(std::unique_ptr<Collider> collider, PhysicsObjectType type = PhysicsObjectType::Static);
 		bool RemoveObject(const RBPhysicsObject* object);
 

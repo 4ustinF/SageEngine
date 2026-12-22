@@ -100,8 +100,9 @@ void GameState::Initialize()
 	mPhysicsWorld.Initialize(settings);
 
 	SoundEffectManager::Get()->SetMasterVolume(0.03f); // TODO: Just making game sounds quieter for now.
-
 	GraphicsSystem::Get()->SetClearColor(Colors::Pink);
+
+	physicsService->GetPhysicsWorld().SetIsPaused(true);
 }
 
 void GameState::Terminate()

@@ -1,5 +1,5 @@
 {
-  "Name": "Static Peleliu Shelves Ammo",
+  "Name": "Peleliu Shelves Ammo",
   "Components": {
     "Transform Component": {
       "Position": [
@@ -12,7 +12,19 @@
         0.3,
         0.0
       ],
-      "Is Static": false
+      "Is Static": true
+    },
+    "Box Collider Component": {
+      "Center": [
+        0.0,
+        1.083132,
+        -0.0340137
+      ],
+      "Size": [
+        2.492,
+        2.169066,
+        0.861581
+      ]
     },
     "Mesh Filter Component": {
       "MeshType": "Custom",
@@ -29,15 +41,15 @@
         },
         {
           "MeshFilePath": "Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD1.mesh",
-          "TransitionHeight": 0.15
+          "TransitionHeight": 0.16
         },
         {
           "MeshFilePath": "Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD2.mesh",
-          "TransitionHeight": 0.1
+          "TransitionHeight": 0.12
         },
         {
           "MeshFilePath": "Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD3.mesh",
-          "TransitionHeight": 0.02
+          "TransitionHeight": 0.05
         }
       ]
     }

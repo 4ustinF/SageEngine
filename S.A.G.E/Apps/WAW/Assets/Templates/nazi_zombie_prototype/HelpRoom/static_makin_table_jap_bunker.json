@@ -14,6 +14,18 @@
       ],
       "Is Static": true
     },
+    "Box Collider Component": {
+      "Center": [
+        0.0,
+        0.463777,
+        0.0
+      ],
+      "Size": [
+        1.82,
+        0.927263,
+        0.866225
+      ]
+    },
     "Mesh Filter Component": {
       "MeshType": "Custom",
       "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.mesh"

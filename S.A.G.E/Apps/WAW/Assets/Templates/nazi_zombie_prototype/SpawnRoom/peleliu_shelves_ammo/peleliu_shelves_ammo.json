@@ -1,0 +1,9 @@
+{
+  "Name": "Peleliu Shelves Ammo",
+  "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/peleliu_shelves_ammo/static_peleliu_shelves_ammo_0.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/peleliu_shelves_ammo/static_peleliu_shelves_ammo_1.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/peleliu_shelves_ammo/static_peleliu_shelves_ammo_2.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/peleliu_shelves_ammo/static_peleliu_shelves_ammo_3.json"
+  ]
+}

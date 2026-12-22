@@ -1,15 +1,15 @@
 {
-  "Name": "Peleliu Shelves Ammo",
+  "Name": "Peleliu Shelves Ammo 5",
   "Components": {
     "Transform Component": {
       "Position": [
-        -6.65226,
+        -6.7056,
         0.0254,
-        -27.66822
+        -16.14424
       ],
       "Rotation": [
         0.0,
-        0.3,
+        155.3,
         0.0
       ],
       "Is Static": true

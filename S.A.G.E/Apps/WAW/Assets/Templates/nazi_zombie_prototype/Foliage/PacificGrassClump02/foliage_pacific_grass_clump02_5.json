@@ -1,0 +1,52 @@
+{
+  "Name": "Pacific Grass Clump02",
+  "Components": {
+    "Transform Component": {
+      "Position": [
+        12.94384,
+        -0.31242,
+        -16.62938
+      ],
+      "Rotation": [
+        -0.7676,
+        2.761,
+        1.0715
+      ],
+      "Scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "Is Static": true
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD0.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02.material",
+      "Transparent": true,
+      "Can Cast Shadows": false
+    },
+    "LOD Component": {
+      "Levels": [
+        {
+          "MeshFilePath": "",
+          "TransitionHeight": 0.95
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD1.mesh",
+          "TransitionHeight": 0.07
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD2.mesh",
+          "TransitionHeight": 0.05
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD3.mesh",
+          "TransitionHeight": 0.035
+        }
+      ]
+    }
+  }
+}

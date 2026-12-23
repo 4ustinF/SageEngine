@@ -1,0 +1,46 @@
+{
+  "Name": "Lego Mdl Sandbag",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true,
+      "Position": [
+        -4.41452,
+        0.0508,
+        22.45614
+      ],
+      "Rotation": [
+        0.0,
+        -95.644,
+        0.0
+      ],
+      "Scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/static_peleliu_sandbag/static_peleliu_sandbags_lego_mdl/static_peleliu_sandbags_lego_mdl_LOD0.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/static_peleliu_sandbag/static_peleliu_sandbag.material"
+    },
+    "LOD Component": {
+      "Levels": [
+        {
+          "MeshFilePath": "",
+          "TransitionHeight": 0.1
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/static_peleliu_sandbag/static_peleliu_sandbags_lego_mdl/static_peleliu_sandbags_lego_mdl_LOD1.mesh",
+          "TransitionHeight": 0.06
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/static_peleliu_sandbag/static_peleliu_sandbags_lego_mdl/static_peleliu_sandbags_lego_mdl_LOD2.mesh",
+          "TransitionHeight": 0.02
+        }
+      ]
+    }
+  }
+}

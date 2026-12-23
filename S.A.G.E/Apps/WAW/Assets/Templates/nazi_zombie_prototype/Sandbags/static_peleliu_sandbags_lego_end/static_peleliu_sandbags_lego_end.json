@@ -1,6 +1,12 @@
 {
   "Name": "Lego End Sandbags",
   "Game Objects": [
-    
+    "Assets/Templates/nazi_zombie_prototype/Sandbags/static_peleliu_sandbags_lego_end/static_peleliu_sandbags_lego_end_0.json",
+    "Assets/Templates/nazi_zombie_prototype/Sandbags/static_peleliu_sandbags_lego_end/static_peleliu_sandbags_lego_end_1.json",
+    "Assets/Templates/nazi_zombie_prototype/Sandbags/static_peleliu_sandbags_lego_end/static_peleliu_sandbags_lego_end_2.json",
+    "Assets/Templates/nazi_zombie_prototype/Sandbags/static_peleliu_sandbags_lego_end/static_peleliu_sandbags_lego_end_3.json",
+    "Assets/Templates/nazi_zombie_prototype/Sandbags/static_peleliu_sandbags_lego_end/static_peleliu_sandbags_lego_end_4.json",
+    "Assets/Templates/nazi_zombie_prototype/Sandbags/static_peleliu_sandbags_lego_end/static_peleliu_sandbags_lego_end_5.json",
+    "Assets/Templates/nazi_zombie_prototype/Sandbags/static_peleliu_sandbags_lego_end/static_peleliu_sandbags_lego_end_6.json"
   ]
 }

@@ -1,0 +1,47 @@
+{
+  "Name": "Peleliu Sandbag",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true,
+      "Position": [
+        14.02334,
+        -0.43942,
+        -11.3919
+      ],
+      "Rotation": [
+        -4.3774,
+        60.776,
+        0.7658
+      ],
+      "Scale": [
+        1.1903,
+        1.1903,
+        1.1903
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/static_peleliu_sandbag/static_peleliu_sandbag_LOD0.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/static_peleliu_sandbag/static_peleliu_sandbag.material",
+      "Transparent": true
+    },
+    "LOD Component": {
+      "Levels": [
+        {
+          "MeshFilePath": "",
+          "TransitionHeight": 0.045
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/static_peleliu_sandbag/static_peleliu_sandbag_LOD1.mesh",
+          "TransitionHeight": 0.03
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/static_peleliu_sandbag/static_peleliu_sandbag_LOD2.mesh",
+          "TransitionHeight": 0.015
+        }
+      ]
+    }
+  }
+}

@@ -86,7 +86,7 @@
 
 -scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.model
 
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD0.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD1.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD2.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD3.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_peleliu_shelves_ammo/static_peleliu_shelves_ammo_LOD3.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD0.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD1.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD2.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD3.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD3.model

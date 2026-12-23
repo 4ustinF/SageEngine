@@ -1,0 +1,8 @@
+{
+  "Name": "Pacific Grass Clumps 02",
+  "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/Foliage/PacificGrassClump02/foliage_pacific_grass_clump02_0.json",
+    "Assets/Templates/nazi_zombie_prototype/Foliage/PacificGrassClump02/foliage_pacific_grass_clump02_1.json",
+    "Assets/Templates/nazi_zombie_prototype/Foliage/PacificGrassClump02/foliage_pacific_grass_clump02_2.json"
+  ]
+}

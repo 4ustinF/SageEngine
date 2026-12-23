@@ -1,0 +1,10 @@
+{
+  "Name": "Crates",
+  "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01/static_peleliu_crate01.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate02_char/static_peleliu_crate02_char.json"
+  ]
+}

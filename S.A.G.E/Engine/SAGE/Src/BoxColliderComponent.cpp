@@ -13,7 +13,7 @@ using namespace SAGE::Graphics;
 using namespace SAGE::RBPhysics;
 namespace rj = rapidjson;
 
-MEMORY_POOL_DEFINE(BoxColliderComponent , 200);
+MEMORY_POOL_DEFINE(BoxColliderComponent, 600);
 
 void BoxColliderComponent::LoadComponentFromTemplate(const rj::Value& value)
 {

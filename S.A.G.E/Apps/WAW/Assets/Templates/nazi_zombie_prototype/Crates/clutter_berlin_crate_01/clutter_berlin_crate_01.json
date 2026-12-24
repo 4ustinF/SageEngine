@@ -1,5 +1,30 @@
 {
   "Name": "Clutter Berlin Crate 01",
   "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_0.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_1.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_2.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_3.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_4.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_5.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_6.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_7.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_8.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_9.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_10.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_11.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_12.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_13.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_14.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_15.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_16.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_17.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_18.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_19.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_20.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_21.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_22.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_23.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_24.json"
   ]
 }

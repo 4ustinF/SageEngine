@@ -11,7 +11,7 @@ using namespace SAGE::Math;
 using namespace SAGE::Graphics;
 namespace rj = rapidjson;
 
-MEMORY_POOL_DEFINE(LODComponent, 500);
+MEMORY_POOL_DEFINE(LODComponent, 600);
 
 void LODComponent::LoadComponentFromTemplate(const rj::Value& value)
 {

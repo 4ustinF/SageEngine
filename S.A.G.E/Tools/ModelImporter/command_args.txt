@@ -86,6 +86,7 @@
 
 -scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.model
 
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_LOD0.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_LOD1.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/clutter_berlin_crate_01/clutter_berlin_crate_01_LOD2.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD0.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD1.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD2.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD3.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD3.model

@@ -49,7 +49,7 @@
         },
         {
           "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD3.mesh",
-          "TransitionHeight": 0.05
+          "TransitionHeight": 0.025
         }
       ]
     }

@@ -1,5 +1,12 @@
 {
   "Name": "Peleliu Crate 02 Char",
   "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate02_char/static_peleliu_crate02_char_0.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate02_char/static_peleliu_crate02_char_1.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate02_char/static_peleliu_crate02_char_2.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate02_char/static_peleliu_crate02_char_3.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate02_char/static_peleliu_crate02_char_4.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate02_char/static_peleliu_crate02_char_5.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate02_char/static_peleliu_crate02_char_6.json"
   ]
 }

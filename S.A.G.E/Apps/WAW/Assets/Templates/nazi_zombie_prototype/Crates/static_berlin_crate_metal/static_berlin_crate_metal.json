@@ -1,6 +1,8 @@
 {
   "Name": "Berlin Crate Metal",
   "Game Objects": [
-    "Assets/Templates/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_0.json"
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_0.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_1.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_2.json"
   ]
 }

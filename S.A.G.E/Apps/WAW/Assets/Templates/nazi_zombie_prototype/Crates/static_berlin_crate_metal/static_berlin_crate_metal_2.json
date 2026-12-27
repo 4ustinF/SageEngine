@@ -1,0 +1,57 @@
+{
+  "Name": "Berlin Crate Metal",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true,
+      "Position": [
+        2.28346,
+        0.0254,
+        -25.8572
+      ],
+      "Rotation": [
+        0.0,
+        -5.0,
+        0.0
+      ]
+    },
+    "Box Collider Component": {
+      "Center": [
+        -0.004191,
+        0.371389,
+        -0.005136
+      ],
+      "Size": [
+        1.528133,
+        0.743216,
+        0.766215
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD0.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal.material"
+    },
+    "LOD Component": {
+      "Levels": [
+        {
+          "MeshFilePath": "",
+          "TransitionHeight": 0.11
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD1.mesh",
+          "TransitionHeight": 0.08
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD2.mesh",
+          "TransitionHeight": 0.05
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD3.mesh",
+          "TransitionHeight": 0.05
+        }
+      ]
+    }
+  }
+}

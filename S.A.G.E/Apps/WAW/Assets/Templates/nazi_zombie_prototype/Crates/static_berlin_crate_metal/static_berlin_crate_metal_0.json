@@ -4,31 +4,26 @@
     "Transform Component": {
       "Is Static": true,
       "Position": [
-        0.0,
-        0.0,
-        0.0
+        -21.9075,
+        0.0254,
+        -16.3068
       ],
       "Rotation": [
         0.0,
-        0.0,
+        180.0,
         0.0
-      ],
-      "Scale": [
-        1.0,
-        1.0,
-        1.0
       ]
     },
     "Box Collider Component": {
       "Center": [
         -0.004191,
         0.371389,
-        -0.016136
+        -0.005136
       ],
       "Size": [
         1.528133,
         0.743216,
-        0.788215
+        0.766215
       ]
     },
     "Mesh Filter Component": {
@@ -54,7 +49,7 @@
         },
         {
           "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Crates/static_berlin_crate_metal/static_berlin_crate_metal_LOD3.mesh",
-          "TransitionHeight": 0.025
+          "TransitionHeight": 0.05
         }
       ]
     }

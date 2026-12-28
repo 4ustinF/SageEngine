@@ -10,7 +10,7 @@ using namespace SAGE::Input;
 using namespace SAGE::Graphics;
 namespace rj = rapidjson;
 
-MEMORY_POOL_DEFINE(MeshFilterComponent, 1000);
+MEMORY_POOL_DEFINE(MeshFilterComponent, 2000);
 
 void MeshFilterComponent::LoadComponentFromTemplate(const rapidjson::Value& value)
 {

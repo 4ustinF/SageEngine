@@ -81,6 +81,7 @@
 
 -scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.model
 
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_piedra01/global_rocks_piedra01_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_piedra01/global_rocks_piedra01_LOD0.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_piedra01/global_rocks_piedra01_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_piedra01/global_rocks_piedra01_LOD1.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_piedra01/global_rocks_piedra01_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_piedra01/global_rocks_piedra01_LOD2.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD0.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD1.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD2.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD3.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD3.model

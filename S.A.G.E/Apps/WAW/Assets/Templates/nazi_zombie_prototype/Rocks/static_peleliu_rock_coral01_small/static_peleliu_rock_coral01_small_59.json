@@ -1,0 +1,51 @@
+{
+  "Name": "Peleliu Rock Coral01 Small",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true,
+      "Position": [
+        -19.46148,
+        0.1397,
+        26.76906
+      ],
+      "Rotation": [
+        -1.1373,
+        -150.16,
+        4.6931
+      ],
+      "Scale": [
+        1.0132,
+        1.0132,
+        1.0132
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD0.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small.material",
+      "Can Cast Shadows": false
+    },
+    "LOD Component": {
+      "Levels": [
+        {
+          "MeshFilePath": "",
+          "TransitionHeight": 0.1
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD1.mesh",
+          "TransitionHeight": 0.06
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD2.mesh",
+          "TransitionHeight": 0.03
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01_small/static_peleliu_rock_coral01_small_LOD3.mesh",
+          "TransitionHeight": 0.01
+        }
+      ]
+    }
+  }
+}

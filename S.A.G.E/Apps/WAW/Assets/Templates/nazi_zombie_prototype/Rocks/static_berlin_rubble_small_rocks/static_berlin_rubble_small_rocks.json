@@ -1,5 +1,16 @@
 {
   "Name": "Static Berlin Rubble Small Rocks",
   "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_0.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_1.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_2.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_3.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_4.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_5.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_6.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_7.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_8.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_9.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks_10.json"
   ]
 }

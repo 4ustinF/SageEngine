@@ -1,0 +1,26 @@
+{
+  "Name": "Berlin Rubble Small Rocks",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true,
+      "Position": [
+        -1.58242,
+        0.01778,
+        -12.6619
+      ],
+      "Rotation": [
+        0.0,
+        180.0,
+        0.0
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/Rocks/static_berlin_rubble_small_rocks/static_berlin_rubble_small_rocks.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_small.material",
+      "Can Cast Shadows": false
+    }
+  }
+}

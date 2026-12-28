@@ -1,0 +1,47 @@
+{
+  "Name": "Rocks Piedra 01",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true,
+      "Position": [
+        -31.52394,
+        0.50038,
+        -5.80136
+      ],
+      "Rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "Scale": [
+        4.0,
+        4.0,
+        4.0
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_piedra01/global_rocks_piedra01_LOD0.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_small.material",
+      "Can Cast Shadows": false
+    },
+    "LOD Component": {
+      "Levels": [
+        {
+          "MeshFilePath": "",
+          "TransitionHeight": 0.06
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_piedra01/global_rocks_piedra01_LOD1.mesh",
+          "TransitionHeight": 0.04
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_piedra01/global_rocks_piedra01_LOD2.mesh",
+          "TransitionHeight": 0.025
+        }
+      ]
+    }
+  }
+}

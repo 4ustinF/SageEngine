@@ -1,5 +1,17 @@
 {
   "Name": "Peleliu Crate 01 Short",
   "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_0.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_1.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_2.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_3.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_4.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_5.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_6.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_7.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_8.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_9.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_10.json",
+    "Assets/Templates/nazi_zombie_prototype/Crates/static_peleliu_crate01_short/static_peleliu_crate01_short_11.json"
   ]
 }

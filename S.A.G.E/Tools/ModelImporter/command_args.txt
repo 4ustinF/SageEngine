@@ -81,6 +81,7 @@
 
 -scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.model
 
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD0.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD1.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD2.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder05_cave/global_rocks_boulder05_cave_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder05_cave/global_rocks_boulder05_cave_LOD0_LOD0.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder05_cave/global_rocks_boulder05_cave_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder05_cave/global_rocks_boulder05_cave_LOD1_LOD1.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder05_cave/global_rocks_boulder05_cave_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder05_cave/global_rocks_boulder05_cave_LOD2_LOD2.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder05_cave/global_rocks_boulder05_cave_LOD3.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder05_cave/global_rocks_boulder05_cave_LOD3_LOD3.model

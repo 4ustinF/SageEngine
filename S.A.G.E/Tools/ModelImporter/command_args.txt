@@ -81,7 +81,6 @@
 
 -scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/static_makin_table_jap_bunker/static_makin_table_jap_bunker.model
 
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01/static_peleliu_rock_coral01_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01/static_peleliu_rock_coral01_LOD0.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01/static_peleliu_rock_coral01_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01/static_peleliu_rock_coral01_LOD1.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01/static_peleliu_rock_coral01_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01/static_peleliu_rock_coral01_LOD2.model
--scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01/static_peleliu_rock_coral01_LOD3.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_peleliu_rock_coral01/static_peleliu_rock_coral01_LOD3.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD0.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD0.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD1.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD1.model
+-scale 0.01 ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD2.fbx ../../Apps/WAW/Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD2.model

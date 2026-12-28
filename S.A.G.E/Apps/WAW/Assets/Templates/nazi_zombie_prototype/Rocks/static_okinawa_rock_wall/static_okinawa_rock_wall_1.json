@@ -1,0 +1,42 @@
+{
+  "Name": "Okinawa Rock Wall",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true,
+      "Position": [
+        -45.5549,
+        -0.53086,
+        -9.81202
+      ],
+      "Rotation": [
+        -1.045,
+        96.421,
+        2.1607
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD0.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall.material",
+      "Can Cast Shadows": false
+    },
+    "LOD Component": {
+      "Levels": [
+        {
+          "MeshFilePath": "",
+          "TransitionHeight": 0.21
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD1.mesh",
+          "TransitionHeight": 0.15
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_LOD2.mesh",
+          "TransitionHeight": 0.06
+        }
+      ]
+    }
+  }
+}

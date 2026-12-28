@@ -1,5 +1,8 @@
 {
   "Name": "Static Okinawa Rock Wall",
   "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_0.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_1.json",
+    "Assets/Templates/nazi_zombie_prototype/Rocks/static_okinawa_rock_wall/static_okinawa_rock_wall_2.json"
   ]
 }

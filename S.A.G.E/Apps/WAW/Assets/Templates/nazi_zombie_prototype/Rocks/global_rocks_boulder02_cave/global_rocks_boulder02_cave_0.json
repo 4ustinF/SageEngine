@@ -1,0 +1,51 @@
+{
+  "Name": "Rocks Boulder 02 Cave",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true,
+      "Position": [
+        -11.17092,
+        3.8354,
+        -29.67228
+      ],
+      "Rotation": [
+        -180.0,
+        -72.4,
+        0.0
+      ],
+      "Scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder02_cave/global_rocks_boulder02_cave_LOD0.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/peleliu_terrain_rock_bland.material",
+      "Can Cast Shadows": false
+    },
+    "LOD Component": {
+      "Levels": [
+        {
+          "MeshFilePath": "",
+          "TransitionHeight": 0.24
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder02_cave/global_rocks_boulder02_cave_LOD1.mesh",
+          "TransitionHeight": 0.16
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder02_cave/global_rocks_boulder02_cave_LOD1.mesh",
+          "TransitionHeight": 0.1
+        },
+        {
+          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/Rocks/global_rocks_boulder02_cave/global_rocks_boulder02_cave_LOD3.mesh",
+          "TransitionHeight": 0.05
+        }
+      ]
+    }
+  }
+}

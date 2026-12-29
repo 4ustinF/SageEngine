@@ -337,19 +337,19 @@ void RenderService::RenderTransparentRenderObjects(const Camera& camera, const P
 	std::vector<MeshRendererComponent*>& transparentRenderers = GetMeshRendererBucket(Transparent);
 
 	// Hack to sort transparent stuff from back to front. 
-	const Vector3 cameraPos = camera.GetPosition();
-	std::sort(transparentRenderers.begin(), transparentRenderers.end(), [&cameraPos](const auto* a, const auto* b)
-	{
-		const TransformComponent* transformA = a->GetOwner().GetComponent<TransformComponent>();
-		const TransformComponent* transformB = b->GetOwner().GetComponent<TransformComponent>();
+	//const Vector3 cameraPos = camera.GetPosition();
+	//std::sort(transparentRenderers.begin(), transparentRenderers.end(), [&cameraPos](const auto* a, const auto* b)
+	//{
+	//	const TransformComponent* transformA = a->GetOwner().GetComponent<TransformComponent>();
+	//	const TransformComponent* transformB = b->GetOwner().GetComponent<TransformComponent>();
 
-		const Vector3 posA = transformA != nullptr ? transformA->GetPosition() : Vector3::Zero;
-		const Vector3 posB = transformB != nullptr ? transformB->GetPosition() : Vector3::Zero;
-		const float distSqA = MagnitudeSqr(posA - cameraPos);
-		const float distSqB = MagnitudeSqr(posB - cameraPos);
+	//	const Vector3 posA = transformA != nullptr ? transformA->GetPosition() : Vector3::Zero;
+	//	const Vector3 posB = transformB != nullptr ? transformB->GetPosition() : Vector3::Zero;
+	//	const float distSqA = MagnitudeSqr(posA - cameraPos);
+	//	const float distSqB = MagnitudeSqr(posB - cameraPos);
 
-		return distSqA > distSqB;
-	});
+	//	return distSqA > distSqB;
+	//});
 
 	mStandardEffect.Begin();
 	for (auto* entry : transparentRenderers)

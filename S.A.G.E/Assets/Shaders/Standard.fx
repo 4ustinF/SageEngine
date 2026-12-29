@@ -417,6 +417,8 @@ float4 PS(VS_OUTPUT input) : SV_Target
     float4 specular = s * lightSpecular * materialSpecular;
     
     float4 diffuseMapColor = useDiffuseMap ? diffuseMap.Sample(textureSampler, input.texCoord) : 1.0f;
+    clip(diffuseMapColor.a - 0.1f); // TODO : Add alpha test threshold to SettingBuffer
+    
     float specularMapColor = useSpecularMap ? specularMap.Sample(textureSampler, input.texCoord).r : 1.0f;
 
     float shadowFactor = 1.0f;

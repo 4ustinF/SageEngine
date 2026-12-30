@@ -1,0 +1,12 @@
+{
+  "Name": "Berlin Metal Chairs",
+  "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/static_berlin_metal_chair/static_berlin_metal_chair_0.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/static_berlin_metal_chair/static_berlin_metal_chair_1.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/static_berlin_metal_chair/static_berlin_metal_chair_2.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/static_berlin_metal_chair/static_berlin_metal_chair_3.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/static_berlin_metal_chair/static_berlin_metal_chair_4.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/static_berlin_metal_chair/static_berlin_metal_chair_5.json",
+    "Assets/Templates/nazi_zombie_prototype/SpawnRoom/static_berlin_metal_chair/static_berlin_metal_chair_6.json"
+  ]
+}

@@ -1,8 +1,18 @@
 {
-  "Name": "Chair",
+  "Name": "Berlin Metal Chair",
   "Components": {
     "Transform Component": {
-      "Is Static": true
+      "Is Static": true,
+      "Position": [
+        2.11074,
+        2.36982,
+        -26.7462
+      ],
+      "Rotation": [
+        87.3,
+        90.0,
+        0.0
+      ]
     },
     "Box Collider Component": {
       "Center": [

@@ -1,0 +1,32 @@
+{
+  "Name": "Pacific Grass Clump01",
+  "Components": {
+    "Transform Component": {
+      "Is Static": true,
+      "Position": [
+        38.6588,
+        -0.6604,
+        28.43276
+      ],
+      "Rotation": [
+        1.7505,
+        -126.703,
+        13.2184
+      ],
+      "Scale": [
+        0.9741,
+        0.9741,
+        0.9741
+      ]
+    },
+    "Mesh Filter Component": {
+      "MeshType": "Custom",
+      "Custom Mesh File Path": "Assets/Models/nazi_zombie_prototype/Foliage/pacific_grass07_clump01/foliage_pacific_grass07_clump01_LOD0.mesh"
+    },
+    "Mesh Renderer Component": {
+      "MaterialFilePath": "Assets/Models/nazi_zombie_prototype/Foliage/pacific_grass07_clump01/foliage_pacific_grass07_clump01.material",
+      "Transparent": true,
+      "Can Cast Shadows": false
+    }
+  }
+}

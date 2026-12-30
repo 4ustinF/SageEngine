@@ -1,6 +1,7 @@
 {
   "Name": "Foliage",
   "Game Objects": [
+    "Assets/Templates/nazi_zombie_prototype/Foliage/PacificGrass07Clump01/foliage_pacific_grass07_clumps01.json",
     "Assets/Templates/nazi_zombie_prototype/Foliage/PacificGrassClump02/nazi_zombie_prototype_pacific_grass_clumps_02.json"
   ]
 }

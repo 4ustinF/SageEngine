@@ -6,7 +6,7 @@
 using namespace SAGE;
 namespace rj = rapidjson;
 
-MEMORY_POOL_DEFINE(GameObject, 1000);
+MEMORY_POOL_DEFINE(GameObject, 2000);
 
 void GameObject::Initialize()
 {

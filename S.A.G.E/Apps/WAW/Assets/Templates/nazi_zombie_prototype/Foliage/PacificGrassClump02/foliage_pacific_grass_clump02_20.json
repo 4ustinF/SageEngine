@@ -2,6 +2,7 @@
   "Name": "Pacific Grass Clump02",
   "Components": {
     "Transform Component": {
+      "Is Static": true,
       "Position": [
         -22.23516,
         0.45212,
@@ -16,8 +17,7 @@
         1.1422,
         1.1422,
         1.1422
-      ],
-      "Is Static": true
+      ]
     },
     "Mesh Filter Component": {
       "MeshType": "Custom",
@@ -32,19 +32,15 @@
       "Levels": [
         {
           "MeshFilePath": "",
-          "TransitionHeight": 0.95
+          "TransitionHeight": 0.13
         },
         {
           "MeshFilePath": "Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD1.mesh",
-          "TransitionHeight": 0.07
+          "TransitionHeight": 0.08
         },
         {
           "MeshFilePath": "Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD2.mesh",
           "TransitionHeight": 0.05
-        },
-        {
-          "MeshFilePath": "Assets/Models/nazi_zombie_prototype/foliage_pacific_grass_clump02/foliage_pacific_grass_clump02_LOD3.mesh",
-          "TransitionHeight": 0.035
         }
       ]
     }
